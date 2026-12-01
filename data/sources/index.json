@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22",
+  "updated_at": "2026-12-01T00:50:12.020Z",
   "sources": {
     "https://ceepr.mit.edu/workingpaper/the-value-of-nuclear-microreactors-in-providing-heat-and-electricity-to-alaskan-communities/": {
       "hash": "9d8952c8c1f344db",
@@ -969,6 +969,14 @@
       "upstream_snapshot": "data/research/fleet-2026-11-22/doe-palisades-cached.txt",
       "text_chars": 6657
     },
+    "https://www.energy.gov/em/articles/srs-clears-key-milestone-toward-producing-haleu-next-generation-reactors": {
+      "hash": "ec6dfa194eb50a32",
+      "fetched_at": "2026-12-01T00:50:11.765Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "SRS Clears Key Milestone Toward Producing HALEU for Next-Generation Reactors | Department of Energy",
+      "bytes": 11176
+    },
     "https://www.energy.gov/ne/advanced-reactor-demonstration-projects": {
       "hash": "698e215b28a10b11",
       "fetched_at": "2026-11-21T22:19:39.727Z",
@@ -1247,6 +1255,17 @@
       "state": "blocked",
       "note": "Host refuses scripted fetches. Verify in a browser and record the read in link-check-history.jsonl."
     },
+    "https://www.globenewswire.com/news-release/2026/11/30/3412452/0/en/nano-nuclear-reports-fy-2026-financial-results-and-provides-business-update.html": {
+      "hash": "64234d68040cbc9d",
+      "fetched_at": "2026-12-01T00:53:51.518771+00:00",
+      "captured_at": "2026-11-30",
+      "http_status": null,
+      "state": "stored",
+      "title": "NANO Nuclear Reports FY 2026 Financial Results and Provides Business Update",
+      "bytes": 935,
+      "fetched_via": "Chrome rendered article via cua_repl; selected excerpts",
+      "note": "Selected excerpts read in Chrome after scripted 403; no full-page capture."
+    },
     "https://www.gov.uk/government/news/great-british-energy-nuclear-and-rolls-royce-smr-sign-contract": {
       "hash": "9743c5478835f71b",
       "fetched_at": "2026-11-21T22:20:20.453Z",
@@ -1262,6 +1281,22 @@
       "state": "stored",
       "title": "Federal Register, Volume 91 Issue 191 (Monday, October 5, 2026)",
       "bytes": 6969
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23753.htm": {
+      "hash": "be5fbb8c12519801",
+      "fetched_at": "2026-12-01T00:50:11.364Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Federal Register, Volume 91 Issue 224 (Monday, November 23, 2026)",
+      "bytes": 10995
+    },
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23754.htm": {
+      "hash": "2be6c4a4f5f18bb4",
+      "fetched_at": "2026-12-01T00:50:11.552Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Federal Register, Volume 91 Issue 224 (Monday, November 23, 2026)",
+      "bytes": 20371
     },
     "https://www.gurufocus.com/news/8922229/deep-fission-fisn-prices-ipo-at-16-raising-40-million": {
       "hash": "c7a01718f12b4a14",

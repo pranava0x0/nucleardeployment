@@ -5587,6 +5587,98 @@
         "nuclear fission"
       ],
       "notes": "Reviewed through the 139-claim audit or primary-source family/fleet research. Scope and limitations are retained in those records."
+    },
+    {
+      "id": "nano-fy2026-2026-11-30",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412452/0/en/nano-nuclear-reports-fy-2026-financial-results-and-provides-business-update.html",
+      "title": "NANO Nuclear Reports FY 2026 Financial Results and Provides Business Update",
+      "publisher": "NANO Nuclear Energy / GlobeNewswire",
+      "published_at": "2026-11-30",
+      "source_tier": "official-company",
+      "use": "supports-record",
+      "companies": [
+        "NANO Nuclear Energy"
+      ],
+      "notes": "Chrome-read cash balance and fuel-testing arrangement; 2027 timing is a target. Cash is a balance, not a funding round.",
+      "captured_at": "2026-11-30",
+      "officials": [],
+      "reactor_types": [],
+      "deployment_stages": [],
+      "industry_domains": [
+        "deployment"
+      ],
+      "geography": {
+        "country": "United States",
+        "states": []
+      }
+    },
+    {
+      "id": "radiant-fonsi-2026-11-23",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23754.htm",
+      "title": "Radiant fuel-packing facility environmental assessment and FONSI",
+      "publisher": "NRC / Federal Register",
+      "published_at": "2026-11-23",
+      "source_tier": "primary",
+      "use": "supports-record",
+      "companies": [
+        "Radiant Industries"
+      ],
+      "notes": "EA/FONSI for proposed materials license; not license issuance or operating reactor capacity.",
+      "captured_at": "2026-11-30",
+      "officials": [],
+      "reactor_types": [],
+      "deployment_stages": [],
+      "industry_domains": [
+        "deployment"
+      ],
+      "geography": {
+        "country": "United States",
+        "states": []
+      }
+    },
+    {
+      "id": "srs-fuel-2026-11-24",
+      "url": "https://www.energy.gov/em/articles/srs-clears-key-milestone-toward-producing-haleu-next-generation-reactors",
+      "title": "SRS Clears Key Milestone Toward Producing HALEU for Next-Generation Reactors",
+      "publisher": "DOE Office of Environmental Management",
+      "published_at": "2026-11-24",
+      "source_tier": "primary",
+      "use": "supports-program",
+      "companies": [],
+      "notes": "Head-end readiness, additional first-cycle work required; 22.8 tonnes is a multiyear planned mission quantity, not annual capacity or delivered inventory.",
+      "captured_at": "2026-11-30",
+      "officials": [],
+      "reactor_types": [],
+      "deployment_stages": [],
+      "industry_domains": [
+        "deployment"
+      ],
+      "geography": {
+        "country": "United States",
+        "states": []
+      }
+    },
+    {
+      "id": "nrc-prior-authorization-guidance-2026-11-23",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23753.htm",
+      "title": "NRC Application Pathway for Reactor Designs Previously Authorized by DOE or DOW",
+      "publisher": "NRC / Federal Register",
+      "published_at": "2026-11-23",
+      "source_tier": "primary",
+      "use": "supports-discovery",
+      "companies": [],
+      "notes": "Final interim staff guidance effective Nov 23; separate licensing reviews remain. Retained for policy-feature planning; not a project-stage transition.",
+      "captured_at": "2026-11-30",
+      "officials": [],
+      "reactor_types": [],
+      "deployment_stages": [],
+      "industry_domains": [
+        "deployment"
+      ],
+      "geography": {
+        "country": "United States",
+        "states": []
+      }
     }
   ]
 }
