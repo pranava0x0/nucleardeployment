@@ -1,5 +1,8 @@
 # Nuclear deployment tracker landscape
 
+> Product framing updated: the [revised plan](../redesign-2026-11-30.md) centers on 400 GW by 2050. Earlier workbench/brief/buyer recommendations below are superseded; source observations remain useful.
+
+
 **Researched 2026-11-30.** This is a product and data-source comparison for a redesign of Deployment Core. It is not a reconciliation of reactor totals, an endorsement of another tracker’s project claims, or a substitute for the record-level government and executed-document evidence required by the [research foundation](../research-foundation.md). The accompanying [source inventory](../../data/research/tracker-landscape-2026-11-30.json) records page access and short supporting excerpts. Numbers below are the publishers’ displayed snapshots, not normalized counts.
 
 ## Executive read

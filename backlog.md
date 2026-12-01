@@ -1,13 +1,17 @@
 # Current backlog
 
 Updated November 30, 2026. The [redesign decision and feature specifications](docs/redesign-2026-11-30.md)
-are the current planning source. Three directions are proposed; the recommended
-first slice is the Project Delivery Workbench with a short Deployment Brief.
+are the current planning source. The primary objective is 400 GW of U.S. nuclear capacity by 2050. The revised
+options are Capacity, Build rate and Reactor mix, sharing one accounting model.
 The larger redesign has not been built.
 
 ## Ready for the next build
 
-- [ ] Select the primary workflow after testing the three [visual sketches](docs/redesign-directions.html).
+- [ ] F17/F03: establish the sourced 400 GW target, explicit capacity basis and dated
+  fleet observation; test the revised [visual sketches](docs/redesign-directions.html).
+- [ ] F18: build unit/intervention accounting for retained fleet, retirements, uprates,
+  restarts and new plants; publish national inventory coverage.
+- [ ] F19/F20: annual deployment pace and editable reactor mix with visible assumptions.
 - [ ] F01: replace derived newsroom roots with an explicit monitored-source registry,
   coverage report and candidate-review queue. Fix dead roots and NextEra's stale landing page.
 - [ ] F02: pilot stable project/design/unit/agreement/event/claim IDs for six projects;
@@ -15,14 +19,15 @@ The larger redesign has not been built.
 - [ ] F04/F15: show independent delivery gates with exact source/conditions, owner,
   unknown states and review date. No universal readiness score.
 - [ ] F11: two-to-four-project comparison, shareable filters and a cited CSV/JSON export.
-- [ ] F05/F16: material-change brief and project-first navigation, preserving existing URLs.
+- [ ] F05/F16: capacity/schedule revisions and 2050-first navigation, preserving existing URLs.
 
 ## After the pilot
 
 - [ ] F06/F07/F08: schedule revisions, offtake/capital states and explicit fuel pathways.
 - [ ] F03/F14: existing-fleet interventions and policy-to-project outcomes.
 - [ ] F09/F10: sourced procurement, site, grid, community and waste records where available.
-- [ ] F12/F13: buyer requirements and comparable cost/risk views after buyer validation.
+- [ ] F13: cost/risk assumptions supporting the required buildout; F12 buyer matching
+  is deferred because it does not answer the primary national-capacity question.
 
 ## Evidence and maintenance
 
@@ -37,6 +42,9 @@ The larger redesign has not been built.
   report is historical and its counts must not be represented as current.
 
 ## Completed this pass
+
+- [x] Recenter the options and feature plans on 400 GW by 2050; remove generic
+  teaser copy and the top-of-page design-study banner.
 
 - [x] Incremental November 30 data refresh: four new records, three original publisher
   sources, preserved cash history and unchanged capacity totals. Regulatory review

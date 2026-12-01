@@ -1,8 +1,9 @@
 # Deployment Core: product brief
 
-Deployment Core helps readers understand what U.S. nuclear projects have achieved,
-what must happen next, and which sources establish that state. It serves analysts,
-buyers and policy readers. It is an independent public research product.
+Deployment Core examines how the United States could reach 400 GW of nuclear
+capacity by 2050: the fleet retained, additions required, annual deployment pace,
+and constraints on delivery. Project, finance, fuel and policy research support
+that national capacity question. It is an independent public research product.
 
 ## Current product
 
@@ -13,11 +14,14 @@ The company race board is one comparison view, not an enduring product constrain
 
 The November 30 redesign options and feature plans are in
 [docs/redesign-2026-11-30.md](docs/redesign-2026-11-30.md). They are proposals,
-not a claim that the new product has shipped. Choose one primary workflow before
-building the larger redesign; retain the shared evidence foundation.
+not a claim that the new product has shipped. Use the national capacity balance as the primary view, with build-rate and reactor-mix
+analyses. Retain the shared evidence foundation.
 
 ## Editorial invariants
 
+- Separate the 400 GW total-capacity goal from additional GW, measured fleet data
+  and user assumptions. Retirements subtract; uprates add only their increment;
+  renewals retain capacity. Do not stack overlapping project-stage bands.
 - Separate company, reactor design, site project, reactor unit, agreement and
   program. Name the entity and inclusion rule behind every count.
 - Keep technology, regulatory, commercial, financial and physical progress

@@ -71,4 +71,4 @@ See `docs/research-foundation.md` for scope, taxonomy, research gaps, user journ
 
 ## November 30 research and planning
 
-The [incremental refresh](docs/refresh-2026-11-30.md) adds four records without changing capacity totals. The [redesign study](docs/redesign-2026-11-30.md) compares three product directions and specifies 16 features; [interactive sketches](docs/redesign-directions.html) make the alternatives concrete. The redesign is proposed, not deployed. The [prep audit](docs/prep-audit-2026-11-30.md) explains which instructions were retained or retired.
+The [incremental refresh](docs/refresh-2026-11-30.md) adds four records without changing capacity totals. The [redesign study](docs/redesign-2026-11-30.md) compares three views of the 400 GW-by-2050 objective and specifies 20 features; [interactive sketches](docs/redesign-directions.html) make the alternatives concrete. The redesign is proposed, not deployed. The [prep audit](docs/prep-audit-2026-11-30.md) explains which instructions were retained or retired.

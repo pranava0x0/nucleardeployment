@@ -14,7 +14,8 @@ hero panels that push the useful comparison below the first screen.
 
 ## Information hierarchy
 
-- Lead with the question a page answers, then scope/date and the useful data.
+- Lead with the 2050 capacity balance and deployment quantities. Project and news
+  views explain contributions to that goal; they do not replace it.
 - National fleet observations and the selected advanced-reactor sample are
   separate frames. Show units, denominator, observation period and source.
 - On projects, show achieved event, next required decision, responsible party,
@@ -41,6 +42,10 @@ starting with tablet, then 375×812 and 1280×800.
 
 ## 11.1 Editorial
 
+Use concrete quantity/subject headings: “400 GW by 2050”, “Required additions”,
+“Retirements by 2050”. Avoid paired teaser headings, invented audience/frequency
+subtitles, and boilerplate explaining that the screen is a design concept. Put
+prototype status in the footer and source/assumption notes next to their numbers.
 Use factual sentence-case headings and direct sentences. Avoid slogans, tiny
 uppercase eyebrows, repeated explanatory warnings, body-copy emoji and decorative
 metaphors. Units and important conditions belong with the value. Source quotations

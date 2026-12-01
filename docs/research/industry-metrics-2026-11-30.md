@@ -1,5 +1,8 @@
 # Industry priorities and measurable metrics — 2026-11-30
 
+> Product framing updated: the [revised plan](../redesign-2026-11-30.md) centers on 400 GW by 2050. Earlier workbench/brief/buyer recommendations below are superseded; source observations remain useful.
+
+
 ## Scope and method
 
 This is a redesign research note for Deployment Core, not a market forecast or a

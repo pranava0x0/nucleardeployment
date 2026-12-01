@@ -1,5 +1,8 @@
 # Chrome and X findings — November 30, 2026
 
+> Product framing updated: the [revised plan](../redesign-2026-11-30.md) centers on 400 GW by 2050. Earlier workbench/brief/buyer recommendations below are superseded; source observations remain useful.
+
+
 This follow-up tests the initial competitor-research hypothesis against newer,
 directly comparable products. URLs, observations and limits are in the
 [browser source packet](../../data/research/browser-findings-2026-11-30.json).

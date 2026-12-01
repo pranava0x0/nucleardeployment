@@ -20,7 +20,7 @@ Rules:
 - [Tracker landscape](research/tracker-landscape-2026-11-30.md) and its same-named JSON in `data/research/`: 11 retained source entries, including explicit access limits.
 - [Industry priorities and metric dictionary](research/industry-metrics-2026-11-30.md) and its same-named JSON: 12 DOE/EIA sources and 18 proposed metrics. Definitions are proposals, not newly ingested measurements.
 - [Chrome and X findings](research/browser-findings-2026-11-30.md) and its same-named JSON: five sources, direct competitor workflows, three X queries and sampling limits.
-- [Three directions and 16 feature plans](redesign-2026-11-30.md), [interactive sketches](redesign-directions.html), and [prep audit](prep-audit-2026-11-30.md).
+- [Three directions and feature plans](redesign-2026-11-30.md), [interactive sketches](redesign-directions.html), and [prep audit](prep-audit-2026-11-30.md).
 
 Do not repeat confirmed gaps without a new access path: NEA live page returned 502;
 PRIS/ARIS interactive extraction was empty; the NIA embedded map was not inspected;
@@ -31,3 +31,8 @@ The newsroom root canary misses sources and cannot certify complete coverage.
 Private PPA terms, project budgets, fuel inventories and supplier reservations are
 structural disclosure gaps, not evidence of project failure. See packets for exact
 URLs and scope. No customer interviews were performed.
+
+The revised 2050 framing is supported by `data/research/target-2050-2026-11-30.json`.
+The main plan now includes F17–F20 for target basis, capacity accounting, annual
+deployment pace and reactor mix. The earlier audience-first recommendation is
+superseded; the source studies remain available.
