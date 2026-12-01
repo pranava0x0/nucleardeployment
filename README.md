@@ -63,8 +63,12 @@ Live site: <https://pranava0x0.github.io/nucleardeployment/>
 
 ## Data and source rules
 
-The current dataset lives in `app/data.ts`. Every public record must have a direct HTTPS source and a specific next action. Primary regulator and agency sources outrank company reporting. No record may imply that criticality equals electricity generation or commercial operation.
+The current dataset lives in `app/data.ts`, `app/financing-data.ts`, `app/bd-data.ts`, and `app/fission-data.ts` with its imported evidence packets. Every public record must have a direct HTTPS source and a specific next action. Primary regulator and agency sources outrank company reporting. No record may imply that criticality equals electricity generation or commercial operation.
 
 Race capacity carries its own rules, enforced by tests: a megawatt sits in exactly one band, the strongest state its evidence supports; test reactors and critical experiments contribute zero megawatts; a company-stated target never moves a megawatt between bands; and binding and non-binding capacity are never summed. Per-company research packs are in `docs/research/`.
 
 See `docs/research-foundation.md` for scope, taxonomy, research gaps, user journeys, and the expansion plan. See `backlog.md` for next work.
+
+## November 30 research and planning
+
+The [incremental refresh](docs/refresh-2026-11-30.md) adds four records without changing capacity totals. The [redesign study](docs/redesign-2026-11-30.md) compares three product directions and specifies 16 features; [interactive sketches](docs/redesign-directions.html) make the alternatives concrete. The redesign is proposed, not deployed. The [prep audit](docs/prep-audit-2026-11-30.md) explains which instructions were retained or retired.

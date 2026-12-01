@@ -1,5 +1,7 @@
 # Research foundation
 
+> Historical planning context. For current redesign choices, see [the November 30 plan](redesign-2026-11-30.md). Source evidence and past implementation records remain valid on their stated dates.
+
 Status: MVP baseline
 Verified through: 2026-07-17
 Scope: public primary-source sample, not a complete census
