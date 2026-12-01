@@ -33,6 +33,6 @@ structural disclosure gaps, not evidence of project failure. See packets for exa
 URLs and scope. No customer interviews were performed.
 
 The revised 2050 framing is supported by `data/research/target-2050-2026-11-30.json`.
-The main plan now includes F17–F20 for target basis, capacity accounting, annual
-deployment pace and reactor mix. The earlier audience-first recommendation is
+The main plan now includes F17–F20 for target basis, capacity accounting, published
+deployment history and industry coverage. The calculator direction is withdrawn. The earlier audience-first recommendation is
 superseded; the source studies remain available.

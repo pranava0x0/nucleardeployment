@@ -8,13 +8,17 @@ Use this file for presentation work; the CSS remains the token source of truth.
 
 Paper reading surfaces, navy framing, blue navigation and orange exceptions;
 system sans-serif type, aligned numbers, square corners and restrained rules.
-Keep the existing mark until a selected redesign changes it. Dense rows should
+The prototype uses Nuclear 2050 as a working name; final naming is open.
+Paint the preview content wrapper explicitly with matching background and text
+colors; a dark host canvas must not show through a light design. Dense rows should
 remain readable: body text starts at 15px and data labels at 13px. Avoid decorative
 hero panels that push the useful comparison below the first screen.
 
 ## Information hierarchy
 
-- Lead with the 2050 capacity balance and deployment quantities. Project and news
+- Use visible Overview / Projects / Industry navigation and linked detail pages.
+  The site is for browsing deployment information, not entering scenario inputs.
+- Lead with the 2050 goal and dated deployment quantities. Project and news
   views explain contributions to that goal; they do not replace it.
 - National fleet observations and the selected advanced-reactor sample are
   separate frames. Show units, denominator, observation period and source.

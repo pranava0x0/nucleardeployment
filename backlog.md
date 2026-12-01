@@ -2,7 +2,8 @@
 
 Updated November 30, 2026. The [redesign decision and feature specifications](docs/redesign-2026-11-30.md)
 are the current planning source. The primary objective is 400 GW of U.S. nuclear capacity by 2050. The revised
-options are Capacity, Build rate and Reactor mix, sharing one accounting model.
+website uses Overview, Projects and Industry, with responsive detail pages.
+The calculator direction is withdrawn.
 The larger redesign has not been built.
 
 ## Ready for the next build
@@ -11,7 +12,9 @@ The larger redesign has not been built.
   fleet observation; test the revised [visual sketches](docs/redesign-directions.html).
 - [ ] F18: build unit/intervention accounting for retained fleet, retirements, uprates,
   restarts and new plants; publish national inventory coverage.
-- [ ] F19/F20: annual deployment pace and editable reactor mix with visible assumptions.
+- [ ] F16/F04/F11: responsive website navigation, directory filters, detail routes
+  and browser Back.
+- [ ] F19/F20: published deployment history and browsable technology/industry coverage.
 - [ ] F01: replace derived newsroom roots with an explicit monitored-source registry,
   coverage report and candidate-review queue. Fix dead roots and NextEra's stale landing page.
 - [ ] F02: pilot stable project/design/unit/agreement/event/claim IDs for six projects;
@@ -43,6 +46,8 @@ The larger redesign has not been built.
 
 ## Completed this pass
 
+- [x] Replace the calculator prototype with a responsive website and fix embedded
+  preview contrast. Add name options; Nuclear 2050 is a working name.
 - [x] Recenter the options and feature plans on 400 GW by 2050; remove generic
   teaser copy and the top-of-page design-study banner.
 
