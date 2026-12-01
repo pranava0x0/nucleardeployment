@@ -13,6 +13,7 @@ The user's current request takes precedence over old plans.
 | Projects, companies, race capacity, events, cash, targets | `app/data.ts` |
 | Financing and costs | `app/financing-data.ts` |
 | Buyers and sector analysis | `app/bd-data.ts` |
+| 2050 chart and policy actions | `app/deployment-data.ts`, `scripts/tracker/`, `scripts/build-2050-preview.mjs` |
 | Fleet and fission reference | `app/fission-data.ts`, cited `data/research/*.json` |
 | Homepage and comparison controls | `app/page.tsx`, `app/components/RaceBoard.tsx`, `RaceFilter.tsx` |
 | Shared presentation and routing | `app/globals.css`, `app/components/`, `app/site.ts` |

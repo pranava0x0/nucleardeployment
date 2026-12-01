@@ -21,11 +21,13 @@
     "data:llms": "node scripts/build-llms-txt.mjs",
     "data:seo": "node scripts/build-seo.mjs",
     "data:prose": "node scripts/audit-prose.mjs",
-    "data:check": "node scripts/validate-audit.mjs && node scripts/validate-sources.mjs && node scripts/build-llms-txt.mjs --check && node scripts/build-seo.mjs --check && node scripts/audit-prose.mjs",
+    "data:check": "node scripts/validate-audit.mjs && node scripts/validate-sources.mjs && node scripts/build-llms-txt.mjs --check && node scripts/build-seo.mjs --check && node scripts/audit-prose.mjs && node scripts/build-2050-preview.mjs --check",
     "data:cache": "node scripts/cache-sources.mjs",
     "data:claims": "node scripts/validate-claims.mjs",
-    "prebuild": "node scripts/build-llms-txt.mjs && node scripts/build-seo.mjs",
-    "data:audit": "node scripts/validate-audit.mjs"
+    "prebuild": "node scripts/build-llms-txt.mjs && node scripts/build-seo.mjs && node scripts/build-2050-preview.mjs",
+    "data:audit": "node scripts/validate-audit.mjs",
+    "data:tracker": "node scripts/build-2050-preview.mjs",
+    "prebuild:pages": "node scripts/build-2050-preview.mjs"
   },
   "dependencies": {
     "drizzle-orm": "0.45.2",

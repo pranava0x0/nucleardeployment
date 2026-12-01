@@ -15,3 +15,9 @@ Nuclear 2050 is the working prototype name. Nuclear Buildout is the strongest
 alternative if the site should outlive a particular deadline. 400 GW is the most
 distinctive of this set. These are creative proposals; availability has not been
 checked and no domain has been registered.
+
+## December 1 working direction
+
+**Fission 2050** is used in the chart-led tracker. It keeps the national objective
+visible while giving the site a shorter identity. Naming remains provisional;
+no domain or trademark availability is claimed.

@@ -6,9 +6,11 @@ Use this file for presentation work; the CSS remains the token source of truth.
 
 ## Current visual system
 
-Paper reading surfaces, navy framing, blue navigation and orange exceptions;
-system sans-serif type, aligned numbers, square corners and restrained rules.
-The prototype uses Nuclear 2050 as a working name; final naming is open.
+The 2050 tracker uses dark green surfaces, ivory text, lime recorded capacity and
+an orange dashed reference path, with a light government-action panel. Existing
+dossier pages retain their paper/navy styling. System sans-serif type and aligned
+numbers are shared. Fission 2050 is the current working name; final naming is open.
+No eyebrows: do not add decorative overlines above headings.
 Paint the preview content wrapper explicitly with matching background and text
 colors; a dark host canvas must not show through a light design. Dense rows should
 remain readable: body text starts at 15px and data labels at 13px. Avoid decorative
@@ -16,7 +18,7 @@ hero panels that push the useful comparison below the first screen.
 
 ## Information hierarchy
 
-- Use visible Overview / Projects / Industry navigation and linked detail pages.
+- Use visible Tracker / Projects / Government navigation and linked detail pages.
   The site is for browsing deployment information, not entering scenario inputs.
 - Lead with the 2050 goal and dated deployment quantities. Project and news
   views explain contributions to that goal; they do not replace it.

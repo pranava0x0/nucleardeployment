@@ -13,7 +13,7 @@ export const verificationHosts: { verification: Verification; hosts: string[] }[
     "energy.gov", "inl.gov", "gain.inl.gov", "nric.inl.gov", "army.mil", "eia.gov", "wrpc.gov.in",
     // Financing layer: legislature, export credit, a state economic-development
     // office, and Canada's crown infrastructure lender.
-    "congress.gov", "risch.senate.gov", "exim.gov", "tn.gov", "cib-bic.ca",
+    "congress.gov", "barr.house.gov", "risch.senate.gov", "exim.gov", "tn.gov", "cib-bic.ca",
     // BD layer: the White House, two state governments, a state power
     // authority, and an allied national government.
     "whitehouse.gov", "gov.alaska.gov", "nypa.gov", "gov.uk",

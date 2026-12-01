@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-01T00:50:12.020Z",
+  "updated_at": "2026-12-01T13:50:36.907Z",
   "sources": {
+    "https://barr.house.gov/2026/11/barr-applauds-federal-license-approval-for-paducah-laser-enrichment-facility": {
+      "hash": "0b68673e1b6c53ce",
+      "fetched_at": "2026-12-01T13:50:36.907Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Barr Applauds Federal License Approval for Paducah Laser Enrichment Facility | Press Releases | Congressman Andy Barr",
+      "bytes": 4397
+    },
     "https://ceepr.mit.edu/workingpaper/the-value-of-nuclear-microreactors-in-providing-heat-and-electricity-to-alaskan-communities/": {
       "hash": "9d8952c8c1f344db",
       "fetched_at": "2026-11-21T22:20:39.310Z",
@@ -932,6 +940,22 @@
       "title": "DOE Announces Site Selection for AI Data Center and Energy Infrastructure Development on Federal Lands | Department of Energy",
       "bytes": 8227
     },
+    "https://www.energy.gov/articles/energy-department-announces-42-billion-investment-boost-nuclear-power-and-help-lower": {
+      "hash": "9fc0a7b22d55f473",
+      "fetched_at": "2026-12-01T13:50:36.351Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Energy Department Announces $4.2 Billion Investment to Boost Nuclear Power and Help Lower Energy Costs in Pennsylvania and Ohio | Department of Energy",
+      "bytes": 8563
+    },
+    "https://www.energy.gov/articles/energy-department-announces-5-billion-loan-boost-nuclear-power-and-help-lower-costs": {
+      "hash": "679c30ba476a5e64",
+      "fetched_at": "2026-12-01T13:50:36.045Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Energy Department Announces $5 Billion Loan to Boost Nuclear Power and Help Lower Costs in Illinois, Maryland, and Pennsylvania | Department of Energy",
+      "bytes": 9183
+    },
     "https://www.energy.gov/articles/energy-department-awards-94-million-american-companies-help-expedite-deployments-small": {
       "hash": "e3f3e1ffd570f84a",
       "fetched_at": "2026-11-21T22:19:23.981Z",
@@ -947,6 +971,14 @@
       "state": "stored",
       "title": "Energy Department Selects TVA and Holtec to Advance Deployment of U.S. Small Modular Reactors | Department of Energy",
       "bytes": 9108
+    },
+    "https://www.energy.gov/articles/fact-sheet-project-uprise-delivering-president-trumps-agenda-unleash-american-nuclear": {
+      "hash": "87b62c6b3cf4e821",
+      "fetched_at": "2026-12-01T13:50:35.799Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "FACT SHEET: Project UPRISE Is Delivering On President Trump&#039;s Agenda To Unleash American Nuclear Power | Department of Energy",
+      "bytes": 10241
     },
     "https://www.energy.gov/articles/us-department-energy-meets-president-trumps-goal-delivers-third-advanced-reactor": {
       "hash": "e6e04a0ad0ec6b8c",

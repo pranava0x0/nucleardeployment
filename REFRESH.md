@@ -2,12 +2,13 @@
 
 The public tracker is curated from local records. No command automatically turns
 news into verified project status. The latest pass is documented in
-[docs/refresh-2026-11-30.md](docs/refresh-2026-11-30.md).
+[docs/refresh-2026-12-01.md](docs/refresh-2026-12-01.md).
 
 ## Sources of truth
 
-`app/data.ts`, `app/financing-data.ts`, `app/bd-data.ts` and `app/fission-data.ts`
-feed the site. Fleet/family evidence is in the JSON packets imported by the latter.
+`app/data.ts`, `app/financing-data.ts`, `app/bd-data.ts`, `app/fission-data.ts`
+and `app/deployment-data.ts` feed the site. Fleet/family evidence is in the JSON
+packets imported by `app/fission-data.ts`.
 `scripts/lib/records.mjs` is the common source walker. New collections must be
 registered there. Existing count/format helpers own all public totals.
 
@@ -48,6 +49,7 @@ registered there. Existing count/format helpers own all public totals.
 | `data:press` | Sources still using press; an upgrade queue, not invalid records |
 | `data:links` | Slow liveness sweep, not a factual audit |
 | `data:claims` | Mechanical term-match triage; unconfirmed does not mean wrong |
+| `data:tracker` | Regenerate the public tracker and matching local preview |
 | `data:llms`, `data:seo` | Regenerate public metadata/feed; never hand-edit output |
 | `data:check` | Audit, source labels, generated-file checks and public prose |
 

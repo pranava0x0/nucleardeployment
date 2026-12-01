@@ -14,9 +14,11 @@ The company race board is one comparison view, not an enduring product constrain
 
 The November 30 redesign options and feature plans are in
 [docs/redesign-2026-11-30.md](docs/redesign-2026-11-30.md). They are proposals,
-not a claim that the new product has shipped. Build a browsable information website with Overview, Projects and Industry
-navigation, readable on mobile, tablet and desktop. The 2050 goal organizes the
-content; user-entered calculators are not the product. Retain the shared evidence foundation.
+not a claim that the whole product has shipped. The chart-led tracker is generated
+at `public/tracker.html` and mirrored at `docs/redesign-directions.html`. It uses
+Tracker, Projects and Government navigation on mobile, tablet and desktop. The
+2050 goal organizes the capacity chart, projects and sourced policy mechanisms.
+User-entered calculators are not the product. Retain the shared evidence foundation.
 
 ## Editorial invariants
 

@@ -20,6 +20,7 @@
  * reader could verify, or does it just sound confident.
  */
 
+import { readFile } from "node:fs/promises";
 import { loadData } from "./lib/records.mjs";
 
 /**
@@ -166,12 +167,14 @@ const paths = ["/", "/fission", "/updates", "/methodology", "/companies", "/depl
 const worker = (await import(new URL("../dist/server/index.js", import.meta.url).href + `?t=${Math.random()}`)).default;
 
 async function prose(path) {
-  const response = await worker.fetch(
+  const response = path === "/tracker.html" ? null : await worker.fetch(
     new Request(`http://localhost${path}`, { headers: { accept: "text/html" } }),
     { ASSETS: { fetch: async () => new Response("", { status: 404 }) } },
     { waitUntil() {}, passThroughOnException() {} },
   );
-  const html = await response.text();
+  const html = path === "/tracker.html"
+    ? await readFile(new URL("../public/tracker.html", import.meta.url), "utf8")
+    : await response.text();
   // Break on block elements first. Without this, table cells and list items run
   // together into one unpunctuated blob and every page reads as a single
   // 900-word sentence, which tells you nothing about the writing.
@@ -192,6 +195,8 @@ async function prose(path) {
 const failures = [];
 const warnings = [];
 const sentenceLengths = [];
+
+paths.push("/tracker.html");
 
 for (const path of paths) {
   const { text, blocks } = await prose(path);

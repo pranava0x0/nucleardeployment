@@ -5679,6 +5679,98 @@
         "country": "United States",
         "states": []
       }
+    },
+    {
+      "id": "deployment-2050-uprise",
+      "url": "https://www.energy.gov/articles/fact-sheet-project-uprise-delivering-president-trumps-agenda-unleash-american-nuclear",
+      "title": "DOE UPRISE fact sheet",
+      "publisher": "U.S. Department of Energy",
+      "published_at": "2026-10-27",
+      "source_tier": "primary",
+      "use": "supports-record",
+      "officials": [],
+      "companies": [],
+      "reactor_types": [],
+      "deployment_stages": [],
+      "industry_domains": [
+        "deployment",
+        "policy"
+      ],
+      "geography": {
+        "country": "United States",
+        "states": []
+      },
+      "captured_at": "2026-12-01",
+      "notes": "Projects still need plant-specific approvals, financing and completed work. Identified capacity is not delivered capacity."
+    },
+    {
+      "id": "deployment-2050-constellation",
+      "url": "https://www.energy.gov/articles/energy-department-announces-5-billion-loan-boost-nuclear-power-and-help-lower-costs",
+      "title": "DOE Constellation announcement",
+      "publisher": "U.S. Department of Energy",
+      "published_at": "2026-10-27",
+      "source_tier": "primary",
+      "use": "supports-record",
+      "officials": [],
+      "companies": [],
+      "reactor_types": [],
+      "deployment_stages": [],
+      "industry_domains": [
+        "deployment",
+        "policy"
+      ],
+      "geography": {
+        "country": "United States",
+        "states": []
+      },
+      "captured_at": "2026-12-01",
+      "notes": "Technical, legal, environmental and financial conditions precede definitive financing documents and funding. Installation and authorization remain necessary."
+    },
+    {
+      "id": "deployment-2050-vistra",
+      "url": "https://www.energy.gov/articles/energy-department-announces-42-billion-investment-boost-nuclear-power-and-help-lower",
+      "title": "DOE Vistra announcement",
+      "publisher": "U.S. Department of Energy",
+      "published_at": "2026-10-05",
+      "source_tier": "primary",
+      "use": "supports-record",
+      "officials": [],
+      "companies": [],
+      "reactor_types": [],
+      "deployment_stages": [],
+      "industry_domains": [
+        "deployment",
+        "policy"
+      ],
+      "geography": {
+        "country": "United States",
+        "states": []
+      },
+      "captured_at": "2026-12-01",
+      "notes": "Loan conditions, plant work and applicable approvals remain. DOE also describes nearly 4 GW of existing capacity to preserve; preservation does not add 4 GW."
+    },
+    {
+      "id": "deployment-2050-fuel",
+      "url": "https://barr.house.gov/2026/11/barr-applauds-federal-license-approval-for-paducah-laser-enrichment-facility",
+      "title": "Rep. Barr release quoting GLE",
+      "publisher": "Office of Rep. Andy Barr",
+      "published_at": "2026-11-30",
+      "source_tier": "primary",
+      "use": "supports-record",
+      "officials": [],
+      "companies": [],
+      "reactor_types": [],
+      "deployment_stages": [],
+      "industry_domains": [
+        "deployment",
+        "policy"
+      ],
+      "geography": {
+        "country": "United States",
+        "states": []
+      },
+      "captured_at": "2026-12-01",
+      "notes": "GLE still identifies technology scale-up, commercial development, final investment decision and commercial operation as future work."
     }
   ]
 }

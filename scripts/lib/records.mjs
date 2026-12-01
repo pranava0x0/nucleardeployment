@@ -11,13 +11,13 @@ const FINANCING_URL = new URL("../../app/financing-data.ts", import.meta.url);
 const BD_URL = new URL("../../app/bd-data.ts", import.meta.url);
 
 export async function loadData() {
-  // One merged view: the race dataset, the financing layer, and the BD layer
-  // validate on the same terms. Export names are disjoint across the three
-  // modules; the BD module keeps a `bd` prefix on everything to guarantee it.
-  const [data, financing, bd, fission] = await Promise.all([
+  // One merged view for the project, financing, buyer, fleet and policy layers.
+  // Export names remain disjoint so every source follows the same checks.
+  const [deployment, data, financing, bd, fission] = await Promise.all([
+    import(new URL("../../app/deployment-data.ts", import.meta.url).href),
     import(DATA_URL.href), import(FINANCING_URL.href), import(BD_URL.href), import(new URL("../../app/fission-data.ts", import.meta.url).href),
   ]);
-  return { ...data, ...financing, ...bd, ...fission };
+  return { ...data, ...financing, ...bd, ...fission, ...deployment };
 }
 
 /**
@@ -29,6 +29,11 @@ export function sourcedRecords(data) {
   const rows = [];
   const push = (kind, companySlug, label, source, verification = null) =>
     rows.push({ kind, companySlug, label, source, verification });
+
+  push("deployment.target", "context", "400 GW by 2050", data.deploymentTarget.source);
+  for (const action of data.deploymentPolicyActions) {
+    push("deployment.policy", "context", action.title, action.source);
+  }
 
   for (const entrant of data.raceEntrants) {
     push("entrant.rosterSource", entrant.companySlug, entrant.rosterBasis, entrant.rosterSource);

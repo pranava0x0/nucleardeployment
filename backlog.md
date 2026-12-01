@@ -1,18 +1,19 @@
 # Current backlog
 
-Updated November 30, 2026. The [redesign decision and feature specifications](docs/redesign-2026-11-30.md)
+Updated December 1, 2026. The [redesign decision and feature specifications](docs/redesign-2026-11-30.md)
 are the current planning source. The primary objective is 400 GW of U.S. nuclear capacity by 2050. The revised
-website uses Overview, Projects and Industry, with responsive detail pages.
+website uses Tracker, Projects and Government, with responsive detail pages.
 The calculator direction is withdrawn.
-The larger redesign has not been built.
+The chart-led preview and public tracker are built; the older dossier pages retain
+their previous design. See [current feature acceptance plans](docs/2050-tracker-build-plan.md).
 
 ## Ready for the next build
 
-- [ ] F17/F03: establish the sourced 400 GW target, explicit capacity basis and dated
+- [x] F17/F03: establish the sourced 400 GW target, explicit capacity basis and dated
   fleet observation; test the revised [visual sketches](docs/redesign-directions.html).
 - [ ] F18: build unit/intervention accounting for retained fleet, retirements, uprates,
   restarts and new plants; publish national inventory coverage.
-- [ ] F16/F04/F11: responsive website navigation, directory filters, detail routes
+- [x] F16/F04/F11: responsive website navigation, directory filters, detail routes
   and browser Back.
 - [ ] F19/F20: published deployment history and browsable technology/industry coverage.
 - [ ] F01: replace derived newsroom roots with an explicit monitored-source registry,
@@ -34,7 +35,8 @@ The larger redesign has not been built.
 
 ## Evidence and maintenance
 
-- [ ] Verify the November 30 GLE Paducah licensing lead against the actual primary document.
+- [ ] Inspect the original NRC Paducah license. A December 1 review confirmed the
+  government-reported issuance through Rep. Barr’s release quoting GLE.
 - [ ] Preserve and work down the 152 press-citing records, beginning with low-quality
   aggregators; counts are from the November 30 source validation, not a timeless target.
 - [ ] Resolve the historical 2025 Lazard URL and remaining blocked-source seams only
