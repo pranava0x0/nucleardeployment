@@ -1,5 +1,7 @@
 # The gigawatt race: refocusing Deployment Core on SMR companies
 
+> Historical planning context. For current redesign choices, see [the November 30 plan](redesign-2026-11-30.md). Source evidence and past implementation records remain valid on their stated dates.
+
 Status: approved direction, specified 2026-08-05, implementation deferred to a
 future session. Research basis in `docs/research/company-packs-*.md`.
 Supersedes the open questions in [redesign-lwr-smr.md](redesign-lwr-smr.md);

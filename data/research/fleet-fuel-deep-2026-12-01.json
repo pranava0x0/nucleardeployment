@@ -1,0 +1,236 @@
+{
+  "captured_at": "2026-12-01",
+  "scope": "U.S. fleet retention/renewal/restart/uprate accounting and uranium-to-qualified-fuel constraints for the 400-GW-by-2050 research question. This packet is evidence and field guidance, not a forecast.",
+  "new_substantive_sources_opened": 10,
+  "sources": [
+    {
+      "url": "https://www.eia.gov/uranium/marketing/?stream=top",
+      "title": "Uranium Marketing Annual Report, with data for 2025",
+      "publisher": "U.S. Energy Information Administration",
+      "date": "2026-07-29; revised 2026-08-13",
+      "access": "live; opened and read 2026-12-01",
+      "claims": [
+        "2025 COO purchases were 46.9m lb U3O8e; 32.0m lb feed was delivered to enrichers; 13.0m SWU was purchased; assemblies loaded contained 40.9m lb U3O8e.",
+        "2025 year-end commercial inventory was 170m lb U3O8e across fuel-cycle stages; COO-owned inventory was 118m lb."
+      ],
+      "limitations": [
+        "Annual survey; no plant/design-level inventory, delivery schedule, exact form, or qualified-fuel proof.",
+        "U3O8e and SWU are different measures; inventory is an ownership stock, not annual consumption or physically accessible assemblies.",
+        "Contracted-delivery and unfilled-requirement periods differ in the source summary; no coverage ratio is inferred."
+      ],
+      "metrics": [
+        "lb U3O8e",
+        "SWU",
+        "contracted-delivery range",
+        "year-end inventory by owner class"
+      ],
+      "govmechanism": "Independent recurring survey/statistics; no deployment guarantee."
+    },
+    {
+      "url": "https://www.energy.gov/sites/default/files/2025-07/LIFTOFF_DOE_Advanced-Nuclear-Update.pdf#page=56",
+      "title": "Pathways to Commercial Liftoff: Advanced Nuclear",
+      "publisher": "U.S. Department of Energy",
+      "date": "2024-09 (archived report vintage; current URL has a 2025-07 upload path)",
+      "access": "live PDF; opened and read 2026-12-01",
+      "claims": [
+        "Its directional 300-GW mixed LWR/SMR scenario supplies annual fuel-chain ranges for mining/milling, conversion, enrichment and fabrication.",
+        "It says advanced fuel needs first-core and reload capability."
+      ],
+      "limitations": [
+        "September-2024 scenario, not a current inventory, project schedule, or 400-GW forecast.",
+        "Technology mix changes each range; values must not be mechanically scaled or converted into MW."
+      ],
+      "metrics": [
+        "MT/y U3O8",
+        "MT/y UF6",
+        "million SWU/y",
+        "MTU/y fabrication",
+        "fuel assay"
+      ],
+      "govmechanism": "Identifies authorized HALEU/Nuclear Fuel Security programs and potential supply-chain interventions; it does not award physical output."
+    },
+    {
+      "url": "https://www.energy.gov/ne/domestic-low-enriched-uranium-supply-chain",
+      "title": "Domestic Low Enriched Uranium Supply Chain",
+      "publisher": "U.S. Department of Energy, Office of Nuclear Energy",
+      "date": "updated 2026-01-05",
+      "access": "live; opened and read 2026-12-01",
+      "claims": [
+        "DOE says the Russian LEU import ban covers August 2024 through December 31, 2040.",
+        "DOE selected six potential LEU vendors and finalized a $900m Orano Federal Services task order for LEU expansion over the next ten years; further task orders are pending appropriations."
+      ],
+      "limitations": [
+        "Vendor selection and task-order dollars do not specify commissioned SWU, output date, fuel delivery, or a reactor-specific contract."
+      ],
+      "metrics": [
+        "vendor count",
+        "award dollars",
+        "award date",
+        "commissioned SWU/y",
+        "LEU deliveries"
+      ],
+      "govmechanism": "Federal LEU-enrichment procurement/task orders; awards are capacity-development mechanisms, not fuel output."
+    },
+    {
+      "url": "https://www.energy.gov/ne/haleu-enrichment-services",
+      "title": "HALEU Enrichment Services",
+      "publisher": "U.S. Department of Energy, Office of Nuclear Energy",
+      "date": "updated 2026-01-05",
+      "access": "live; opened and read 2026-12-01",
+      "claims": [
+        "DOE\u2019s enrichment-program page describes HALEU as uranium enriched from 5% through 19.75%.",
+        "DOE selected four potential HALEU vendors and finalized $900m task orders to American Centrifuge Operating and General Matter for domestic HALEU enrichment capacity."
+      ],
+      "limitations": [
+        "The page says commercial supply remains limited; awards do not disclose qualified product tonnes, plant allocation, fabrication, or delivery."
+      ],
+      "metrics": [
+        "program-described assay percent U-235",
+        "award dollars",
+        "commissioned kg/MTU per year",
+        "delivered HALEU quantity/form"
+      ],
+      "govmechanism": "Federal HALEU-enrichment task orders, subject to milestones and future appropriations."
+    },
+    {
+      "url": "https://www.energy.gov/ne/us-department-energy-haleu-allocation-process",
+      "title": "U.S. Department of Energy HALEU Allocation Process",
+      "publisher": "U.S. Department of Energy, Office of Nuclear Energy",
+      "date": "updated 2026-07-23",
+      "access": "live; opened and read 2026-12-01",
+      "claims": [
+        "DOE says domestic HALEU is not currently available from suppliers and supply gaps could delay advanced reactors.",
+        "The page lists conditional selections in three allocation rounds and says the process remains ongoing."
+      ],
+      "limitations": [
+        "Conditional selection/allocation is not contracted delivery, usable chemical form, deconversion, fabrication qualification, a loaded core, or reload security."
+      ],
+      "metrics": [
+        "recipient",
+        "selection/contract state",
+        "quantity",
+        "assay",
+        "chemical form",
+        "delivery date",
+        "qualified-fuel state"
+      ],
+      "govmechanism": "HALEU Availability Program allocation process for DOE material; conditional commitments require later contracting."
+    },
+    {
+      "url": "https://www.energy.gov/ne/haleu-availability-program",
+      "title": "HALEU Availability Program",
+      "publisher": "U.S. Department of Energy, Office of Nuclear Energy",
+      "date": "updated 2026-06-23",
+      "access": "live; opened and read 2026-12-01",
+      "claims": [
+        "DOE says it will use domestic purchase agreements and limited initial material from DOE-owned assets.",
+        "The program lists enrichment, deconversion, criticality benchmarking, transportation, technologies, environmental review and allocation as separate activities."
+      ],
+      "limitations": [
+        "A program activity, purchased material, or allocation is not evidence of plant-ready fuel; quantities, delivery dates and design qualification are not supplied here."
+      ],
+      "metrics": [
+        "material source",
+        "quantity/form",
+        "deconversion completion",
+        "transport authorization",
+        "fabrication/qualification",
+        "delivery"
+      ],
+      "govmechanism": "Federal early-market supply/coordination program intended to catalyze private supply, not a permanent output guarantee."
+    },
+    {
+      "url": "https://www.energy.gov/ne/articles/department-energys-defense-production-act-consortium-unveils-new-initiative-grow",
+      "title": "Department of Energy\u2019s Defense Production Act Consortium Unveils New Initiative to Grow Nation\u2019s Nuclear Fuel Cycle",
+      "publisher": "U.S. Department of Energy, Office of Nuclear Energy",
+      "date": "2026-04-23",
+      "access": "live; opened and read 2026-12-01",
+      "claims": [
+        "The consortium has representatives from more than 90 companies and spans milling, conversion, enrichment, deconversion, fabrication, recycling and reprocessing.",
+        "Its stated 2033 goals are coordination objectives and it begins with 60-day sprints."
+      ],
+      "limitations": [
+        "Membership, goals and sprints do not establish capacity, financing close, procurement, qualified fuel, or deliveries."
+      ],
+      "metrics": [
+        "participants",
+        "binding voluntary agreement/award",
+        "commissioned capacity",
+        "output",
+        "delivery"
+      ],
+      "govmechanism": "Defense Production Act consortium/coordinating framework; no physical-output commitment identified on the page."
+    },
+    {
+      "url": "https://www.nrc.gov/licensing-applications/operating-reactor-licensing/reactor-license-renewal/status-subsequent-license-renewal-applications",
+      "title": "Status of Subsequent License Renewal Applications",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "date": "access tested 2026-12-01",
+      "access": "blocked: direct open returned HTTP 403",
+      "claims": [],
+      "limitations": [
+        "No current renewal status or unit count was derived from this blocked page.",
+        "Use a readable NRC docket/ADAMS document before populating SLR fields."
+      ],
+      "metrics": [
+        "unit",
+        "application date",
+        "acceptance/review state",
+        "renewal decision",
+        "extended-operation start",
+        "license expiry"
+      ],
+      "govmechanism": "NRC subsequent-license-renewal review; access gap prevents verification in this pass."
+    },
+    {
+      "url": "https://www.nrc.gov/licensing-applications/status-initial-license-renewal-applications-and-industry-initiatives",
+      "title": "Status of Initial License Renewal Applications and Industry Initiatives",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "date": "access tested 2026-12-01",
+      "access": "blocked: direct open returned HTTP 403",
+      "claims": [],
+      "limitations": [
+        "No current renewal status or unit count was derived from this blocked page."
+      ],
+      "metrics": [
+        "unit",
+        "original-license expiry",
+        "application/review/decision state",
+        "renewed expiry"
+      ],
+      "govmechanism": "NRC initial-license-renewal review; access gap prevents verification in this pass."
+    },
+    {
+      "url": "https://www.nrc.gov/facilities-safety/facility-finder/reactors/pali",
+      "title": "Palisades Nuclear Plant",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "date": "access tested 2026-12-01",
+      "access": "blocked: direct open returned HTTP 403",
+      "claims": [],
+      "limitations": [
+        "No restart completion, operating status, authorization, capacity or generation claim was derived from this blocked page.",
+        "A future status must be corroborated by an NRC decision/status report and EIA operating/generation data."
+      ],
+      "metrics": [
+        "permanent-cease date",
+        "restart licensing state",
+        "authorization",
+        "EIA operating status",
+        "net generation",
+        "net summer MW"
+      ],
+      "govmechanism": "NRC restart oversight/licensing; access gap prevents verification in this pass."
+    }
+  ],
+  "archived_references": [
+    "data/research/fleet-2026-11-22.json",
+    "docs/research/industry-metrics-2026-11-30.md",
+    "data/research/fleet-2026-11-22/source-access-results.json"
+  ],
+  "coverage_gaps": [
+    "No 2050 survival, retirement or renewal-MW total: NRC unit-level status pages were blocked and license authorization is not retirement/operation.",
+    "No advanced-fuel physical inventory, firm reactor allocation, qualified assembly output, first-core/reload delivery schedule, or plant-specific price: public sources are incomplete or aggregate.",
+    "No causal GW inferred from awards, allocations, consortium participation, announcement, license action or scenario benchmark."
+  ],
+  "token_usage": "unknown/not measured"
+}

@@ -39,6 +39,7 @@ export function SiteNav() {
   const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
   const path = (base && pathname.startsWith(base) ? pathname.slice(base.length) : pathname).replace(/\/$/, "") || "/";
   return <nav aria-label="Primary navigation">
+    <a href={`${base}/tracker.html`}>2050 tracker</a>
     {links.map(([label, href]) => <Link key={href} href={href}
       aria-current={(href === "/" ? path === "/" : path === href || path.startsWith(`${href}/`)) ? "page" : undefined}>
       {label}

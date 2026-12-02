@@ -1,5 +1,7 @@
 # Redesign plan: focusing Deployment Core on LWRs and SMRs
 
+> Historical planning context. For current redesign choices, see [the November 30 plan](redesign-2026-11-30.md). Source evidence and past implementation records remain valid on their stated dates.
+
 Status: resolved 2026-08-05. The owner chose a company-centric refocus — the
 race to a gigawatt — which answers this document's three open questions
 without a record filter. See [plan-gigawatt-race.md](plan-gigawatt-race.md).

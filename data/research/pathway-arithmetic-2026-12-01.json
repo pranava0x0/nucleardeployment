@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-01",
+  "kind": "analyst arithmetic sensitivity, not a forecast or causal policy estimate",
+  "baseline_gw": 96.88,
+  "baseline_year": 2025,
+  "target_gw": 400,
+  "target_year": 2050,
+  "basis_assumption": "EIA net summer stock treated as comparable with unspecified target basis for scale only",
+  "gap_gw": 303.12,
+  "formula": "a(k) = k * 2 * gap / (n * (n + 1)); k=1..n",
+  "cases": [
+    {
+      "first_addition_year": 2026,
+      "years": 25,
+      "constant_net_gw_per_year": 12.1248,
+      "ramp_2050_gw_per_year": 23.316923076923075,
+      "ramp_annual_additions": [
+        {
+          "year": 2026,
+          "addition_gw": 0.9326769230769231
+        },
+        {
+          "year": 2027,
+          "addition_gw": 1.8653538461538461
+        },
+        {
+          "year": 2028,
+          "addition_gw": 2.798030769230769
+        },
+        {
+          "year": 2029,
+          "addition_gw": 3.7307076923076923
+        },
+        {
+          "year": 2030,
+          "addition_gw": 4.663384615384615
+        },
+        {
+          "year": 2031,
+          "addition_gw": 5.596061538461538
+        },
+        {
+          "year": 2032,
+          "addition_gw": 6.528738461538461
+        },
+        {
+          "year": 2033,
+          "addition_gw": 7.461415384615385
+        },
+        {
+          "year": 2034,
+          "addition_gw": 8.394092307692308
+        },
+        {
+          "year": 2035,
+          "addition_gw": 9.32676923076923
+        },
+        {
+          "year": 2036,
+          "addition_gw": 10.259446153846154
+        },
+        {
+          "year": 2037,
+          "addition_gw": 11.192123076923076
+        },
+        {
+          "year": 2038,
+          "addition_gw": 12.1248
+        },
+        {
+          "year": 2039,
+          "addition_gw": 13.057476923076923
+        },
+        {
+          "year": 2040,
+          "addition_gw": 13.990153846153847
+        },
+        {
+          "year": 2041,
+          "addition_gw": 14.92283076923077
+        },
+        {
+          "year": 2042,
+          "addition_gw": 15.855507692307691
+        },
+        {
+          "year": 2043,
+          "addition_gw": 16.788184615384615
+        },
+        {
+          "year": 2044,
+          "addition_gw": 17.720861538461538
+        },
+        {
+          "year": 2045,
+          "addition_gw": 18.65353846153846
+        },
+        {
+          "year": 2046,
+          "addition_gw": 19.586215384615386
+        },
+        {
+          "year": 2047,
+          "addition_gw": 20.518892307692308
+        },
+        {
+          "year": 2048,
+          "addition_gw": 21.45156923076923
+        },
+        {
+          "year": 2049,
+          "addition_gw": 22.384246153846153
+        },
+        {
+          "year": 2050,
+          "addition_gw": 23.316923076923075
+        }
+      ]
+    },
+    {
+      "first_addition_year": 2031,
+      "years": 20,
+      "constant_net_gw_per_year": 15.156,
+      "ramp_2050_gw_per_year": 28.86857142857143,
+      "ramp_annual_additions": [
+        {
+          "year": 2031,
+          "addition_gw": 1.4434285714285715
+        },
+        {
+          "year": 2032,
+          "addition_gw": 2.886857142857143
+        },
+        {
+          "year": 2033,
+          "addition_gw": 4.330285714285715
+        },
+        {
+          "year": 2034,
+          "addition_gw": 5.773714285714286
+        },
+        {
+          "year": 2035,
+          "addition_gw": 7.217142857142857
+        },
+        {
+          "year": 2036,
+          "addition_gw": 8.66057142857143
+        },
+        {
+          "year": 2037,
+          "addition_gw": 10.104000000000001
+        },
+        {
+          "year": 2038,
+          "addition_gw": 11.547428571428572
+        },
+        {
+          "year": 2039,
+          "addition_gw": 12.990857142857143
+        },
+        {
+          "year": 2040,
+          "addition_gw": 14.434285714285714
+        },
+        {
+          "year": 2041,
+          "addition_gw": 15.877714285714287
+        },
+        {
+          "year": 2042,
+          "addition_gw": 17.32114285714286
+        },
+        {
+          "year": 2043,
+          "addition_gw": 18.76457142857143
+        },
+        {
+          "year": 2044,
+          "addition_gw": 20.208000000000002
+        },
+        {
+          "year": 2045,
+          "addition_gw": 21.65142857142857
+        },
+        {
+          "year": 2046,
+          "addition_gw": 23.094857142857144
+        },
+        {
+          "year": 2047,
+          "addition_gw": 24.538285714285717
+        },
+        {
+          "year": 2048,
+          "addition_gw": 25.981714285714286
+        },
+        {
+          "year": 2049,
+          "addition_gw": 27.42514285714286
+        },
+        {
+          "year": 2050,
+          "addition_gw": 28.86857142857143
+        }
+      ]
+    },
+    {
+      "first_addition_year": 2036,
+      "years": 15,
+      "constant_net_gw_per_year": 20.208000000000002,
+      "ramp_2050_gw_per_year": 37.89,
+      "ramp_annual_additions": [
+        {
+          "year": 2036,
+          "addition_gw": 2.5260000000000002
+        },
+        {
+          "year": 2037,
+          "addition_gw": 5.0520000000000005
+        },
+        {
+          "year": 2038,
+          "addition_gw": 7.578000000000001
+        },
+        {
+          "year": 2039,
+          "addition_gw": 10.104000000000001
+        },
+        {
+          "year": 2040,
+          "addition_gw": 12.63
+        },
+        {
+          "year": 2041,
+          "addition_gw": 15.156000000000002
+        },
+        {
+          "year": 2042,
+          "addition_gw": 17.682000000000002
+        },
+        {
+          "year": 2043,
+          "addition_gw": 20.208000000000002
+        },
+        {
+          "year": 2044,
+          "addition_gw": 22.734
+        },
+        {
+          "year": 2045,
+          "addition_gw": 25.26
+        },
+        {
+          "year": 2046,
+          "addition_gw": 27.786
+        },
+        {
+          "year": 2047,
+          "addition_gw": 30.312000000000005
+        },
+        {
+          "year": 2048,
+          "addition_gw": 32.838
+        },
+        {
+          "year": 2049,
+          "addition_gw": 35.364000000000004
+        },
+        {
+          "year": 2050,
+          "addition_gw": 37.89
+        }
+      ]
+    }
+  ],
+  "retirement_sensitivities": [
+    {
+      "retirements_gw": 20,
+      "gross_additions_required_gw": 323.12,
+      "gross_average_gw_per_year": 12.9248
+    },
+    {
+      "retirements_gw": 40,
+      "gross_additions_required_gw": 343.12,
+      "gross_average_gw_per_year": 13.7248
+    }
+  ]
+}

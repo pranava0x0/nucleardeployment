@@ -1,0 +1,339 @@
+Uranium Marketing Annual Report - U.S. Energy Information Administration (EIA)
+Skip to sub-navigation
+U.S. Energy Information Administration - EIA - Independent Statistics and Analysis
+Menu
+Statistics
+Analysis
+Tools
+Education
+News
+Search
+Nuclear & Uranium
+Skip to page content
+Overview
+Browse Data
+Status of U.S. nuclear outages (interactive)
+Nuclear power plants
+Uranium & nuclear fuel
+Spent nuclear fuel
+Search by Tag
+Major Topics
+Find by
+Most popular
+Power plants
+Forecasts/projections
+Outages
+Uranium
+All reports
+Alphabetical
+Recurring
+Tag Cloud
+Glossary
+FAQS
+Skip to page content
+See all Uranium Reports
+Uranium Marketing Annual Report
+With Data for 2025
+Release Date:
+July 29, 2026
+Next Release Date:
+July 2027
+full report PDF
+Re-release date August 13, 2026 ( Revision Notice )
+Go
+Back
+Previous reports
+Select Year
+dropdown arrow
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+2016
+2015
+2014
+2013
+2012
+2011
+2010
+2009
+2008
+2007
+2006
+2005
+2004
+2003
+2002
+2001
+2000
+1999
+1998
+1997
+1996
+1995
+1994
+1993
+1992
+Uranium purchases and prices
+Owners and operators of U.S. civilian nuclear power reactors (civilian owner/operators, or COOs) purchased a total of 46.9 million pounds U 3 O 8 e (equivalent a ) of deliveries from U.S. suppliers and foreign suppliers during 2025 at a weighted-average price of $58.46 per pound U 3 O 8 e. The 2025 total of 46.9 million pounds U 3 O 8 e was 16% lower than the 2024 total of 55.9 million pounds U 3 O 8 e. The 2025 weighted-average price U 3 O 8 e of $58.46 per pound U 3 O 8 e was 11% higher than the 2024 weighted-average price of $52.71 per pound U 3 O 8 e (Table 1).
+The largest sources of uranium delivered in 2025 were of foreign origin with Canada as the top source at 32% of total deliveries, followed closely by Kazakhstan (28%) and Australia (15%). Uzbekistan-origin material accounted for 7% of total deliveries, and Namibia-origin accounted for 4% of total deliveries. U.S. material accounted for 7% of total deliveries in 2025, down from 8% in 2024 (Table 3).
+COOs purchased three material types of uranium for 2025 deliveries from 11 sellers (Table 4 and Table 24). During 2025, 13% of the uranium delivered was purchased under spot contracts at a weighted-average price of $76.01 per pound. The remaining 87% was purchased under long-term contracts at a weighted-average price of $55.91 per pound (Table 7). Spot contracts are contracts with a one-time uranium delivery (usually) for the entire contract, and the delivery typically occurs within one year of contract execution (signed date). Long-term contracts are contracts with one or more uranium deliveries to occur at least a year following the contract execution (signed date) and as such may reflect some agreements of short and medium terms as well as longer term.
+New and future uranium contracts
+In 2025, COOs signed 22 new purchase contracts with deliveries in 2025 of 4 million pounds U 3 O 8 e at a weighted-average price of $70.46 per pound (Table 8).
+COOs report minimum and maximum quantities of future deliveries under contract to allow for the option of either decreasing or increasing quantities. At the end of 2025, the maximum uranium deliveries for 2026 through 2035 under existing purchase contracts for COOs totaled 174 million pounds U 3 O 8 e (Table 10). Also at the end of 2025, unfilled uranium market requirements for 2025 through 2035 totaled 186 million pounds U 3 O 8 e (Table 11). These contracted deliveries and unfilled market requirements combined represent the maximum anticipated market requirements of 360 million pounds U 3 O 8 e over the next 10 years for COOs.
+Uranium feed, enrichment services, uranium loaded
+In 2025, COOs delivered 32 million pounds U 3 O 8 e of natural uranium feed to U.S. and foreign enrichers. U.S. enrichment suppliers received 37% of the feed, and the remaining 63% was delivered to foreign enrichment suppliers (Table 13). Thirteen million separative work units (SWU) b were purchased under enrichment services contracts from four sellers in 2025 (Table 16, Table 25). The average price paid by the COOs for the 13 million SWU was $108.70 per SWU in 2025, up 11% from the $97.66 per SWU paid in 2024. In 2025, the U.S.-origin SWU share was 23%, and the foreign-origin SWU accounted for the remaining 77%. Foreign-origin SWU included 26% from Russia, 18% from France, 14% from the United Kingdom, and 8% from the Netherlands (Table 16).
+Uranium in fuel assemblies loaded into U.S. civilian nuclear power reactors during 2025 contained 40.9 million pounds U 3 O 8 e, which is 15% less than the 48.1 million pounds loaded in 2024 (Table 18).
+Uranium foreign purchases/sales and inventories
+U.S. suppliers (brokers, converters, enrichers, fabricators, producers, and traders) and COOs purchase uranium each year from foreign suppliers. Together, foreign purchases totaled 30 million pounds U 3 O 8 e in 2025, and the weighted-average price was $56.80 per pound U 3 O 8 e (Table 19). U.S. suppliers and COOs also sold uranium to foreign suppliers. Together, foreign sales totaled 4 million pounds U 3 O 8 e in 2025, and the weighted-average price was $75.05 per pound U 3 O 8 e (Table 21).
+Year-end commercial uranium inventories represent ownership of uranium in different stages of the nuclear fuel cycle (in-process for conversion, enrichment, or fabrication) at domestic or foreign nuclear fuel facilities. Total U.S. commercial inventories (including inventories owned by COOs, U.S. brokers, converters, enrichers, fabricators, producers, and traders) were 170 million pounds U 3 O 8 e at the end of 2025, a 9% increase from the 156 million pounds at the end of 2024. Commercial uranium inventories owned at the end of 2025 by COOs totaled 118 million pounds U 3 O 8 e, 3% higher than the 115 million pounds in inventories held at the end of 2024. Uranium inventories owned by U.S. suppliers (converters, enrichers, fabricators, producers, brokers, and traders) totaled 51 million pounds U 3 O 8 e at the end of 2025, up 27% from 2024 year-end levels (Table 22).
+Footnote
+a Uranium quantities are expressed in the unit of measure U 3 O 8 e (equivalent). U 3 O 8 e is triuranium octoxide (or uranium concentrate) and the equivalent uranium-component of uranium hexafluoride (UF6) and enriched uranium.
+b Separative work unit (SWU): The standard measure of enrichment services. The effort expended in separating a mass F of feed of assay x f into a mass P of product assay x p and waste of mass W and assay x w is expressed in terms of the number of separative work units needed, given by the expression SWU = WV(x w ) + PV(x p ) - FV(x f ), where V( x ) is the value function , defined as V( x ) = (1 - 2x) 1n((1 - x)/x).
+Top
+Data tables and figures
+Summary
+Table S1a. Uranium purchased by owners and operators of U.S. civilian nuclear power reactors, 2003&ndash;2025 (Table S1a and Figure S1)
+Available formats: PDF XLS
+Table S1b. Weighted-average price of uranium purchased by owners and operators of U.S. civilian nuclear power reactors, 2003&ndash;2025 (Table S1b and Figure S2)
+Available formats: PDF XLS
+Table S2. Uranium feed deliveries, enrichment services, and uranium loaded by owners and operators of U.S. civilian nuclear power reactors, 2003&ndash;2025 (Table S2 and Figures S3 and S4)
+Available formats: PDF XLS
+Table S3a. Foreign purchases, foreign sales, and uranium inventories owned by U.S. suppliers and owners and operators of U.S. civilian nuclear power reactors, 2003&ndash;2025 (Table S3a and Figure S5)
+Available formats: PDF XLS
+Table S3b. Weighted-average price of foreign purchases and foreign sales by U.S. suppliers and owners and operators of U.S. civilian nuclear power reactors, 2003&ndash;2025 (Table S3b and Figure S6)
+Available formats: PDF XLS
+Uranium purchased by owners and operators of U.S. civilian nuclear power reactors
+Table 1. by supplier and delivery year, 2021&ndash;2025 (Table 1 and Figures 1 and 2)
+Available formats: PDF XLS
+Table 2. by origin and delivery year, 2021&ndash;2025 (Table 2 and Figures 3 and 4)
+Available formats: PDF XLS
+Table 3. by origin country and delivery year, 2021&ndash;2025 (Table 3 and Figure 5)
+Available formats: PDF XLS
+Table 4. by origin and material type, 2025 deliveries (Table 4 and Figure 6)
+Available formats: PDF XLS
+Price mechanisms, distributions and contract types
+Table 5. by pricing mechanisms and delivery year, 2024&ndash;2025 (Table 5 and Figure 7)
+Available formats: PDF XLS
+Table 6a. by price and distributed by quantity, 2023&ndash;2025 deliveries (Tables 6a)
+Available formats: PDF XLS
+Table 6b. by price and distributed by purchaser, 2023&ndash;2025 deliveries (Tables 6b)
+Available formats: PDF XLS
+Table 7. by contract type and material type, 2025 deliveries (Table 7)
+Available formats: PDF XLS
+New purchases
+Table 8. Contracts signed in 2025 (Table 8)
+Available formats: PDF XLS
+Table 9. Signed in 2025, by delivery year,
+2026&ndash;2035 (Table 9 and Figure 8)
+Available formats: PDF XLS
+Table 10. In effect at the end 2025, by delivery year, 2026&ndash;2035 (Table 10 and Figure 9)
+Available formats: PDF XLS
+Future deliveries
+Table 11. Unfilled uranium market requirements of owners and operators of U.S. civilian nuclear power reactors, 2025&ndash;2035 (Table 11 and Figure 10)
+Available formats: PDF XLS
+Table 12. Maximum anticipated uranium market requirements of owners and operators of U.S. civilian nuclear power reactors, 2026&ndash;2035, at end of 2025 (Table 12 and Figure 11)
+Available formats: PDF XLS
+Feed for enrichment
+Table 13. by enrichment country and delivery year, 2023&ndash;2025 (Table 13 and Figure 12)
+Available formats: PDF XLS
+Table 14. by origin country and delivery year, 2023&ndash;2025 (Table 14 and Figure 13)
+Available formats: PDF XLS
+Table 15. Shipments to domestic and foreign enrichment suppliers, 2026&ndash;2035 (Table 15 and Figure 14)
+Available formats: PDF XLS
+SWU
+Table 16. Enrichment services by origin country and year, 2021&ndash;2025 (Table 16 and Figure 15)
+Available formats: PDF XLS
+Table 17. Enrichment services by contract type in delivery year, 2025 (Table 17)
+Available formats: PDF XLS
+Loaded uranium
+Table 18. in fuel assemblies by year 2021&ndash;2025 (Table 18 and Figure 16)
+Available formats: PDF XLS
+Foreign purchases and sales
+Table 19. Foreign purchases by delivery year, 2021&ndash;2025 (Table 19 and Figure 17)
+Available formats: PDF XLS
+Table 20. U.S. broker and trader purchases, 2021&ndash;2025 (Table 20 and Figure 18)
+Available formats: PDF XLS
+Table 21. Foreign sales, 2021&ndash;2025 (Table 21 and Figure 19)
+Available formats: PDF XLS
+Commercial inventories
+Table 22. Natural and enriched as of end of year, 2021&ndash;2025 (Table 22 and Figures 20 and 21)
+Available formats: PDF XLS
+Table 23. by owner as of end of year, 2021&ndash;2025 (Table 23 and Figure 22)
+Available formats: PDF XLS
+Sellers
+Table 24. of uranium, 2023&ndash;2025
+Available formats: PDF XLS
+Table 25. of enrichment services, 2023&ndash;2025
+Available formats: PDF XLS
+Inventory distribution
+Table 26. ranked by quantity, 2025
+Available formats: PDF XLS
+More Uranium Reports
+Domestic Uranium Production Quarterly Report
+Domestic Uranium Production Report - Annual
+Top
+About EIA
+Open Data
+Legacy
+Contact Us
+U.S. Energy Information Administration
+1000 Independence Ave., SW
+Washington, DC 20585
+Policies
+Privacy/Security
+Copyright & Reuse
+Accessibility
+Information Quality
+Freedom of Information Act (FOIA)
+Related Sites
+usa.gov
+U.S. Department of Energy
+Stay Connected
+Facebook
+X
+Youtube
+LinkedIn
+Email Updates
+RSS Feeds
+Statistics
+Analysis
+Tools
+Education
+News
+Petroleum & Other Liquids
+Crude oil, gasoline, heating oil, diesel, propane, and other liquids including biofuels and natural gas liquids.
+Natural Gas
+Exploration and reserves, storage, imports and exports, production, prices, sales.
+Electricity
+Sales, revenue and prices, power plants, fuel use, stocks, generation, trade, demand & emissions.
+Coal
+Reserves, production, prices, employment and productivity, distribution, stocks, imports and exports.
+Nuclear & Uranium
+Uranium fuel, nuclear reactors, generation, spent fuel.
+Renewable & Alternative Fuels
+Includes hydropower, solar, wind, geothermal, biomass and ethanol.
+EIA Survey Forms
+Forms EIA uses to collect energy data including descriptions, links to survey instructions, and additional information.
+Total Energy
+Comprehensive data summaries, comparisons, analysis, and projections integrated across all energy sources.
+Monthly Energy Review
+Consumption & Efficiency
+Energy use in homes, commercial buildings, manufacturing, and transportation.
+Residential Energy Consumption Survey (RECS)
+Commercial Buildings Energy Consumption Survey (CBECS)
+Manufacturing Energy Consumption Survey (MECS)
+U.S. States
+State energy information, including overviews, rankings, data, and analyses.
+International
+International energy information, including overviews, rankings, data, and analyses.
+Environment
+Greenhouse gas data, voluntary reporting, electric power plant emissions.
+U.S. Energy-Related Carbon Dioxide Emissions
+Energy-Related Carbon Dioxide Emissions at the State Level
+Analysis and Projections
+Monthly and yearly energy forecasts, analysis of energy topics, financial analysis, congressional reports.
+Short-Term Energy Outlook
+Annual Energy Outlook
+Special Reports
+Special market analysis and/or data requests.
+EIA-112 Residential Utility Disconnections
+SHIP Act
+Energy & Financial Markets: What Drives Crude Oil Prices?
+International
+International energy analyses.
+Regional Analysis Briefs
+Country Analysis Briefs
+World Oil Transit Chokepoints
+OPEC Revenue
+Global Energy Security Data
+Data Tools, Apps, & Maps
+Tools to customize searches, view specific data sets, study detailed documentation, and access time-series data.
+Open Data
+EIA's free and open data available as API, Excel add-in, bulk files, and widgets
+EIA Beta
+Come test out some of the products still in development and let us know what you think!
+Open Source Code
+EIA's open source code, available on GitHub.
+All Reports & Products
+Email Updates
+Sign up for email subscriptions to receive messages about specific EIA products
+RSS Feeds
+Subscribe to feeds for updates on EIA products including Today in Energy and What's New.
+Follow us. . .
+A-Z Index
+A |
+B |
+C |
+D |
+E |
+F |
+G |
+H |
+I |
+J |
+K |
+L |
+M |
+N |
+O |
+P |
+Q |
+R |
+S |
+T |
+U |
+V |
+W |
+XYZ
+Energy Explained
+What is Energy?
+Units & Calculators
+U.S. Energy Facts
+Use of Energy
+Energy & Environment
+Petroleum
+Hydrocarbon Gas Liquids
+Natural Gas
+Coal
+Nuclear
+Electricity
+Hydrogen
+Hydropower
+Biofuels
+Biomass
+Wind
+Geothermal
+Solar
+For Teachers
+Lesson plans, science fair experiments, field trips, teacher guide, and career corner.
+Glossary
+FAQs
+Coal
+Conversion & Equivalents
+Oil/Petroleum
+Diesel
+Electricity
+Environment
+Gasoline
+General Energy
+Natural Gas
+Nuclear
+Prices
+Renewables
+What's New?
+Petroleum Marketing Monthly
+Dec 01, 2026
+West Coast Transportation Fuels Markets
+Nov 30, 2026
+Natural Gas Annual
+Nov 30, 2026
+Press Room
+Press Releases
+Congressional Testimony
+Presentations
+Events

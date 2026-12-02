@@ -1,0 +1,48 @@
+{
+  "browser": "Chrome via installed Playwright (native browser-control tool unavailable)",
+  "report": [
+    {
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "projects": 28,
+      "actions": 8,
+      "overflow": false,
+      "flows": "chart views; 8 policy selections; search/region/role; empty reset; detail; Back; old bookmark; unknown route; keyboard skip",
+      "colors": {
+        "foreground": "rgb(242, 243, 233)",
+        "background": "rgb(20, 27, 25)"
+      }
+    },
+    {
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "projects": 28,
+      "actions": 8,
+      "overflow": false,
+      "flows": "chart views; 8 policy selections; search/region/role; empty reset; detail; Back; old bookmark; unknown route; keyboard skip",
+      "colors": {
+        "foreground": "rgb(242, 243, 233)",
+        "background": "rgb(20, 27, 25)"
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "projects": 28,
+      "actions": 8,
+      "overflow": false,
+      "flows": "chart views; 8 policy selections; search/region/role; empty reset; detail; Back; old bookmark; unknown route; keyboard skip",
+      "colors": {
+        "foreground": "rgb(242, 243, 233)",
+        "background": "rgb(20, 27, 25)"
+      }
+    }
+  ],
+  "errors": []
+}

@@ -145,3 +145,8 @@
 - 2026-11-22 — REVIEW-017 (fixed): Final nuclear review found stale Oklo review language, DOE-owned-site wording, a NuScale exclusivity claim, and modeled LCOE called an actual in a second field. Reconciled methodology, proof and financing copy with the underlying sources; exact quotes remain unchanged.
 - 2026-11-22 — REVIEW-018 (fixed): Comparison facts were hidden behind six-company and per-family disclosures, mobile annual values required sideways scrolling, and direct section links could land on a closed disclosure. Show the full board, open family/finance comparisons, provide labeled mobile annual values, and reveal hash targets in one action. Browser tests exercise initial, filtered, navigation-return and repeat-anchor flows.
 - 2026-11-22 — REVIEW-019 (fixed): Writing review found a master framework described as a committed fleet and unsupported certainty in sector advice. Separate framework ceilings from plant contracts and replace prediction/metaphor with specific requirements and labeled assessments.
+
+- 2026-11-30 — PREVIEW-001 (fixed): The standalone design depended on the root
+  background, allowing the dark app-preview canvas behind dark text. The content
+  wrapper now explicitly paints light paper and dark text, with a light color scheme.
+  Verify computed colors and the embedded preview rather than only a normal browser.

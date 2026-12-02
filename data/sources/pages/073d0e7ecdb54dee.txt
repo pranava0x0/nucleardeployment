@@ -1,0 +1,217 @@
+Plant Vogtle Unit 4 begins commercial operation -
+U.S. Energy Information Administration (EIA)
+Skip to sub-navigation
+U.S. Energy Information Administration - EIA - Independent Statistics and Analysis
+Menu
+Statistics
+Analysis
+Tools
+Education
+News
+Search
+Today in Energy
+Skip to page content
+Recent articles
+Browse by tag
+liquid fuels
+natural gas
+electricity
+oil/petroleum
+production/supply
+crude oil
+consumption/demand
+generation
+prices
+map
+states
+exports/imports
+international
+coal
+renewables
+weather
+forecasts/projections
+gasoline
+capacity
+steo (short-term energy outlook)
+Prices
+Archive
+About
+Glossary
+FAQS
+In-brief analysis
+May 1, 2024
+Plant Vogtle Unit 4 begins commercial operation
+Data source: U.S. Energy Information Administration, Annual Electric Generator Report
+Georgia Power announced this week that the 1,114-megawatt (MW) Unit 4 nuclear power reactor at Plant Vogtle near Waynesboro, Georgia, entered into commercial operation after connecting to the power grid in March 2024 . The commercial start of Unit 4 completes the 11-year expansion project at Plant Vogtle. No nuclear reactors are under construction now in the United States.
+Vogtle Unit 3 began commercial operation in July 2023 . The plant’s first two reactors, with a combined 2,430 MW of nameplate capacity , began operations in 1987 and 1989. The two new reactors bring Plant Vogtle’s total generating capacity to nearly 5 gigawatts (GW), surpassing the 4,210-MW Palo Verde plant in Arizona and making Vogtle’s four units the largest nuclear power plant in the United States.
+Construction at the two new reactor sites began in 2009 . Originally expected to cost $14 billion and begin commercial operation in 2016 (Vogtle 3) and in 2017 (Vogtle 4), the project ran into significant construction delays and cost overruns. Georgia Power now estimates the total cost of the project to be more than $30 billion .
+The commercial operating date is when builders hand over a reactor to the plant owner or operator, declaring the reactor to be officially in commercial operation.
+With a total installed capacity of about 97 GW, the largest commercial nuclear generating fleet of any country is located in the United States. The fleet of operating nuclear power reactors accounted for nearly 19% of domestic electricity production in 2023, making nuclear the second-largest source of U.S. electricity generation after natural gas, which accounted for 43% of electricity generation in the United States last year.
+Electricity generation from nuclear reactors doesn’t produce CO 2 emissions and can provide baseload power that would otherwise largely come from coal- and natural gas-fired plants. Although a number of nuclear reactors have retired in recent years, interest in nuclear power as an energy resource to help reduce the carbon footprint of the U.S. electric power sector has increased recently.
+Both Vogtle Units 3 and 4 use a newer reactor design, the Westinghouse AP1000 . This reactor has a smaller footprint and simpler design than previous generation reactor technologies. It also features passive safety systems that are intended to shut down the reactor without any operator action or external power source.
+Vogtle Units 3 and 4 are the first and only U.S. deployments of the AP1000 Generation III+ reactor. Two other Westinghouse AP1000 reactors were planned for a nuclear power plant in South Carolina, but utilities there halted construction in 2017.
+More information about U.S. nuclear capacity and generation is available on our U.S. Nuclear Generation and Generating Capacity web page.
+Principal contributor: Slade Johnson
+Tags:
+nuclear , generation , electricity , power plants , states , Georgia
+More recent articles &rsaquo;
+About EIA
+Open Data
+Legacy
+Contact Us
+U.S. Energy Information Administration
+1000 Independence Ave., SW
+Washington, DC 20585
+Policies
+Privacy/Security
+Copyright & Reuse
+Accessibility
+Information Quality
+Freedom of Information Act (FOIA)
+Related Sites
+usa.gov
+U.S. Department of Energy
+Stay Connected
+Facebook
+X
+Youtube
+LinkedIn
+Email Updates
+RSS Feeds
+Statistics
+Analysis
+Tools
+Education
+News
+Petroleum & Other Liquids
+Crude oil, gasoline, heating oil, diesel, propane, and other liquids including biofuels and natural gas liquids.
+Natural Gas
+Exploration and reserves, storage, imports and exports, production, prices, sales.
+Electricity
+Sales, revenue and prices, power plants, fuel use, stocks, generation, trade, demand & emissions.
+Coal
+Reserves, production, prices, employment and productivity, distribution, stocks, imports and exports.
+Nuclear & Uranium
+Uranium fuel, nuclear reactors, generation, spent fuel.
+Renewable & Alternative Fuels
+Includes hydropower, solar, wind, geothermal, biomass and ethanol.
+EIA Survey Forms
+Forms EIA uses to collect energy data including descriptions, links to survey instructions, and additional information.
+Total Energy
+Comprehensive data summaries, comparisons, analysis, and projections integrated across all energy sources.
+Monthly Energy Review
+Consumption & Efficiency
+Energy use in homes, commercial buildings, manufacturing, and transportation.
+Residential Energy Consumption Survey (RECS)
+Commercial Buildings Energy Consumption Survey (CBECS)
+Manufacturing Energy Consumption Survey (MECS)
+U.S. States
+State energy information, including overviews, rankings, data, and analyses.
+International
+International energy information, including overviews, rankings, data, and analyses.
+Environment
+Greenhouse gas data, voluntary reporting, electric power plant emissions.
+U.S. Energy-Related Carbon Dioxide Emissions
+Energy-Related Carbon Dioxide Emissions at the State Level
+Analysis and Projections
+Monthly and yearly energy forecasts, analysis of energy topics, financial analysis, congressional reports.
+Short-Term Energy Outlook
+Annual Energy Outlook
+Special Reports
+Special market analysis and/or data requests.
+EIA-112 Residential Utility Disconnections
+SHIP Act
+Energy & Financial Markets: What Drives Crude Oil Prices?
+International
+International energy analyses.
+Regional Analysis Briefs
+Country Analysis Briefs
+World Oil Transit Chokepoints
+OPEC Revenue
+Global Energy Security Data
+Data Tools, Apps, & Maps
+Tools to customize searches, view specific data sets, study detailed documentation, and access time-series data.
+Open Data
+EIA's free and open data available as API, Excel add-in, bulk files, and widgets
+EIA Beta
+Come test out some of the products still in development and let us know what you think!
+Open Source Code
+EIA's open source code, available on GitHub.
+All Reports & Products
+Email Updates
+Sign up for email subscriptions to receive messages about specific EIA products
+RSS Feeds
+Subscribe to feeds for updates on EIA products including Today in Energy and What's New.
+Follow us. . .
+A-Z Index
+A |
+B |
+C |
+D |
+E |
+F |
+G |
+H |
+I |
+J |
+K |
+L |
+M |
+N |
+O |
+P |
+Q |
+R |
+S |
+T |
+U |
+V |
+W |
+XYZ
+Energy Explained
+What is Energy?
+Units & Calculators
+U.S. Energy Facts
+Use of Energy
+Energy & Environment
+Petroleum
+Hydrocarbon Gas Liquids
+Natural Gas
+Coal
+Nuclear
+Electricity
+Hydrogen
+Hydropower
+Biofuels
+Biomass
+Wind
+Geothermal
+Solar
+For Teachers
+Lesson plans, science fair experiments, field trips, teacher guide, and career corner.
+Glossary
+FAQs
+Coal
+Conversion & Equivalents
+Oil/Petroleum
+Diesel
+Electricity
+Environment
+Gasoline
+General Energy
+Natural Gas
+Nuclear
+Prices
+Renewables
+What's New?
+Petroleum Marketing Monthly
+Dec 01, 2026
+West Coast Transportation Fuels Markets
+Nov 30, 2026
+Natural Gas Annual
+Nov 30, 2026
+Press Room
+Press Releases
+Congressional Testimony
+Presentations
+Events

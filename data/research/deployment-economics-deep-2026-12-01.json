@@ -1,0 +1,128 @@
+{
+  "researchDate": "2026-12-01",
+  "scope": "Construction delivery, repeat orders, financing, offtake, capital cost, workforce, and manufacturing conditions relevant to a U.S. 400 GW total-capacity fleet in 2050",
+  "method": "Read archived industry-metrics and financing-landscape notes first; opened ten substantive primary sources. Claims are paraphrased and policy mechanisms are analytical, not quantified causal GW estimates.",
+  "searchQueries": [
+    "site:energy.gov advanced nuclear liftoff update 2024 orderbook N stamp 2030 construction",
+    "site:southerncompany.com Vogtle 3 4 capital costs commercial operation 2024 annual report",
+    "site:opg.com Darlington SMR final investment decision 2025 cost four units",
+    "site:sizewellc.com final investment decision regulated asset base cost July 2025",
+    "site:southerncompany.com 2024 annual report Vogtle units 3 4 estimated capital costs actual 2024",
+    "site:eia.gov Vogtle unit 4 commercial operation 2024 cost schedule original",
+    "site:kairospower.com Google Kairos master plant development agreement 500 MW 2035",
+    "site:energy.gov 2025 energy employment report nuclear workforce hiring difficulty",
+    "site:sec.gov UAMPS NuScale project terminated insufficient subscription 2023 8K"
+  ],
+  "sources": [
+    {
+      "url": "https://www.energy.gov/sites/default/files/2025-07/LIFTOFF_DOE_Advanced-Nuclear-Update.pdf#page=61",
+      "title": "Pathways to Commercial Liftoff: Advanced Nuclear (update)",
+      "publisher": "U.S. Department of Energy",
+      "date": "2024-09",
+      "access": "Web indexed PDF opened; bare URL probe returned 404, but indexed page-fragment result was readable on 2026-12-01",
+      "claims": ["Proposes 5–10 same-design orders as a supplier signal.", "Its 2024 assessment identifies an approximately 3 GW/year N-stamp capacity constraint and no domestic large AP1000 forgings.", "Identifies design maturity, rework and repeat teams as cost factors."],
+      "limitations": ["Scenario, not measured 2026 capacity or a 400 GW forecast."],
+      "metrics": ["5–10 proposed orders", "approximately 3 GW/year assessed constraint"],
+      "governmentMechanism": "Assess supplier qualification, training and milestone support against verified project baselines."
+    },
+    {
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=61963",
+      "title": "Plant Vogtle Unit 4 begins commercial operation",
+      "publisher": "U.S. Energy Information Administration",
+      "date": "2024-05-01",
+      "access": "Opened readable HTML on 2026-12-01",
+      "claims": ["Vogtle 3 began commercial operation July 2023 and Vogtle 4 in April 2024.", "EIA describes an original $14 billion estimate and 2016/2017 operation expectations, versus a later estimate over $30 billion and an 11-year expansion."],
+      "limitations": ["The over-$30-billion figure is EIA's dated account of Georgia Power's estimate, not a final audited project cost.", "Two units are a delivery case, not a national cost distribution."],
+      "metrics": ["Unit 4 1,114 MW", "2016 and 2017 original operation expectations", "July 2023 and April 2024 commercial-operation dates", "$14 billion original versus over $30 billion later estimate"],
+      "governmentMechanism": "Track commercial operation and comparable cost/schedule baselines; use overrun evidence when designing federal credit or cost-share exposure."
+    },
+    {
+      "url": "https://www.opg.com/news-resources/newsroom/our-stories/story/darlington-refurb-construction-completed-ahead-of-schedule-under-budget/",
+      "title": "Darlington Refurbishment construction completed ahead of schedule, under budget",
+      "publisher": "Ontario Power Generation",
+      "date": "2026-02-02",
+      "access": "Opened readable HTML on 2026-12-01",
+      "claims": ["OPG said construction on the four-unit refurbishment was complete and forecast to finish four months early and C$150 million below its C$12.8 billion budget.", "OPG described advance planning, a full-scale mock-up and worker training; final testing before full commercial return of the last unit remained."],
+      "limitations": ["Owner account with forecast finish figures at publication date.", "Refurbishment sustains existing generation and cannot be counted as new-build additions."],
+      "metrics": ["Four existing units", "C$12.8 billion budget", "C$150 million forecast underrun", "four months forecast early"],
+      "governmentMechanism": "Make repeat-work training, mock-ups and comparable delivery baselines eligible evidence for milestone support; distinguish retained fleet from new MW."
+    },
+    {
+      "url": "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/",
+      "title": "Darlington New Nuclear Project",
+      "publisher": "Ontario Power Generation",
+      "date": "2026-11-10 project update",
+      "access": "Opened readable HTML on 2026-12-01",
+      "claims": ["Unit 1 nuclear basemat was installed in April 2026 and construction continues.", "OPG now expects Unit 1 to miss the earlier October 2030 commercial-operation target and prior budget because of remaining engineering, construction execution and supply-chain performance."],
+      "limitations": ["No replacement budget or operation date yet; OPG expects assessment substantially complete by mid-2027.", "Site progress does not establish future fleet delivery."],
+      "metrics": ["Four planned units up to 1,200 MW", "October 2030 former Unit 1 target", "April 2026 basemat", "mid-2027 expected reassessment"],
+      "governmentMechanism": "Require updated design-maturity, cost, schedule and supplier evidence after a baseline reset; do not count licensed construction as commercial generation."
+    },
+    {
+      "url": "https://www.sizewellc.com/news-views/final-investment-decision-reached-for-sizewell-c-the-biggest-british-clean-energy-project-in-a-generation/",
+      "title": "Final Investment Decision reached for Sizewell C",
+      "publisher": "Sizewell C",
+      "date": "2025-07-22",
+      "access": "Opened readable HTML on 2026-12-01",
+      "claims": ["UK government granted FID and took an initial 44.9% equity stake.", "The project uses a regulated asset base with payments during construction and a roughly £38 billion capital-cost estimate in 2024 prices."],
+      "limitations": ["Project sponsor's cost and projected Hinkley replication benefits are forecasts.", "UK customer and state risk allocation is jurisdiction-specific and cannot be applied directly to U.S. projects."],
+      "metrics": ["£38 billion estimated capital cost, 2024 prices", "44.9% initial government equity stake", "about £1 per household per month stated during construction"],
+      "governmentMechanism": "Consider public equity and regulated construction-period revenues to lower financing risk while disclosing customer payments and overrun allocation."
+    },
+    {
+      "url": "https://www.sizewellc.com/news-views/sizewell-c-reaches-financial-close-with-5-billion-export-credit-backed-debt-raise-and-strong-investment-grade-credit-rating/",
+      "title": "Sizewell C reaches Financial Close",
+      "publisher": "Sizewell C",
+      "date": "2025-11-04",
+      "access": "Opened readable HTML on 2026-12-01",
+      "claims": ["The sponsor announced financial close following July FID, with a £5 billion export-credit-backed debt raise and £500 million working-capital facility.", "The RAB permits regulated revenue during construction; 13 banks participated in the debt raise."],
+      "limitations": ["Financial close and flowing funds precede physical completion and operation.", "Sponsor/government estimates of savings are prospective."],
+      "metrics": ["£5 billion debt raise", "£500 million working-capital facility", "13 participating banks"],
+      "governmentMechanism": "Separate FID, debt close, draw and operation in public reporting; export credit can complement regulated revenue and equity."
+    },
+    {
+      "url": "https://www.energy.gov/articles/department-energy-announces-american-nuclear-supply-chain-loans",
+      "title": "Department of Energy Announces American Nuclear Supply Chain Loans",
+      "publisher": "U.S. Department of Energy",
+      "date": "2026-06-23",
+      "access": "Opened readable HTML on 2026-12-01",
+      "claims": ["DOE issued a $17.5 billion conditional commitment for up to five loans supporting two AP1000 units per eligible project.", "Each project needs $500 million upfront equity from Westinghouse and $500 million from its partner before DOE loan access.", "Seven potential partners had signed letters of intent; definitive documents and funding remain conditional."],
+      "limitations": ["Announcement is not an executed project FID, loan disbursement or reactor operation.", "The objective is ten reactors under construction by 2030; any acceleration claim is DOE's projection."],
+      "metrics": ["$17.5 billion conditional loan program", "up to five two-reactor projects", "$1 billion upfront project equity each", "seven partner LOIs", "2030 construction-start objective"],
+      "governmentMechanism": "Use conditional credit to support long-lead component orders, with equity and other conditions before funding; report each loan and project gate separately."
+    },
+    {
+      "url": "https://www.kairospower.com/updates/google-kairos-power-tva-collaborate-to-meet-americas-growing-energy-needs",
+      "title": "Google, Kairos Power, TVA Collaborate to Meet America's Growing Energy Needs",
+      "publisher": "Kairos Power, with Google and TVA",
+      "date": "2025-08-18",
+      "access": "Opened readable HTML on 2026-12-01",
+      "claims": ["Kairos and TVA announced a PPA for up to 50 MW from Hermes 2, connected to Google's data-center clean-energy demand.", "Hermes 2 was scheduled for 2030 and sits within a broader 500 MW by 2035 deployment ambition."],
+      "limitations": ["Project-side announcement; PPA tariff, completion conditions and financing are not disclosed here.", "PPA and fleet target are not operating capacity."],
+      "metrics": ["Up to 50 MW PPA", "2030 scheduled Hermes 2 operation", "500 MW broader 2035 ambition"],
+      "governmentMechanism": "Enable long-term offtake aggregation and separately track PPA, financing, construction and operating milestones."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296623000256/uampsnuscalejointpressre.htm",
+      "title": "UAMPS and NuScale Power Agree to Terminate the Carbon Free Power Project",
+      "publisher": "UAMPS and NuScale, filed with U.S. Securities and Exchange Commission",
+      "date": "2023-11-08",
+      "access": "Opened readable SEC exhibit on 2026-12-01",
+      "claims": ["The parties mutually ended the CFPP because sufficient subscription to continue toward deployment appeared unlikely."],
+      "limitations": ["Joint party explanation, not a full independent account of cost or subscription history.", "Does not quantify a general cancellation rate."],
+      "metrics": ["Termination date 2023-11-08", "Subscription described as insufficient without a disclosed percentage in this exhibit"],
+      "governmentMechanism": "Condition deployment finance on evidenced buyer commitments and updated economics; do not treat R&D or design approval as an offtake substitute."
+    },
+    {
+      "url": "https://www.energy.gov/sites/default/files/2025-08/National%20USEER_08282025.pdf#page=103",
+      "title": "2025 United States Energy & Employment Report",
+      "publisher": "U.S. Department of Energy",
+      "date": "2025-08",
+      "access": "Opened readable indexed PDF on 2026-12-01",
+      "claims": ["The report counted 57,900 nuclear electric-power-generation workers in 2024.", "In its 2024 employer survey, 85% of nuclear construction firms reported at least some hiring difficulty and 63% of nuclear manufacturing firms said hiring was very difficult."],
+      "limitations": ["Employer perceptions from 2024, not a 2026 headcount or project-specific labor shortage.", "Nuclear EPG includes several industries and differs from broader nuclear workforce estimates."],
+      "metrics": ["57,900 nuclear EPG workers in 2024", "85% nuclear construction employers with some hiring difficulty", "63% nuclear manufacturing employers reporting very difficult hiring"],
+      "governmentMechanism": "Target craft training and apprenticeships to measured occupations and regions; monitor actual hires and retention rather than assuming national percentages predict a project's schedule."
+    }
+  ]
+}

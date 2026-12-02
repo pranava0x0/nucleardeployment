@@ -1,0 +1,218 @@
+{
+  "title": "Industry priorities and measurable metrics for Deployment Core redesign",
+  "researched_at": "2026-11-30",
+  "scope": "U.S.-oriented primary-source research on metric feasibility. Retained sources were opened/read; primary-source project records are examples, not a deployment census.",
+  "source_count": 12,
+  "sources": [
+    {
+      "id": "doe-liftoff-advanced-nuclear-2025",
+      "title": "Pathways to Commercial Liftoff: Advanced Nuclear",
+      "publisher": "U.S. Department of Energy",
+      "published_date": "2025-07 (document file date)",
+      "url": "https://www.energy.gov/sites/default/files/2025-07/LIFTOFF_DOE_Advanced-Nuclear.pdf#page=8",
+      "accessed_at": "2026-11-30",
+      "source_type": "DOE report",
+      "exact_supporting_excerpt": "Delivery of projects on-time and on-budget (i.e., ± 20%) will be essential for generating sustained demand and commercial momentum.",
+      "supports": [
+        "delivery baseline",
+        "committed orderbook",
+        "national workforce/fuel/supply-chain/licensing/waste constraints"
+      ]
+    },
+    {
+      "id": "doe-liftoff-advanced-nuclear-update-2025",
+      "title": "Pathways to Commercial Liftoff: Advanced Nuclear Update",
+      "publisher": "U.S. Department of Energy",
+      "published_date": "2025-07 (document file date)",
+      "url": "https://www.energy.gov/sites/default/files/2025-07/LIFTOFF_DOE_Advanced-Nuclear-Update.pdf#page=61",
+      "accessed_at": "2026-11-30",
+      "source_type": "DOE report",
+      "exact_supporting_excerpt": "With the capacity of domestic vendors that meet the quality requirements of commercial nuclear reactors (N-stamp certified), the US will be strained to provide support for adding 3 GW per year of new nuclear power to the grid.",
+      "supports": [
+        "fuel-fabrication caveats",
+        "large-forging constraint",
+        "supplier-readiness treatment"
+      ]
+    },
+    {
+      "id": "doe-haleu-allocation-page-2026",
+      "title": "U.S. Department of Energy HALEU Allocation Process",
+      "publisher": "U.S. Department of Energy",
+      "published_date": "last updated 2026-07-23",
+      "url": "https://www.energy.gov/ne/us-department-energy-haleu-allocation-process",
+      "accessed_at": "2026-11-30",
+      "source_type": "DOE programme page",
+      "exact_supporting_excerpt": "HALEU is not currently available from domestic suppliers, and gaps in supply could delay the deployment of advanced reactors.",
+      "supports": [
+        "HALEU allocation status",
+        "fuel as a deployment gate"
+      ],
+      "interpretation_limit": "July general availability language is not a measured November inventory. The November 24 H Canyon preparation update is future supply, not delivered fuel."
+    },
+    {
+      "id": "doe-haleu-allocation-process-2025",
+      "title": "High-Assay Low-Enriched Uranium (HALEU) Allocation Process",
+      "publisher": "U.S. Department of Energy",
+      "published_date": "2025-08-28 (document file date)",
+      "url": "https://www.energy.gov/sites/default/files/2025-08/HALEU%20Allocation%20Process%2008282025%20%28Final%29_0.pdf#page=3",
+      "accessed_at": "2026-11-30",
+      "source_type": "DOE programme document",
+      "exact_supporting_excerpt": "Whether the request provides a well-developed schedule with milestones clearly describing the status of licensing and regulatory approaches needed to support utilization.",
+      "supports": [
+        "allocation is conditional",
+        "fuel-use capability evidence",
+        "schedule evidence"
+      ]
+    },
+    {
+      "id": "eia-nuclear-data-2026",
+      "title": "Nuclear & Uranium Data",
+      "publisher": "U.S. Energy Information Administration",
+      "published_date": "release dates vary; page observed 2026-11-30",
+      "url": "https://www.eia.gov/nuclear/data.php",
+      "accessed_at": "2026-11-30",
+      "source_type": "EIA data catalogue",
+      "exact_supporting_excerpt": "Daily status of U.S. nuclear plants with summary and plant-specific data on percentage output, outage amount, and capacity.",
+      "supports": [
+        "daily-output-and-outage",
+        "monthly generation",
+        "uranium and spent-fuel data coverage"
+      ]
+    },
+    {
+      "id": "eia-plant-data-faq-2026",
+      "title": "Does EIA have data on each power plant in the United States?",
+      "publisher": "U.S. Energy Information Administration",
+      "published_date": "not stated",
+      "url": "https://www.eia.gov/tools/faqs/faq.php?id=767",
+      "accessed_at": "2026-11-30",
+      "source_type": "EIA methodology FAQ",
+      "exact_supporting_excerpt": "Data on monthly cooling water use at power plants is available in Excel files.",
+      "supports": [
+        "plant-level capacity/generation",
+        "water-data feasibility",
+        "API availability"
+      ]
+    },
+    {
+      "id": "eia-860m-2026-11",
+      "title": "Preliminary Monthly Electric Generator Inventory (EIA-860M)",
+      "publisher": "U.S. Energy Information Administration",
+      "published_date": "2026-11-24",
+      "url": "https://www.eia.gov/electricity/data/eia860m/",
+      "accessed_at": "2026-11-30",
+      "source_type": "EIA monthly inventory",
+      "exact_supporting_excerpt": "The monthly survey Form EIA-860M... monitors the current status of existing and proposed generating units at electric power plants with 1 megawatt or greater of combined nameplate capacity.",
+      "supports": [
+        "generator status",
+        "proposed/retired inventory",
+        "preliminary-data caveat"
+      ]
+    },
+    {
+      "id": "eia-electric-power-annual-tech-notes-2025",
+      "title": "Electric Power Annual Technical Notes",
+      "publisher": "U.S. Energy Information Administration",
+      "published_date": "2025-10",
+      "url": "https://www.eia.gov/electricity/annual/pdf/tech_notes.pdf#page=18",
+      "accessed_at": "2026-11-30",
+      "source_type": "EIA methodology report",
+      "exact_supporting_excerpt": "The monthly capacity factor calculation includes all operating electric generators which operated for the entire month using the net generation reported on the Form EIA-923 and the net summer capacity reported on the Form EIA-860.",
+      "supports": [
+        "capacity-factor formula",
+        "first/retirement-month caveat"
+      ],
+      "interpretation_limit": "Use the published factor or implement its exact population, period and rated-capacity denominator. Year-end capacity alone is not a universal denominator; do not adjust the denominator for outages."
+    },
+    {
+      "id": "doe-useer-2025",
+      "title": "2025 United States Energy & Employment Report",
+      "publisher": "U.S. Department of Energy",
+      "published_date": "2025-08",
+      "url": "https://www.energy.gov/sites/default/files/2025-08/National%20USEER_08282025.pdf#page=103",
+      "accessed_at": "2026-11-30",
+      "source_type": "DOE workforce report",
+      "exact_supporting_excerpt": "Within Nuclear EPG... Over half (63%) of Manufacturing employers reported hiring was ‘very difficult.’",
+      "supports": [
+        "workforce context",
+        "hiring-difficulty caveat"
+      ]
+    },
+    {
+      "id": "doe-american-nuclear-supply-chain-loans-2026",
+      "title": "Department of Energy Announces American Nuclear Supply Chain Loans",
+      "publisher": "U.S. Department of Energy",
+      "published_date": "2026-06-23",
+      "url": "https://www.energy.gov/articles/department-energy-announces-american-nuclear-supply-chain-loans?trk=article-ssr-frontend-pulse_little-text-block",
+      "accessed_at": "2026-11-30",
+      "source_type": "DOE announcement",
+      "exact_supporting_excerpt": "DOE and the company must satisfy certain technical, legal, environmental, and financial conditions before the Department enters definitive financing documents and funds the loan.",
+      "supports": [
+        "conditional-commitment distinction",
+        "equity-before-draw",
+        "long-lead procurement"
+      ]
+    },
+    {
+      "id": "doe-palisades-project-page-2026",
+      "title": "Palisades",
+      "publisher": "U.S. Department of Energy",
+      "published_date": "last updated 2026-10-29",
+      "url": "https://www.energy.gov/edf/palisades",
+      "accessed_at": "2026-11-30",
+      "source_type": "DOE project page",
+      "exact_supporting_excerpt": "In September 2024, the U.S. Department of Energy (DOE) announced the closing of a $1.52 billion loan to Holtec Palisades, LLC.",
+      "supports": [
+        "financial-close status",
+        "restart distinction",
+        "public finance field"
+      ]
+    },
+    {
+      "id": "doe-palisades-fourth-disbursement-2025",
+      "title": "DOE Approves Fourth Loan Disbursement to Restart the Palisades Nuclear Plant",
+      "publisher": "U.S. Department of Energy",
+      "published_date": "2025-06-20",
+      "url": "https://www.energy.gov/articles/doe-approves-fourth-loan-disbursement-restart-palisades-nuclear-plant",
+      "accessed_at": "2026-11-30",
+      "source_type": "DOE announcement",
+      "exact_supporting_excerpt": "To date, $251,878,038 of DOE guaranteed loan funds have been disbursed to Holtec.",
+      "supports": [
+        "drawn-vs-committed debt",
+        "finance milestone treatment"
+      ]
+    }
+  ],
+  "blocked_or_excluded_seams": [
+    {
+      "surface": "NRC licensing, environmental-review, waste and public-involvement pages",
+      "status": "blocked",
+      "checked_at": "2026-11-30",
+      "detail": "Direct web retrieval returned 403. Search snippets indicated relevant current material, but these pages are not included in retained evidence. Use docket documents or manual browser capture in a future pass."
+    },
+    {
+      "surface": "IEA/NEA international financing and policy reports",
+      "status": "excluded_by_scope",
+      "checked_at": "2026-11-30",
+      "detail": "Not needed to establish the U.S. source/data feasibility proposed here; avoided a broader international forecast in this capped pass."
+    },
+    {
+      "surface": "Project-level financial-model inputs, PPA price, fuel inventory, labor productivity, supplier reservations and detailed interconnection cost allocation",
+      "status": "structural_public_data_gap",
+      "checked_at": "2026-11-30",
+      "detail": "These are commonly confidential or non-comparable. Do not manufacture estimates or turn their absence into a negative deployment claim."
+    }
+  ],
+  "inferences": [
+    {
+      "claim": "A redesign should use a dependency ledger instead of one readiness score.",
+      "basis": "Inference from DOE's distinct financing, delivery, workforce, fuel, component, licensing and waste constraints plus different EIA operational-data coverage.",
+      "label": "inference"
+    },
+    {
+      "claim": "Closed financing and loan draws should be separate visible states.",
+      "basis": "Inference supported by DOE's separate Palisades financial-close and disbursement records.",
+      "label": "inference"
+    }
+  ]
+}

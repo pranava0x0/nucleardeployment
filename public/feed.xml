@@ -6,7 +6,21 @@
     <atom:link href="https://pranava0x0.github.io/nucleardeployment/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Dated evidence events for U.S. new-design nuclear: criticalities, construction starts, permits, raises, awards, and loans. Each item links the document behind it. Dates keep the source's own precision in the title.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 19 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>2026-11-30 · NANO Nuclear Energy: NANO reported it secured KRONOS fuel-qualification testing at NRG PALLAS&apos; High Flux Reactor, targeted for the second half of 2027.</title>
+      <link>https://www.globenewswire.com/news-release/2026/11/30/3412452/0/en/nano-nuclear-reports-fy-2026-financial-results-and-provides-business-update.html</link>
+      <guid isPermaLink="false">https://www.globenewswire.com/news-release/2026/11/30/3412452/0/en/nano-nuclear-reports-fy-2026-financial-results-and-provides-business-update.html#2026-11-30#Program selection / agreement#NANO reported it secured KRONOS fuel-qua</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Company-reported test arrangement and future target; no completed irradiation or commercial generation. · Proof event · Program selection / agreement · Company-reported.</description>
+    </item>
+    <item>
+      <title>2026-11-23 · Radiant Industries: NRC published an environmental assessment and finding of no significant impact for Radiant&apos;s Oak Ridge fuel-packing application; the materials license remains a separate decision.</title>
+      <link>https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23754.htm</link>
+      <guid isPermaLink="false">https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23754.htm#2026-11-23#Regulatory review#NRC published an environmental assessmen</guid>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Fuel-facility environmental review; no reactor operating authorization or added electrical capacity. · Proof event · Regulatory review · Verified.</description>
+    </item>
     <item>
       <title>2026-11-19 · Radiant Industries: Kaleidos remains in DOE readiness review at DOME ahead of the planned full-power test campaign</title>
       <link>https://radiantnuclear.com/news/radiant-expands-manufacturing</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="false">https://www.radiantnuclear.com/blog/doe-pdsa-approval/#2026-02#Permit / authorization#DOE approved the Kaleidos preliminary do</guid>
       <pubDate>Sun, 01 Feb 2026 12:00:00 GMT</pubDate>
       <description>Proof event · Permit / authorization · Company-reported.</description>
-    </item>
-    <item>
-      <title>2026-02 · X-energy: NRC issued TRISO-X a 40-year special nuclear material license for commercial HALEU fuel manufacture</title>
-      <link>https://www.energy.gov/ne/articles/triso-x-receives-nrc-special-nuclear-material-license-advanced-fuel-fabrication</link>
-      <guid isPermaLink="false">https://www.energy.gov/ne/articles/triso-x-receives-nrc-special-nuclear-material-license-advanced-fuel-fabrication#2026-02#Permit / authorization#NRC issued TRISO-X a 40-year special nuc</guid>
-      <pubDate>Sun, 01 Feb 2026 12:00:00 GMT</pubDate>
-      <description>Proof event · Permit / authorization · Government-reported.</description>
-    </item>
-    <item>
-      <title>2026-02 · NuScale Power: RoPower took a final investment decision for a 462 MWe six-module plant at Doicești, Romania</title>
-      <link>https://www.world-nuclear-news.org/articles/final-investment-decision-taken-for-romanias-smrs</link>
-      <guid isPermaLink="false">https://www.world-nuclear-news.org/articles/final-investment-decision-taken-for-romanias-smrs#2026-02#Design proof (non-U.S.)#RoPower took a final investment decision</guid>
-      <pubDate>Sun, 01 Feb 2026 12:00:00 GMT</pubDate>
-      <description>Romanian project. Contributes 0 MWe to the U.S. race. · Proof event · Design proof (non-U.S.) · Press-reported.</description>
     </item>
   </channel>
 </rss>

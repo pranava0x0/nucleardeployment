@@ -13,7 +13,7 @@ export const verificationHosts: { verification: Verification; hosts: string[] }[
     "energy.gov", "inl.gov", "gain.inl.gov", "nric.inl.gov", "army.mil", "eia.gov", "wrpc.gov.in",
     // Financing layer: legislature, export credit, a state economic-development
     // office, and Canada's crown infrastructure lender.
-    "congress.gov", "risch.senate.gov", "exim.gov", "tn.gov", "cib-bic.ca",
+    "congress.gov", "barr.house.gov", "risch.senate.gov", "exim.gov", "tn.gov", "cib-bic.ca",
     // BD layer: the White House, two state governments, a state power
     // authority, and an allied national government.
     "whitehouse.gov", "gov.alaska.gov", "nypa.gov", "gov.uk",
@@ -1254,6 +1254,14 @@ export const programs = [
     status: "Unity achieved DOE-reported initial criticality on June 30, 2026",
     source: "https://www.energy.gov/articles/us-department-energy-meets-president-trumps-goal-delivers-third-advanced-reactor",
   },
+  {
+    name: "H Canyon FUEL mission",
+    lead: "DOE Office of Environmental Management / Savannah River Site",
+    purpose: "Recover uranium from used fuel and blend it down for advanced-reactor fuel supply.",
+    measure: "Up to 22.8 metric tons of HALEU planned across a multiyear mission; not delivered inventory",
+    status: "November 24, 2026: ready for head-end preparations; first-cycle restart still requires additional work",
+    source: "https://www.energy.gov/em/articles/srs-clears-key-milestone-toward-producing-haleu-next-generation-reactors",
+  },
 ];
 
 export const capital = [
@@ -1406,7 +1414,7 @@ export type ProofEvent = {
   companySlug: string;
   /** YYYY-MM or YYYY-MM-DD, or null when no source dates the event. Never guessed. */
   date: string | null;
-  kind: "Criticality" | "Construction start" | "Fuel milestone" | "Permit / authorization" | "Design proof (non-U.S.)" | "Test program" | "Program selection / agreement";
+  kind: "Criticality" | "Construction start" | "Fuel milestone" | "Regulatory review" | "Permit / authorization" | "Design proof (non-U.S.)" | "Test program" | "Program selection / agreement";
   label: string;
   /** Keeps a criticality from reading as electricity. */
   powerNote?: string;
@@ -1946,6 +1954,7 @@ export const cashPositions: CashPosition[] = [
   {"companySlug": "x-energy", "asOf": "2026-09-30", "amount": "$1,805.5M total liquidity: cash and short- and long-term investments; no debt", "source": "https://investors.x-energy.com/news-releases/news-release-details/x-energy-reports-third-quarter-2026-results"},
   {"companySlug": "nano-nuclear", "asOf": "2026-06-30", "amount": "$580.0M total liquidity: $298.5M cash and equivalents plus $281.5M short-term investments", "source": "https://ir.nanonuclearenergy.com/node/8816/html"},
   {"companySlug": "terrestrial-energy", "asOf": "2026-09-30", "amount": "$276.3M cash, equivalents and short-term investments; no debt", "source": "https://ir.terrestrialenergy.com/news-releases/news-release-details/terrestrial-energy-reports-third-quarter-2026-results"},
+  { companySlug: "nano-nuclear", asOf: "2026-09-30", amount: "Approximately $563M cash, cash equivalents and short-term investments; reported November 30, 2026", source: "https://www.globenewswire.com/news-release/2026/11/30/3412452/0/en/nano-nuclear-reports-fy-2026-financial-results-and-provides-business-update.html" },
 ];
 
 export const proofEvents: ProofEvent[] = [
@@ -2001,6 +2010,8 @@ export const proofEvents: ProofEvent[] = [
 
   {"companySlug":"kairos-power","date":"2024-11-21","kind":"Permit / authorization","label":"NRC issued permits for two 35 MWth Hermes 2 test reactors. Commercial electrical MWe are not inferred from thermal ratings.","source":"https://www.nrc.gov/reactors/non-power/new-facility-licensing/hermes2-kairos","verification":"Verified"},
   {"companySlug":"westinghouse","date":"2026-09-03","kind":"Criticality","label":"eVinci test achieved high-temperature zero-power criticality at NCERC in Nevada.","powerNote":"Critical experiment; no commercial startup or electricity delivery. Contributes 0 MWe.","source":"https://www.energy.gov/ne/articles/westinghouse-evinci-microreactor-achieves-criticality-milestone","verification":"Government-reported"},
+  { companySlug: "radiant-industries", date: "2026-11-23", kind: "Regulatory review", label: "NRC published an environmental assessment and finding of no significant impact for Radiant's Oak Ridge fuel-packing application; the materials license remains a separate decision.", powerNote: "Fuel-facility environmental review; no reactor operating authorization or added electrical capacity.", source: "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23754.htm", verification: "Verified" },
+  { companySlug: "nano-nuclear", date: "2026-11-30", kind: "Program selection / agreement", label: "NANO reported it secured KRONOS fuel-qualification testing at NRG PALLAS' High Flux Reactor, targeted for the second half of 2027.", powerNote: "Company-reported test arrangement and future target; no completed irradiation or commercial generation.", source: "https://www.globenewswire.com/news-release/2026/11/30/3412452/0/en/nano-nuclear-reports-fy-2026-financial-results-and-provides-business-update.html", verification: "Company-reported" },
 ];
 
 export const statedTargets: StatedTarget[] = [
@@ -2032,7 +2043,7 @@ export const gigawattMWe = 1000;
 export const raceScaleMWe = 1200;
 
 /** One date for the whole dataset. Every "as of" on the site derives from it. */
-export const dataAsOf = "2026-11-19";
+export const dataAsOf = "2026-11-30";
 
 /** Review date is separate from the latest underlying event date. */
 export const reviewedAsOf = "2026-11-22";
@@ -2226,7 +2237,7 @@ export const fundingFrames: { frame: string; note: string; kinds: FundingEvent["
 ];
 
 export const proofLanes: { lane: string; note: string; kinds: ProofEvent["kind"][] }[] = [
-  { lane: "Licensing", note: "Applications, permits and authorizations, naming the authority in each case.", kinds: ["Permit / authorization"] },
+  { lane: "Licensing", note: "Reviews, applications, permits and authorizations, naming the authority and decision in each case.", kinds: ["Permit / authorization", "Regulatory review"] },
   { lane: "Physical progress", note: "Work at a site. Criticalities are proof the physics works, not electricity.", kinds: ["Construction start", "Criticality", "Fuel milestone", "Test program"] },
   { lane: "Program selections and agreements", note: "Being chosen for a program, or signing one. Neither is a permit nor work at a site.", kinds: ["Program selection / agreement"] },
   { lane: "Design proof outside the U.S.", note: "Real progress on the same design abroad. Contributes 0 MWe to the U.S. race.", kinds: ["Design proof (non-U.S.)"] },

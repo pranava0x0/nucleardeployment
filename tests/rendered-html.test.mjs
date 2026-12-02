@@ -832,7 +832,7 @@ test("a program selection is never filed under permits or physical work", async 
   // unawarded Air Force finalist status rendering under "Physical progress"
   // and a program naming rendering under "Licensing".
   const grantsPermission = /\b(approved|issued|accepted|extended|granted|authoriz|submitted|filed)/i;
-  const isSelection = /\b(selected|named one of|finalists?|other transaction (?:authority )?agreement|signed)\b/i;
+  const isSelection = /\b(selected|named one of|finalists?|other transaction (?:authority )?agreement|signed|secured)\b/i;
 
   for (const event of dataModule.proofEvents.filter((record) => record.kind === "Permit / authorization")) {
     assert.match(event.label, grantsPermission, `"${event.label.slice(0, 60)}" names the authorizing act`);
@@ -1839,7 +1839,8 @@ test("the refresh preserves cash history and distinguishes contract ceilings fro
   const data = await import("../app/data.ts");
   for (const slug of ["oklo", "nuscale", "x-energy", "nano-nuclear", "terrestrial-energy"]) {
     const positions = data.dossierFor(slug).cash;
-    assert.equal(positions.length, 2, `${slug} retains its previous reported balance`);
+    assert.ok(positions.length >= 2, `${slug} retains its previous reported balance`);
+    assert.ok(positions.some((position) => position.asOf === "2026-03-31"), `${slug} retains its March 2026 historical balance`);
     assert.ok(positions[0].asOf > positions[1].asOf, `${slug} shows the latest balance first`);
   }
   const close = data.fundingEvents.find((event) => event.companySlug === "oklo" && event.kind === "IPO / listing");
@@ -1891,4 +1892,21 @@ test("a verified company post does not upgrade the whole social platform", async
   const source = bd.bdBuyers.find((row) => row.slug === "nasa").positions[0].source;
   assert.equal(data.verificationForSource(source), "Company-reported");
   assert.equal(data.verificationForSource("https://www.linkedin.com/posts/unverified-other-post"), "Press-reported");
+});
+
+
+test("November delta keeps regulatory review and test agreements out of physical progress", async () => {
+  const data = await import("../app/data.ts");
+  const radiant = data.proofEvents.find((event) => event.companySlug === "radiant-industries" && event.date === "2026-11-23");
+  assert.equal(radiant.kind, "Regulatory review");
+  assert.match(radiant.label, /materials license remains a separate decision/);
+  const nano = data.proofEvents.find((event) => event.companySlug === "nano-nuclear" && event.date === "2026-11-30");
+  assert.equal(nano.kind, "Program selection / agreement");
+  const physical = data.proofLanes.find((lane) => lane.lane === "Physical progress").kinds;
+  assert.ok(!physical.includes(radiant.kind) && !physical.includes(nano.kind));
+  const cash = data.dossierFor("nano-nuclear").cash;
+  assert.equal(cash[0].asOf, "2026-09-30");
+  assert.match(cash[0].amount, /563M/);
+  assert.ok(cash.some((position) => position.asOf === "2026-06-30" && /580.0M/.test(position.amount)));
+  assert.deepEqual(data.headlineTotals(), { operationalMWe: 0, buildingMWe: 420, executedMWe: 2056, announcedMWe: 37060 });
 });

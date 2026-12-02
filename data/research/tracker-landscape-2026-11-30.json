@@ -1,0 +1,128 @@
+{
+  "title": "Nuclear deployment tracker landscape source inventory",
+  "accessed_at": "2026-11-30",
+  "scope": "Product and dataset comparison; these sources are discovery/context, not record-level evidence for Deployment Core stages.",
+  "records": [
+    {
+      "id": "iaea-pris-catalogue",
+      "title": "Power Reactor Information System",
+      "publisher": "International Atomic Energy Agency",
+      "url": "https://nucleus.iaea.org/Pages/pris.aspx",
+      "accessed_at": "2026-11-30",
+      "access": "Public catalogue readable; interactive PRIS Analytics page returned no readable lines in web extraction.",
+      "supporting_excerpt": "specification and performance history data of operating reactors as well as reactors under construction",
+      "observed_capability": ["Reactor specification and performance history", "Location, owner, operator, supplier and milestone fields", "National contact point validation; continually updated catalogue entry"],
+      "observed_gap_or_unknown": ["Public bulk download, API and reuse license not established", "Pre-construction project coverage not described by the catalogue"]
+    },
+    {
+      "id": "iaea-aris-catalogue",
+      "title": "Advanced Reactors Information System",
+      "publisher": "International Atomic Energy Agency",
+      "url": "https://nucleus.iaea.org/Pages/aris.aspx",
+      "accessed_at": "2026-11-30",
+      "access": "Public catalogue readable; interactive ARIS page returned no readable lines in web extraction.",
+      "supporting_excerpt": "Information is provided voluntarily by reactor vendors and designers and may not cover all designs",
+      "observed_capability": ["Advanced reactor design descriptions and technical reports", "Vendor/designer submissions reviewed by IAEA staff and experts", "Updates on significant design changes"],
+      "observed_gap_or_unknown": ["Selective design coverage", "Public bulk download, API and reuse license not established", "Catalogue's 2012 last-resource-update field conflicts with its significant-change update description; current record dates not audited"]
+    },
+    {
+      "id": "nea-smr-digital-dashboard",
+      "title": "NEA Small Modular Reactor Digital Dashboard",
+      "publisher": "OECD Nuclear Energy Agency",
+      "url": "https://www.oecdnea.org/jcms/pl_107879/nea-small-modular-reactor-digital-dashboard",
+      "accessed_at": "2026-11-30",
+      "access": "Search-indexed official page readable, direct page open returned 502; claims corroborated where possible by the 2025 NEA PDF below.",
+      "supporting_excerpt": "tracks a total of 156 SMR and micro modular reactor (MMR) projects worldwide, of which 95 are included",
+      "observed_capability": ["Digital public view of NEA SMR database", "Edition 4.0 dated 2026-09-28", "Periodic developer submissions and updates", "Separates public dashboard inclusions from tracked but undisplayed projects"],
+      "observed_gap_or_unknown": ["Live embedded dashboard could not be inspected", "Public raw export, API and license not established", "Individual 2026 assessments not audited"]
+    },
+    {
+      "id": "nea-smr-third-edition",
+      "title": "The NEA Small Modular Reactor Dashboard: Third Edition",
+      "publisher": "OECD Nuclear Energy Agency",
+      "url": "https://oecdnea.org/upload/docs/application/pdf/2025-09/web_-_smr_dashboard_-_third_edition.pdf",
+      "accessed_at": "2026-11-30",
+      "access": "Public PDF text read; 2025 edition is methodological support, not evidence of current 2026 project state.",
+      "supporting_excerpt": "licensing, siting, financing, supply chain readiness, engagement and fuel availability",
+      "observed_capability": ["Six deployment-enabler dimensions with objective, tiered criteria", "Assessment based mainly on verifiable third-party public sources", "Designers can comment; additional information requires independent verification"],
+      "observed_gap_or_unknown": ["2025 report describes proprietary underlying database", "Criteria should not be imported as a single universal project stage"]
+    },
+    {
+      "id": "gem-gnpt",
+      "title": "Global Nuclear Power Tracker",
+      "publisher": "Global Energy Monitor",
+      "url": "https://globalenergymonitor.org/projects/global-nuclear-power-tracker",
+      "accessed_at": "2026-11-30",
+      "access": "Public page read directly; links to map, download and summary tables observed.",
+      "supporting_excerpt": "The database and wiki pages are updated annually.",
+      "observed_capability": ["Global nuclear unit records across active, historical, prospective and cancelled statuses", "Map and table interface; downloadable data and wiki source pages", "Explicit status definitions including inferred shelved after two years and cancelled after four years", "August 2026 release and data-center PPA field"],
+      "observed_gap_or_unknown": ["Download format, API and reuse terms not inspected", "Annual unit status is not a substitute for a monthly licensing or funding event ledger", "GEM construction threshold says site preparation and equipment installation; compare with PRIS first concrete before merging"]
+    },
+    {
+      "id": "wna-reactor-search",
+      "title": "Reactor Database Search",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/nuclear-reactor-database/",
+      "accessed_at": "2026-11-30",
+      "access": "Public search page read directly; individual results not audited.",
+      "supporting_excerpt": "FILTER BY ... Current status ... Reactor Type ... Construction start ... Grid Connection",
+      "observed_capability": ["Search and faceted filtering by location, status, reactor type, dates, owner, operator and net capacity"],
+      "observed_gap_or_unknown": ["Bulk export, API, license and record update cadence not observed on search page", "Rendered results count unavailable in extracted page"]
+    },
+    {
+      "id": "wna-reactor-summary",
+      "title": "Reactor Database Global Dashboard",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/nuclear-reactor-database/summary",
+      "accessed_at": "2026-11-30",
+      "access": "Public summary page read directly.",
+      "supporting_excerpt": "Most Recent Grid Connections ... Most Recent Construction Starts",
+      "observed_capability": ["Global fleet and construction headline counts", "Ranked recent unit milestones, generation and load-factor tables"],
+      "observed_gap_or_unknown": ["Its 'operable' frame does not automatically match PRIS 'in operation' or GEM 'operating'", "Summary charts' source methods not inspected"]
+    },
+    {
+      "id": "nia-us-project-tracker",
+      "title": "NIA U.S. Nuclear Energy Project Tracker",
+      "publisher": "Nuclear Innovation Alliance",
+      "url": "https://nuclearinnovationalliance.org/index.php/project_tracker",
+      "accessed_at": "2026-11-30",
+      "access": "Public host page read; Airtable iframe content not inspected.",
+      "supporting_excerpt": "site selection, licensing, commercial offtake, project team, and project funding",
+      "observed_capability": ["U.S. early-mover project indicators", "Monthly stated update cadence", "Decision-maker and stakeholder audience", "Companion key-indicators methodology report"],
+      "observed_gap_or_unknown": ["Embedded project rows, their citation granularity and download/API access not verified", "No project count stated on host page"]
+    },
+    {
+      "id": "nia-global-deployment-map",
+      "title": "Advanced Reactor Deployment Map",
+      "publisher": "Nuclear Innovation Alliance with Third Way, Pillsbury, ClearPath and Clean Air Task Force",
+      "url": "https://nuclearinnovationalliance.org/advanced-reactor-deployment-map",
+      "accessed_at": "2026-11-30",
+      "access": "Public host page read; embedded map itself not inspected.",
+      "supporting_excerpt": "nearly 80 global demonstration projects",
+      "observed_capability": ["Global advanced reactor demonstration map", "Siting, construction, licensing and commercial-agreement progress emphasized"],
+      "observed_gap_or_unknown": ["Count is approximate", "Update cadence, status definitions, raw export and license not observed"]
+    },
+    {
+      "id": "wnisr-dataviz-definitions",
+      "title": "Background Information and Definitions for WNISR DataViz",
+      "publisher": "World Nuclear Industry Status Report",
+      "url": "https://www.worldnuclearreport.org/Background-Information-and-Definitions",
+      "accessed_at": "2026-11-30",
+      "access": "Public definitions page read directly.",
+      "supporting_excerpt": "does not include 'planned' or 'projected' power reactors",
+      "observed_capability": ["Construction-started commercial power reactor history", "Explicit construction, abandonment, operation and long-term-outage definitions", "Historical data from PRIS, WNA and own research", "Global baseline dated 2026-01-01, with later updates as needed"],
+      "observed_gap_or_unknown": ["Planned and projected units excluded by design", "Export, API and reuse license not established", "Not directly comparable with GNPT prospective universe"]
+    },
+    {
+      "id": "yellowcake-reactor-tracker",
+      "title": "Nuclear Reactor Tracker",
+      "publisher": "Yellowcake Analytics",
+      "url": "https://www.yellowcakeanalytics.com/reactors",
+      "accessed_at": "2026-11-30",
+      "access": "Public page read directly; live dynamic calculations not audited.",
+      "supporting_excerpt": "Every row: model, type, current stage, the authority that issued the last instrument, the next required one.",
+      "observed_capability": ["Project licensing ladder with cited dated instruments and next authority", "DOE pilot race timeline distinguishes test criticality from commercial power", "Project and stage-event CSV controls visible", "Curated preconstruction for U.S., Canada and U.K.; construction from PRIS"],
+      "observed_gap_or_unknown": ["Displayed project totals differ between page sections; snapshot and definitions need a closer audit before comparison", "License/API terms not observed", "Project grouping combines multiple units in some rows"]
+    }
+  ]
+}

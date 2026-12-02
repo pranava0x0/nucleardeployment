@@ -1,0 +1,171 @@
+{
+  "researched_at": "2026-12-01",
+  "scope": "Target timing, pipeline accounting, siting, regulatory data, incentive rules, grid-service mechanisms and tracker comparison.",
+  "sources": [
+    {
+      "id": "target-2024",
+      "title": "DOE deployment targets announced in 2024",
+      "publisher": "U.S. Department of Energy",
+      "date": "2024-11-12",
+      "url": "https://www.energy.gov/ne/articles/us-sets-targets-triple-nuclear-energy-capacity-2050",
+      "accessed_at": "2026-12-01",
+      "access": "Web page opened and read",
+      "claim": "Historical 200 GW-addition plan: 35 GW added by 2035 and 15 GW/year by 2040.",
+      "limitation": "Different target vintage from the 2025 400 GW total-capacity goal; milestones are not interchangeable."
+    },
+    {
+      "id": "siting",
+      "title": "Existing nuclear sites and new builds",
+      "publisher": "U.S. Department of Energy",
+      "date": "2024-09-09",
+      "url": "https://www.energy.gov/ne/articles/could-nations-nuclear-power-plant-sites-support-new-reactor-builds",
+      "accessed_at": "2026-12-01",
+      "access": "Web page opened and read",
+      "claim": "Preliminary screening found 60–95 GW potential at existing or retired nuclear sites; result varies with reactor assumptions.",
+      "limitation": "Technical site potential is not owner commitment, licensing, finance, water permission or an interconnection agreement."
+    },
+    {
+      "id": "gem",
+      "title": "Global Nuclear Power Tracker",
+      "publisher": "Global Energy Monitor",
+      "date": "2026-08 release",
+      "url": "https://globalenergymonitor.org/projects/global-nuclear-power-tracker",
+      "accessed_at": "2026-12-01",
+      "access": "Web page opened and read",
+      "claim": "Unit-level data includes historical cancellations, inferred inactive states, nameplate capacity and a data-center PPA field.",
+      "limitation": "Preserve its construction definition and rating basis; cancellation stock is not a probability for today’s US projects. Reuse terms not established."
+    },
+    {
+      "id": "gem-insights",
+      "title": "New data insights: Global Nuclear Power Tracker",
+      "publisher": "Global Energy Monitor",
+      "date": "2026-08",
+      "url": "https://globalenergymonitor.org/article/new-data-insights-global-nuclear-power-tracker",
+      "accessed_at": "2026-12-01",
+      "access": "Web page opened and read",
+      "claim": "Publisher discusses fleet retention and data-center-linked demand separately from new builds.",
+      "limitation": "Publisher analysis, not verified causal attribution of retained capacity to a buyer."
+    },
+    {
+      "id": "third-way",
+      "title": "Getting More for Your Money: The State of Play for US Nuclear in 2026",
+      "publisher": "Third Way",
+      "date": "2026-04-30",
+      "url": "https://www.thirdway.org/memo/getting-more-for-your-money-the-state-of-play-for-us-nuclear-in-2026",
+      "accessed_at": "2026-12-01",
+      "access": "Web page opened and read",
+      "claim": "Assessment prioritizes commercial offtake, project financing, delivery and licensing, using an explicitly selected set of active projects.",
+      "limitation": "Advocacy analysis and an April snapshot; do not import its project totals as a December national census."
+    },
+    {
+      "id": "irs-overview",
+      "title": "Clean Electricity Investment Credit",
+      "publisher": "Internal Revenue Service",
+      "date": null,
+      "url": "https://www.irs.gov/credits-deductions/clean-electricity-investment-credit",
+      "accessed_at": "2026-12-01",
+      "access": "Web page opened and read",
+      "claim": "Overview describes a 6% base rate and conditional higher credit; also retains an emissions-linked phase-out explanation.",
+      "limitation": "The displayed phase-out explanation differs from current statutory text. Do not use this overview alone as an eligibility rule."
+    },
+    {
+      "id": "irs-pfe",
+      "title": "Material-assistance guidance for prohibited foreign entities",
+      "publisher": "Internal Revenue Service",
+      "date": "2026-02-12",
+      "url": "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-for-certain-energy-tax-credits-regarding-material-assistance-provided-by-prohibited-foreign-entities-under-the-one-big-beautiful-bill",
+      "accessed_at": "2026-12-01",
+      "access": "Web page opened and read",
+      "claim": "Notice 2026-15 addresses material-assistance restrictions for certain energy credits and anticipates regulations.",
+      "limitation": "Guidance and statutory restrictions require project-specific review; this is not evidence of a particular project’s entitlement."
+    },
+    {
+      "id": "statute-48e",
+      "title": "26 U.S.C. 48E, laws through Public Law 119-134",
+      "publisher": "Office of the Law Revision Counsel",
+      "date": "2026-10-20 edition",
+      "url": "https://uscode.house.gov/us/usc/119-134/t26/s48E/",
+      "accessed_at": "2026-12-01",
+      "access": "Web page opened and read",
+      "claim": "Section 48E contains conditional rates, anti-stacking exclusions, foreign-entity restrictions and a construction-year phase-out tied to 45Y.",
+      "limitation": "A credit percentage is not awarded cash; preserve basis, timing, eligibility and rule version."
+    },
+    {
+      "id": "statute-45y",
+      "title": "26 U.S.C. 45Y, laws through Public Law 119-134",
+      "publisher": "Office of the Law Revision Counsel",
+      "date": "2026-10-20 edition",
+      "url": "https://uscode.house.gov/us/usc/119-134/t26/s45Y/",
+      "accessed_at": "2026-12-01",
+      "access": "Web page opened and read",
+      "claim": "Section 45Y(d)(3) specifies 2032 as the applicable year; subsequent construction-year multipliers are 100%, 75%, 50%, then zero.",
+      "limitation": "This records the inspected statute edition, not a tax opinion or universal qualification determination."
+    },
+    {
+      "id": "ferc-colocation",
+      "title": "Commissioner Chang concurrence on PJM co-location",
+      "publisher": "Federal Energy Regulatory Commission",
+      "date": "2025-12-18",
+      "url": "https://ferc.gov/news-events/news/e-1-commissioner-changs-concurrence-pjm-co-location",
+      "accessed_at": "2026-12-01",
+      "access": "Web page opened and read",
+      "claim": "Concurrence discusses transmission-service definitions, reliability and protection against cost shifts for co-located loads.",
+      "limitation": "A commissioner’s concurrence is not the full controlling order or proof of December 2026 tariff implementation."
+    },
+    {
+      "id": "csis",
+      "title": "Advanced Nuclear Deployment Dashboard",
+      "publisher": "CSIS",
+      "date": null,
+      "url": "https://www.csis.org/programs/energy-security-and-climate-change-program/projects/advanced-nuclear-deployment-dashboard",
+      "accessed_at": "2026-12-01",
+      "access": "Chrome readable; scripted access blocked or not used",
+      "claim": "Chrome exposed development/type controls, CSV link and a last-update label of 10/28/2025. Construction includes site work.",
+      "limitation": "Web fetch403; Chrome host/dictionary readable. Embedded chart controls inspected, not complete row audit or CSV/reuse review."
+    },
+    {
+      "id": "nrc-index",
+      "title": "Public Dashboards",
+      "publisher": "Nuclear Regulatory Commission",
+      "date": null,
+      "url": "https://www.nrc.gov/documents-reports/document-collections/public-dashboards",
+      "accessed_at": "2026-12-01",
+      "access": "Chrome readable; scripted access blocked or not used",
+      "claim": "Chrome exposed official links to major-project, plant-specific, ADVANCE Act and operating-reactor dashboards.",
+      "limitation": "Web403; browser readable. Index discovery alone does not verify individual decisions."
+    },
+    {
+      "id": "nrc-major",
+      "title": "Advanced Reactor Major Projects Dashboard",
+      "publisher": "Nuclear Regulatory Commission",
+      "date": null,
+      "url": "https://app.powerbigov.us/view?r=eyJrIjoiYmYxZGMzZWItYjJmNS00NjBlLWJhZTktZGQwY2NkZTA0Mzk0IiwidCI6ImU4ZDAxNDc1LWMzYjUtNDM2YS1hMDY1LTVkZWY0YzY0ZjUyZSJ9",
+      "accessed_at": "2026-12-01",
+      "access": "Chrome readable; scripted access blocked or not used",
+      "claim": "Chrome showed a project selector, separate safety/environmental review progress, charged resources and milestone schedules; second page holds major-project timelines.",
+      "limitation": "Percentages describe NRC workstreams, not physical construction or success probability. No bulk/API/cadence or individual decision audit established."
+    }
+  ],
+  "access_gaps": [
+    {
+      "url": "https://www.commerce.gov/news/press-releases/2026/09/korea-and-united-states-announce-historic-strategic-investment-projects",
+      "access": "Web403; Chrome automatic security-verification page",
+      "lead": "X/press references an international nuclear investment blueprint; exact primary release not read. No investment or GW imported."
+    },
+    {
+      "url": "https://www.pjm.com/committees-and-groups/workshops/cllsco",
+      "access": "Web timeout",
+      "lead": "Current implementation status not established; historical FERC concurrence supports only the mechanism discussion."
+    }
+  ],
+  "browser_discovery": {
+    "query": "\"400 GW\" nuclear financing",
+    "url": "https://x.com/search?q=%22400%20GW%22%20nuclear%20financing&src=typed_query&f=live",
+    "surface": "Chrome, X Latest results",
+    "leads": [
+      "https://x.com/DeepFission/status/2105647144086470737",
+      "https://x.com/quakes99/status/2105557370478723420"
+    ],
+    "limit": "Small discovery sample. No social claim establishes a reactor milestone, committed financing or representative user demand."
+  }
+}

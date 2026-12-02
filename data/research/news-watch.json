@@ -1,39 +1,41 @@
 {
-  "updated_at": "2026-11-21T22:46:00.749Z",
+  "updated_at": "2026-12-01T00:49:44.577Z",
   "roots": {
     "https://group.vattenfall.com/press-and-media/newsroom/": {
-      "state": "changed",
+      "state": "blocked",
       "hash": "b7bbf9538993f00e",
       "title": "Press and media - Vattenfall",
       "bytes": 6626,
-      "checked_at": "2026-11-21T22:45:53.498Z",
+      "checked_at": "2026-12-01T00:49:37.176Z",
       "last_ok_at": "2026-11-21T22:45:53.498Z",
       "changed_at": "2026-11-21T22:45:53.498Z",
       "owners": [
         "finland-sweden"
-      ]
+      ],
+      "first_seen_failing_at": "2026-12-01T00:49:37.176Z"
     },
     "https://info.westinghousenuclear.com/news/": {
-      "state": "changed",
+      "state": "unchanged",
       "hash": "def17bfedbac1287",
       "title": "News | Westinghouse Nuclear",
       "bytes": 7483,
-      "checked_at": "2026-11-21T22:45:53.721Z",
-      "last_ok_at": "2026-11-21T22:45:53.721Z",
+      "checked_at": "2026-12-01T00:49:37.438Z",
+      "last_ok_at": "2026-12-01T00:49:37.438Z",
       "changed_at": "2026-11-21T22:45:53.721Z",
       "owners": [
         "westinghouse",
-        "slovakia"
+        "slovakia",
+        "heat-pipe"
       ]
     },
     "https://news.duke-energy.com/": {
       "state": "changed",
-      "hash": "f2be6f69086819ba",
+      "hash": "8d82ccb55d1dd53e",
       "title": "Home | Duke Energy | News Center",
-      "bytes": 3990,
-      "checked_at": "2026-11-21T22:45:53.927Z",
-      "last_ok_at": "2026-11-21T22:45:53.927Z",
-      "changed_at": "2026-11-21T22:45:53.927Z",
+      "bytes": 3989,
+      "checked_at": "2026-12-01T00:49:37.709Z",
+      "last_ok_at": "2026-12-01T00:49:37.709Z",
+      "changed_at": "2026-12-01T00:49:37.709Z",
       "owners": [
         "financing",
         "microsoft",
@@ -41,24 +43,24 @@
       ]
     },
     "https://newsroom.nexteraenergy.com/": {
-      "state": "changed",
+      "state": "unchanged",
       "hash": "039fe9433fc29fa7",
       "title": "NextEra Energy Newsroom - NextEra Energy first-quarter 2022 financial results available on company's website",
       "bytes": 5548,
-      "checked_at": "2026-11-21T22:45:53.992Z",
-      "last_ok_at": "2026-11-21T22:45:53.992Z",
+      "checked_at": "2026-12-01T00:49:37.921Z",
+      "last_ok_at": "2026-12-01T00:49:37.921Z",
       "changed_at": "2026-11-21T22:45:53.992Z",
       "owners": [
         "google"
       ]
     },
     "https://oklo.com/newsroom/": {
-      "state": "first",
+      "state": "unchanged",
       "hash": "42a988db600b18c0",
       "title": "Newsroom | Oklo",
       "bytes": 2553,
-      "checked_at": "2026-11-21T22:45:54.330Z",
-      "last_ok_at": "2026-11-21T22:45:54.330Z",
+      "checked_at": "2026-12-01T00:49:38.262Z",
+      "last_ok_at": "2026-12-01T00:49:38.262Z",
       "changed_at": "2026-11-21T22:45:54.330Z",
       "owners": [
         "oklo",
@@ -70,7 +72,7 @@
     },
     "https://radiantnuclear.com/news/": {
       "state": "blocked",
-      "checked_at": "2026-11-21T22:45:54.467Z",
+      "checked_at": "2026-12-01T00:49:38.464Z",
       "first_seen_failing_at": "2026-11-21T22:45:54.467Z",
       "owners": [
         "radiant-industries"
@@ -78,7 +80,7 @@
     },
     "https://world-nuclear.org/net-zero-nuclear/news/": {
       "state": "failed",
-      "checked_at": "2026-11-21T22:45:54.885Z",
+      "checked_at": "2026-12-01T00:49:39.038Z",
       "first_seen_failing_at": "2026-08-23T17:07:14.962Z",
       "owners": [
         "financing"
@@ -86,12 +88,12 @@
     },
     "https://www.bechtel.com/press-releases/": {
       "state": "changed",
-      "hash": "6c1ef19f075f53df",
+      "hash": "53805bd654ec990c",
       "title": "Press Releases Archives - Bechtel",
-      "bytes": 13842,
-      "checked_at": "2026-11-21T22:45:56.243Z",
-      "last_ok_at": "2026-11-21T22:45:56.243Z",
-      "changed_at": "2026-11-21T22:45:56.243Z",
+      "bytes": 14084,
+      "checked_at": "2026-12-01T00:49:39.159Z",
+      "last_ok_at": "2026-12-01T00:49:39.159Z",
+      "changed_at": "2026-12-01T00:49:39.159Z",
       "owners": [
         "gev-hitachi"
       ]
@@ -101,7 +103,7 @@
       "hash": "54dd0e14cff0bd8a",
       "title": "Newsroom | Constellation Energy",
       "bytes": 4897,
-      "checked_at": "2026-11-21T22:45:56.469Z",
+      "checked_at": "2026-12-01T00:49:39.379Z",
       "last_ok_at": "2026-08-23T17:13:21.274Z",
       "changed_at": "2026-08-23T15:09:12.904Z",
       "owners": [
@@ -111,12 +113,12 @@
       "first_seen_failing_at": "2026-11-21T22:45:56.469Z"
     },
     "https://www.deepfission.com/pr-media-kit/press-releases/": {
-      "state": "changed",
+      "state": "unchanged",
       "hash": "cb6a8e37c5a78707",
       "title": "Press Releases :: Deep Fission, Inc. (FISN)",
       "bytes": 2536,
-      "checked_at": "2026-11-21T22:45:56.873Z",
-      "last_ok_at": "2026-11-21T22:45:56.873Z",
+      "checked_at": "2026-12-01T00:49:39.668Z",
+      "last_ok_at": "2026-12-01T00:49:39.668Z",
       "changed_at": "2026-11-21T22:45:56.873Z",
       "owners": [
         "deep-fission"
@@ -124,7 +126,7 @@
     },
     "https://www.georgiapower.com/news-hub/press-releases/": {
       "state": "blocked",
-      "checked_at": "2026-11-21T22:45:57.124Z",
+      "checked_at": "2026-12-01T00:49:39.887Z",
       "first_seen_failing_at": "2026-08-23T17:07:16.067Z",
       "owners": [
         "georgia-power"
@@ -132,12 +134,12 @@
     },
     "https://www.gevernova.com/news/": {
       "state": "changed",
-      "hash": "b707f8c75d16f5a4",
+      "hash": "dc11be182ed6e33e",
       "title": "The Current | GE Vernova News",
-      "bytes": 7412,
-      "checked_at": "2026-11-21T22:45:57.297Z",
-      "last_ok_at": "2026-11-21T22:45:57.297Z",
-      "changed_at": "2026-11-21T22:45:57.297Z",
+      "bytes": 7499,
+      "checked_at": "2026-12-01T00:49:40.399Z",
+      "last_ok_at": "2026-12-01T00:49:40.399Z",
+      "changed_at": "2026-12-01T00:49:40.399Z",
       "owners": [
         "poland",
         "finland-sweden"
@@ -148,7 +150,7 @@
       "hash": "01c42857da523d5d",
       "title": "About Lazard | Mission, Locations, History and More | Lazard",
       "bytes": 6311,
-      "checked_at": "2026-11-21T22:45:57.583Z",
+      "checked_at": "2026-12-01T00:49:40.706Z",
       "last_ok_at": "2026-08-23T17:13:22.183Z",
       "changed_at": "2026-08-23T15:09:14.311Z",
       "owners": [
@@ -157,12 +159,12 @@
       "first_seen_failing_at": "2026-11-21T22:45:57.583Z"
     },
     "https://www.nuscalepower.com/press-releases/": {
-      "state": "changed",
+      "state": "unchanged",
       "hash": "a721020e63a6e7bd",
       "title": "Press Releases | NuScale Power",
       "bytes": 3355,
-      "checked_at": "2026-11-21T22:45:57.806Z",
-      "last_ok_at": "2026-11-21T22:45:57.806Z",
+      "checked_at": "2026-12-01T00:49:40.892Z",
+      "last_ok_at": "2026-12-01T00:49:40.892Z",
       "changed_at": "2026-11-21T22:45:57.806Z",
       "owners": [
         "nuscale",
@@ -170,21 +172,31 @@
       ]
     },
     "https://www.nypa.gov/News/": {
-      "state": "changed",
+      "state": "unchanged",
       "hash": "c1693f75336db548",
       "title": null,
       "bytes": 2538,
-      "checked_at": "2026-11-21T22:45:58.122Z",
-      "last_ok_at": "2026-11-21T22:45:58.122Z",
+      "checked_at": "2026-12-01T00:49:41.309Z",
+      "last_ok_at": "2026-12-01T00:49:41.309Z",
       "changed_at": "2026-11-21T22:45:58.122Z",
       "owners": [
         "nypa",
         "bd"
       ]
     },
+    "https://www.opg.com/news-resources/newsroom/": {
+      "state": "blocked",
+      "checked_at": "2026-12-01T00:49:41.494Z",
+      "first_seen_failing_at": "2026-12-01T00:49:41.494Z",
+      "owners": [
+        "financing",
+        "gev-hitachi",
+        "canada"
+      ]
+    },
     "https://www.radiantnuclear.com/news/": {
       "state": "blocked",
-      "checked_at": "2026-11-21T22:45:58.189Z",
+      "checked_at": "2026-12-01T00:49:41.588Z",
       "first_seen_failing_at": "2026-11-21T22:45:58.189Z",
       "owners": [
         "radiant-industries"
@@ -192,31 +204,31 @@
     },
     "https://www.worldbank.org/en/news/": {
       "state": "failed",
-      "checked_at": "2026-11-21T22:45:58.343Z",
+      "checked_at": "2026-12-01T00:49:41.764Z",
       "first_seen_failing_at": "2026-08-23T17:07:23.519Z",
       "owners": [
         "world-bank"
       ]
     },
     "https://x-energy.com/media/": {
-      "state": "changed",
+      "state": "unchanged",
       "hash": "8056e733d6d3672c",
       "title": "X-energy — Advanced Nuclear Reactor & Fuel Design Engineering",
       "bytes": 3246,
-      "checked_at": "2026-11-21T22:45:58.633Z",
-      "last_ok_at": "2026-11-21T22:45:58.633Z",
+      "checked_at": "2026-12-01T00:49:42.481Z",
+      "last_ok_at": "2026-12-01T00:49:42.481Z",
       "changed_at": "2026-11-21T22:45:58.633Z",
       "owners": [
         "amazon"
       ]
     },
     "https://x-energy.com/news/": {
-      "state": "changed",
+      "state": "unchanged",
       "hash": "455b350c5e78faa0",
       "title": "News - X-energy",
       "bytes": 2781,
-      "checked_at": "2026-11-21T22:46:00.749Z",
-      "last_ok_at": "2026-11-21T22:46:00.749Z",
+      "checked_at": "2026-12-01T00:49:44.577Z",
+      "last_ok_at": "2026-12-01T00:49:44.577Z",
       "changed_at": "2026-11-21T22:46:00.749Z",
       "owners": [
         "x-energy",
