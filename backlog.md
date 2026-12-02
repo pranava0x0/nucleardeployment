@@ -7,6 +7,8 @@ The calculator direction is withdrawn.
 The chart-led preview and public tracker are built; the older dossier pages retain
 their previous design. See [current feature acceptance plans](docs/2050-tracker-build-plan.md).
 
+The [December 1 deep dive](docs/research/2050-deep-dive-2026-12-01.md) refines the next build around unit coverage, dated delivery gates, fuel dependencies and versioned policy rules.
+
 ## Ready for the next build
 
 - [x] F17/F03: establish the sourced 400 GW target, explicit capacity basis and dated
@@ -49,7 +51,7 @@ their previous design. See [current feature acceptance plans](docs/2050-tracker-
 ## Completed this pass
 
 - [x] Replace the calculator prototype with a responsive website and fix embedded
-  preview contrast. Add name options; Nuclear 2050 is a working name.
+  preview contrast. Add name options; Fission 2050 is a working name.
 - [x] Recenter the options and feature plans on 400 GW by 2050; remove generic
   teaser copy and the top-of-page design-study banner.
 

@@ -18,3 +18,24 @@ uses existing evidence and an explicit reference path; it is not a fleet forecas
 The near-term priority is the unit/intervention ledger. It is the prerequisite
 for explaining how much of the 2050 gap is backed by actual projects, what might
 retire, and which government actions could change the delivery schedule.
+
+## December 1 deep-research refinements
+
+The [deep dive](research/2050-deep-dive-2026-12-01.md) supplies evidence and
+counterexamples for the sequence below. Delay and retirement arithmetic is an
+analyst sensitivity, separate from the observed chart and project schedules.
+
+| Priority | Deliverable | Required fields and acceptance |
+| --- | --- | --- |
+| 1 | National unit ledger | EIA generator/unit IDs, NRC crosswalk, net/gross/nameplate basis, annual edition and baseline membership. Reconcile summed units to the same national series; publish unresolved difference and coverage. |
+| 2 | Dated intervention ledger | Unit ID, event type, source/event/review dates, incremental MW, original and revised delivery window. Renewal adds zero; restart already in baseline adds zero to that stock; thermal output stays separate. |
+| 3 | Policy relationships | Program parent, child award, affected unit/project, funding state, conditions, dates and law edition. Prevent parent/child double counts and separate selected, conditional, closed and drawn finance. |
+| 4 | Six-project delivery pilot | Independent offtake, design, licensing, financing, construction, grid and fuel events. Preserve unknowns; do not invent readiness scores or delivery probabilities. |
+| 5 | Fuel dependencies | Assay, chemical form, facility, qualification, first core/reload, quantities and delivery evidence. Award/allocation cannot satisfy a delivered-fuel gate. |
+| 6 | Dated comparisons and export | Cost currency/price year/scope, old/new schedules, source metadata and coverage. Historical cancelled projects do not become a universal failure rate. |
+
+Credit support must store applicable law and qualification conditions; the IRS
+overview's phase-out wording differed from the inspected statute. Review rules
+against the actual edition before attaching credit values to a project. NRC agency
+review progress must remain separate from construction progress. No policy-uplift
+curve should ship before its counterfactual, overlap handling and schedule evidence.

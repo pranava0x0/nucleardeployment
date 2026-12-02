@@ -28,6 +28,8 @@ const replacements = {
  PROJECTS:data.projects.map(project=>`<a class="project-row" data-project="${e(project.slug)}" href="${projectLink(project)}"><div><h2>${e(project.name)}</h2><p>${e(project.location)} · ${e(project.developer)}</p></div><div class="stage">${e(project.status)}<p>${e(project.latestDate)} · ${e(project.reactorRole)}</p></div><div class="rating${project.capacity.length > 50 ? ' capacity-note' : ''}">${e(project.capacity)} →</div></a>`).join('\n'),
  GOVERNMENT:data.deploymentPolicyActions.map(action=>`<article class="government-card">${policyMarkup(action,gap,false)}</article>`).join('\n'),
  HISTORY_TABLE:`<table class="history-table"><caption>U.S. annual operable net summer capacity</caption><thead><tr><th scope="col">Year-end</th><th scope="col">Capacity (GW)</th></tr></thead><tbody>${history.map(row=>`<tr><th scope="row">${row.year}</th><td>${row.gw.toFixed(3)}</td></tr>`).join('')}</tbody></table>`,
+ BASELINE_YEAR:String(baseline.year),
+ REFERENCE_FORMULA:`For each year after ${baseline.year}: ${baseline.gw} + (${target.gw} − ${baseline.gw}) × (year − ${baseline.year}) ÷ ${target.year-baseline.year}, in GW.`,
  TARGET_URL:e(target.source),
  PROJECT_DETAILS:data.projects.map(projectDetails).join('\n'),
  DATA:JSON.stringify(model).replace(/</g,'\\u003c'),

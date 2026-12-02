@@ -36,3 +36,5 @@ The revised 2050 framing is supported by `data/research/target-2050-2026-11-30.j
 The main plan now includes F17–F20 for target basis, capacity accounting, published
 deployment history and industry coverage. The calculator direction is withdrawn. The earlier audience-first recommendation is
 superseded; the source studies remain available.
+
+- [December 1 deep dive: reaching 400 GW](research/2050-deep-dive-2026-12-01.md): deployment arithmetic, fleet accounting, delivery gates, policy mechanisms, competitor data boundaries and implementation sequence. Includes [economics](research/deployment-economics-deep-2026-12-01.md) and [fuel/fleet](research/fleet-fuel-deep-2026-12-01.md) evidence briefs.

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T13:50:36.907Z",
+  "updated_at": "2026-12-01T19:17:31.457Z",
   "sources": {
     "https://barr.house.gov/2026/11/barr-applauds-federal-license-approval-for-paducah-laser-enrichment-facility": {
       "hash": "0b68673e1b6c53ce",
@@ -70,6 +70,13 @@
       "state": "not-text",
       "note": "Real response, not readable as text. A PDF or binary; read it with a PDF tool."
     },
+    "https://ferc.gov/news-events/news/e-1-commissioner-changs-concurrence-pjm-co-location": {
+      "hash": "2a05aedbc2a24ce8",
+      "fetched_at": "2026-12-01T19:17:28.270Z",
+      "http_status": 403,
+      "state": "blocked",
+      "note": "Host refuses scripted fetches. Verify in a browser and record the read in link-check-history.jsonl."
+    },
     "https://gain.inl.gov/content/uploads/4/2024/11/DOE-Advanced-Nuclear-Liftoff-Report.pdf": {
       "hash": "57d8ad3ab1b62337",
       "fetched_at": "2026-11-21T22:19:40.004Z",
@@ -108,6 +115,22 @@
       "capture_method": "curl download + PyMuPDF text extraction",
       "upstream_snapshot": "data/sources/reports/inl-microreactor-bottom-up-2024.txt",
       "text_chars": 160062
+    },
+    "https://globalenergymonitor.org/article/new-data-insights-global-nuclear-power-tracker": {
+      "hash": "e5232333a2ce7d77",
+      "fetched_at": "2026-12-01T19:17:25.339Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "New data insights: Global Nuclear Power Tracker | Global Energy Monitor",
+      "bytes": 9028
+    },
+    "https://globalenergymonitor.org/projects/global-nuclear-power-tracker": {
+      "hash": "f99d1bf975576b02",
+      "fetched_at": "2026-12-01T19:17:25.003Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Global Nuclear Power Tracker",
+      "bytes": 15710
     },
     "https://gov.alaska.gov/microreactor-regulations-put-alaskan-communities-at-forefront-of-energy-innovation/": {
       "hash": "f0a3d1dc3bc73969",
@@ -465,6 +488,22 @@
       "http_status": 403,
       "state": "blocked",
       "note": "Host refuses scripted fetches. Verify in a browser and record the read in link-check-history.jsonl."
+    },
+    "https://uscode.house.gov/us/usc/119-134/t26/s45Y/": {
+      "hash": "ce0da0dbf9f0216b",
+      "fetched_at": "2026-12-01T19:17:28.093Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "26 U.S.C. § 45Y: Clean electricity production credit",
+      "bytes": 31488
+    },
+    "https://uscode.house.gov/us/usc/119-134/t26/s48E/": {
+      "hash": "caa2233f571b6f89",
+      "fetched_at": "2026-12-01T19:17:27.718Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "26 U.S.C. § 48E: Clean electricity investment credit",
+      "bytes": 26343
     },
     "https://world-nuclear-news.org/articles/holtec-and-hyundai-ec-target-10gw-fleet-of-smrs-in-us": {
       "hash": "ff20c03392c324b8",
@@ -853,6 +892,14 @@
       "upstream_snapshot": "data/research/fleet-2026-11-22/eia-us-nuclear-industry.txt",
       "text_chars": 14788
     },
+    "https://www.eia.gov/todayinenergy/detail.php?id=61963": {
+      "hash": "073d0e7ecdb54dee",
+      "fetched_at": "2026-12-01T19:17:28.623Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Plant Vogtle Unit 4 begins commercial operation -\nU.S. Energy Information Administration (EIA)",
+      "bytes": 7579
+    },
     "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T08.01": {
       "hash": "8bd7bc7d17a87b67",
       "state": "stored",
@@ -892,6 +939,14 @@
       "capture_method": "Archived primary-source text; see research manifest",
       "upstream_snapshot": "data/research/fleet-2026-11-22/eia-mer-nuclear-notes.txt",
       "text_chars": 2990
+    },
+    "https://www.eia.gov/uranium/marketing/?stream=top": {
+      "hash": "f1f71160d9c9dff0",
+      "fetched_at": "2026-12-01T19:17:30.619Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Uranium Marketing Annual Report - U.S. Energy Information Administration (EIA)",
+      "bytes": 15039
     },
     "https://www.eielson.af.mil/microreactor/quot/": {
       "hash": "58acd64005e3d124",
@@ -1027,6 +1082,14 @@
       "upstream_snapshot": "data/research/fleet-2026-11-22/doe-vogtle-2024.txt",
       "text_chars": 15813
     },
+    "https://www.energy.gov/ne/articles/could-nations-nuclear-power-plant-sites-support-new-reactor-builds": {
+      "hash": "a61e4f352283269a",
+      "fetched_at": "2026-12-01T19:17:24.385Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Could the Nation’s Nuclear Power Plant Sites Support New Reactor Builds? | Department of Energy",
+      "bytes": 10953
+    },
     "https://www.energy.gov/ne/articles/department-defense-breaks-ground-project-pele-microreactor": {
       "hash": "9562edd78b46b6f5",
       "fetched_at": "2026-11-21T22:16:59.355Z",
@@ -1034,6 +1097,14 @@
       "state": "stored",
       "title": "Department of Defense Breaks Ground on Project Pele Microreactor | Department of Energy",
       "bytes": 8037
+    },
+    "https://www.energy.gov/ne/articles/department-energys-defense-production-act-consortium-unveils-new-initiative-grow": {
+      "hash": "93318cecba08e739",
+      "fetched_at": "2026-12-01T19:17:31.457Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Department of Energy’s Defense Production Act Consortium Unveils New Initiative to Grow Nation’s Nuclear Fuel Cycle | Department of Energy",
+      "bytes": 8453
     },
     "https://www.energy.gov/ne/articles/energy-department-announces-first-microreactor-experiments-dome-test-bed": {
       "hash": "a2dca6bfac9fe90c",
@@ -1096,6 +1167,14 @@
       "title": "U.S. Department of Energy Signs Off on Oklo Fuel Fabrication Facility Design Concept | Department of Energy",
       "bytes": 7579
     },
+    "https://www.energy.gov/ne/articles/us-sets-targets-triple-nuclear-energy-capacity-2050": {
+      "hash": "e7157fb6be352b0a",
+      "fetched_at": "2026-12-01T19:17:24.223Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "U.S. Sets Targets to Triple Nuclear Energy Capacity by 2050 | Department of Energy",
+      "bytes": 12555
+    },
     "https://www.energy.gov/ne/articles/westinghouse-evinci-microreactor-achieves-criticality-milestone": {
       "hash": "30bc966c18605aef",
       "fetched_at": "2026-11-22T06:56:52.014Z",
@@ -1116,6 +1195,38 @@
       "state": "stored",
       "title": "Demonstration of Microreactor Experiments (DOME) | Department of Energy",
       "bytes": 15795
+    },
+    "https://www.energy.gov/ne/domestic-low-enriched-uranium-supply-chain": {
+      "hash": "fab590a91ee7730f",
+      "fetched_at": "2026-12-01T19:17:30.860Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Domestic Low Enriched Uranium Supply Chain | Department of Energy",
+      "bytes": 7634
+    },
+    "https://www.energy.gov/ne/haleu-availability-program": {
+      "hash": "89632afd86082f88",
+      "fetched_at": "2026-12-01T19:17:31.311Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "HALEU Availability Program | Department of Energy",
+      "bytes": 7474
+    },
+    "https://www.energy.gov/ne/haleu-enrichment-services": {
+      "hash": "0131db553e59d828",
+      "fetched_at": "2026-12-01T19:17:31.026Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "HALEU Enrichment Services | Department of Energy",
+      "bytes": 6693
+    },
+    "https://www.energy.gov/ne/us-department-energy-haleu-allocation-process": {
+      "hash": "22cdc0b1dfc2a0ff",
+      "fetched_at": "2026-12-01T19:17:31.181Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "U.S. Department of Energy HALEU Allocation Process | Department of Energy",
+      "bytes": 6886
     },
     "https://www.energy.gov/ne/us-department-energy-reactor-pilot-program": {
       "hash": "4da8de99acbf852d",
@@ -1347,6 +1458,22 @@
       "upstream_snapshot": "data/research/families-2026-11-22/tsinghua-htrpm-2023.txt",
       "text_chars": 3170
     },
+    "https://www.irs.gov/credits-deductions/clean-electricity-investment-credit": {
+      "hash": "2263e5c106b6bb55",
+      "fetched_at": "2026-12-01T19:17:27.244Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Clean Electricity Investment Credit | Internal Revenue Service",
+      "bytes": 8043
+    },
+    "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-for-certain-energy-tax-credits-regarding-material-assistance-provided-by-prohibited-foreign-entities-under-the-one-big-beautiful-bill": {
+      "hash": "9e8c4a7282181289",
+      "fetched_at": "2026-12-01T19:17:27.395Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Treasury, IRS provide guidance for certain energy tax credits regarding material assistance provided by prohibited foreign entities under the One, Big, Beautiful Bill | Internal Revenue Service",
+      "bytes": 7679
+    },
     "https://www.kairospower.com/iterative-development": {
       "hash": "a15193f25852fc27",
       "fetched_at": "2026-11-21T22:21:31.031Z",
@@ -1362,6 +1489,14 @@
       "state": "stored",
       "title": "Google and Kairos Power Partner to Deploy 500 MW of Clean Electricity Generation | Kairos Power",
       "bytes": 6982
+    },
+    "https://www.kairospower.com/updates/google-kairos-power-tva-collaborate-to-meet-americas-growing-energy-needs": {
+      "hash": "68496f91683f03b3",
+      "fetched_at": "2026-12-01T19:17:30.145Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Google, Kairos Power, TVA Collaborate to Meet America’s Growing Energy Needs | Kairos Power",
+      "bytes": 9867
     },
     "https://www.kairospower.com/updates/kairos-power-breaks-ground-on-hermes-2-demonstration-plant": {
       "hash": "1de74fff12531fc0",
@@ -1701,6 +1836,13 @@
       "title": null,
       "bytes": 11019
     },
+    "https://www.opg.com/news-resources/newsroom/our-stories/story/darlington-refurb-construction-completed-ahead-of-schedule-under-budget/": {
+      "hash": "8cdea203e602bef1",
+      "fetched_at": "2026-12-01T19:17:28.961Z",
+      "http_status": 403,
+      "state": "blocked",
+      "note": "Host refuses scripted fetches. Verify in a browser and record the read in link-check-history.jsonl."
+    },
     "https://www.opg.com/news-resources/newsroom/release/opg-reports-2025-first-quarter-financial-results/": {
       "hash": "2d21b568e75eb5e4",
       "state": "stored",
@@ -1929,7 +2071,7 @@
     },
     "https://www.sec.gov/Archives/edgar/data/1822966/000182296623000256/uampsnuscalejointpressre.htm": {
       "hash": "1147414b5e1ecad7",
-      "fetched_at": "2026-11-21T22:20:08.094Z",
+      "fetched_at": "2026-12-01T19:17:30.304Z",
       "http_status": 403,
       "state": "blocked",
       "note": "Host refuses scripted fetches. Verify in a browser and record the read in link-check-history.jsonl."
@@ -1948,6 +2090,14 @@
       "state": "stored",
       "title": "Final Investment Decision reached for Sizewell C – the biggest British clean energy project in a generation - Sizewell C",
       "bytes": 8741
+    },
+    "https://www.sizewellc.com/news-views/sizewell-c-reaches-financial-close-with-5-billion-export-credit-backed-debt-raise-and-strong-investment-grade-credit-rating/": {
+      "hash": "767eb8f42d9b2dc0",
+      "fetched_at": "2026-12-01T19:17:29.739Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Sizewell C reaches Financial Close, with £5 Billion export credit backed debt raise and strong investment grade credit rating - Sizewell C",
+      "bytes": 11178
     },
     "https://www.stocktitan.net/news/NNE/nano-nuclear-reports-q1-fy-2026-financial-results-and-provides-awkjhq74zjnt.html": {
       "hash": "13366e80d61e82e6",
@@ -2019,6 +2169,14 @@
       "state": "stored",
       "title": "TerraPower Commences Construction on America’s First Utility-Scale Advanced Nuclear Power Plant",
       "bytes": 7570
+    },
+    "https://www.thirdway.org/memo/getting-more-for-your-money-the-state-of-play-for-us-nuclear-in-2026": {
+      "hash": "ff549be04257ba02",
+      "fetched_at": "2026-12-01T19:17:26.852Z",
+      "http_status": 200,
+      "state": "stored",
+      "title": "Getting More for Your Money: The State of Play for US Nuclear in 2026 | Third Way",
+      "bytes": 28306
     },
     "https://www.tipranks.com/news/oklo-is-about-to-report-q2-earnings-heres-what-to-expect-from-the-nuclear-energy-stock": {
       "hash": "71a3b47f32e71c11",

@@ -62,3 +62,14 @@ test('non-capacity policies never receive a fabricated GW bar and overlap stays 
   }
   assert.match(model.actions.find(action=>action.id==='fuel').basis,/not independently reviewed/);
 });
+
+// A refresh must update the scale and accessible description together.
+test('future fleet editions stay inside the chart and update its dates', () => {
+  const refreshed = {...model, history:[...model.history,{year:2026,gw:103}]};
+  const history = chartMarkup(refreshed,375,'history');
+  assert.match(history,/2021–2026/);
+  assert.match(history,/90 to 104 GW/);
+  assert.doesNotMatch(history,/NaN|Infinity/);
+  assert.match(chartMarkup(refreshed),/dashed line from 2026/);
+  assert.doesNotMatch(chartMarkup({...model,history:[model.history.at(-1)]},375,'history'),/NaN|Infinity/);
+});
