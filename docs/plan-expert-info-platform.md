@@ -1,5 +1,7 @@
 # Plan: the expert information layer
 
+> Historical planning context. For current redesign choices, see [the November 30 plan](redesign-2026-11-30.md). Source evidence and past implementation records remain valid on their stated dates.
+
 2026-08-08. Branch `jam/nuclear-info-platform-1891e1`.
 
 The brief: sit in the chairs of the people who actually run this industry, ask

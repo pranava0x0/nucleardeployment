@@ -1,0 +1,38 @@
+{
+  "reviewed_at": "2026-11-30",
+  "purpose": "Target verification for revised 2050-centered design options; not new reactor status evidence",
+  "sources": [
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/05/ordering-the-reform-of-the-nuclear-regulatory-commission/",
+      "published_at": "2025-05-23",
+      "section": "EO 14300, 2(c)",
+      "supporting_excerpt": "Facilitate the expansion of American nuclear energy capacity from approximately 100 GW in 2024 to 400 GW by 2050;",
+      "supports": "400 GW total U.S. capacity goal, approximate 2024 baseline",
+      "limit": "No net-summer/nameplate definition in the cited target clause."
+    },
+    {
+      "url": "https://www.energy.gov/articles/fact-sheet-energy-department-delivering-accelerating-deployment-nuclear-power",
+      "published_at": "2026-01-19",
+      "supports": "DOE reiterates the 100-to-400 GW goal; policy aspiration not observed achievement."
+    },
+    {
+      "url": "https://www.energy.gov/ne/articles/one-year-after-executive-orders-us-nuclear-energy-renaissance-full-swing",
+      "published_at": "2026-05-23",
+      "supports": "DOE reiterates 400 GW goal and UPRISE 2.5 GW by 2027 / 5 GW by 2029 targets; ten large construction starts by 2030 cited.",
+      "limit": "Program targets are not achievements. Other project-status statements on this May page are not used as current November evidence."
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/05/reinvigorating-the-nuclear-industrial-base/",
+      "published_at": "2025-05-23",
+      "supports": "Industrial-base policy context; construction starts distinct from operation."
+    }
+  ],
+  "scenario_basis": {
+    "start_capacity_gw": 100,
+    "start_year_end": 2025,
+    "end_year_end": 2050,
+    "target_gw": 400,
+    "label": "Illustrative rounded starting stock for 25 annual intervals, not an EIA measurement or official DOE trajectory.",
+    "observed_comparator": "EIA year-end 2025 net summer capacity 96.880 GW retained from fleet-2026-11-22.json; not silently substituted into policy arithmetic."
+  }
+}

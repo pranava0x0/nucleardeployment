@@ -1,0 +1,400 @@
+Global Nuclear Power Tracker
+Skip to main content
+Close Tracker Map 
+Main navigation
+About
+About
+About GEM
+
+What is a tracker?
+
+People
+
+Careers
+
+Financial information
+
+Contact us
+
+Our impact
+
+Annual reports
+
+Partners
+
+Who uses GEM research
+
+Data in action
+
+Support our work
+
+Subscribe
+
+Give now
+
+Funders and donors
+
+Browse data
+Trackers
+Oil and gas
+
+Oil and gas plants
+
+Oil and gas extraction
+
+Oil infrastructure
+
+Gas infrastructure
+
+Coal
+
+Coal plants
+
+Coal mines
+
+Coal terminals
+
+Renewables and other power
+
+Solar
+
+Wind
+
+Hydropower
+
+Geothermal
+
+Bioenergy
+
+Nuclear
+
+Heavy industry
+
+Iron and steel
+
+Cement and concrete
+
+Iron ore mines
+
+Chemicals inventory
+
+Finance and corporates
+
+Energy ownership
+
+Private equity
+
+Coal project finance
+
+Gas project finance
+
+Energy transition
+
+Integrated power
+
+Global energy transition
+
+Methane emitters
+
+Latin America energy
+
+GEM.wiki
+
+Insights and updates
+Insights and updates
+Insights
+Reports and briefings
+
+Updates
+Press releases
+
+In the news
+
+Newsletters
+Coal Wire
+
+Inside Gas
+
+
+Search
+
+Subscribe
+Download data
+Home
+Global Nuclear Power Tracker
+The Global Nuclear Power Tracker (GNPT) is a worldwide dataset of nuclear power facilities and includes information such as status, technology type, location, construction start date, project owner, operator, and more.
+On This Page:
+Overview
+What&#039;s inside?
+Meet the team
+Related projects
+Get the latest
+FAQs
+Contact
+Download data
+62
+country/areas included
+1,825
+nuclear units tracked
+408
+gigawatts operating capacity
+396
+gigawatts prospective capacity
+Open
+Tracker map
+
+Tracker map
+Overview
+The Global Nuclear Power Tracker is a comprehensive dataset providing insights into nuclear power throughout its history and across all statuses and geographies.
+It tracks ~1,825 nuclear power units across all statuses, including operating, retired, prospective, and cancelled. While many sources focus on currently operating or historical plants, the GNPT reveals the full scope of all nuclear proposals ever announced, spanning over 1,500 gigawatts (GW) of total capacity, with cancellations alone representing 40%. This dataset covers the complete history of nuclear power around the world, from the first experimental power reactors whose construction began in the 1940s to modern plans for small modular reactors. The GNPT tracks buildouts, delays, and status changes across eight decades, illuminating critical patterns in deployment timelines relevant to long-term energy planning.
+Historically, more proposed nuclear units have been cancelled than completed. 562 GW of nuclear power were cancelled before coming online, a trend driven by extended timelines, cost overruns, regulatory hurdles, or shifting energy priorities. While 544 GW of nuclear power have been operational at some point in time, the world’s operating fleet as of 2026 stands at ~408 GW across 424 reactors, with another 91 GW under construction and 306 GW in earlier stages of development.
+As governments, businesses, and civil society groups pursue climate and decarbonization goals amid rising electricity demand from data centers and AI, nuclear power remains under discussion as a low-carbon source of baseload electricity. But its delivery challenges and attrition record continue to shape investment and policy choices. By mapping the history of nuclear power over time and across geographies, the GNPT helps business leaders, policymakers, researchers, and market participants assess its full history and future outlook.
+About half the world’s prospective nuclear units are located in China, the U.S., and Poland.
+Three countries — the U.S., France, and China — have nearly 60% of global operational nuclear capacity.
+What&#039;s inside?
+The most recent release of this data was in August 2026.
+Download data
+
+Summary tables
+Nuclear Power Capacity by Country/Area
+View
+
+Nuclear Power Unit Count by Country/Area
+View
+
+Top 10 Countries/Areas by Operating Nuclear Capacity (MW)
+View
+
+Top 10 Countries/Areas by Prospective Nuclear Capacity (MW)
+View
+
+Top 10 Countries/Areas by Cancelled Nuclear Capacity (MW)
+View
+
+View all
+
+By region
+Nuclear Power Capacity by Region and Subregion (MW)
+View
+
+Nuclear Power Unit Count by Region and Subregion
+View
+
+Nuclear Power Capacity by Reactor Type and Region (MW)
+View
+
+
+By Country/Area
+Nuclear Power Capacity Added by Year and Country/Area (MW)
+View
+
+Nuclear Power Capacity Retired by Year and Country/Area (MW)
+View
+
+Nuclear Power Capacity Cancelled by Year and Country/Area (MW)
+View
+
+Nuclear Power Units Added by Year and Country/Area
+View
+
+Nuclear Power Units Retired by Year and Country/Area
+View
+
+Nuclear Power Units Cancelled by Year and Country/Area
+View
+
+
+Top
+Top 10 Countries/Areas by Count of Operating Nuclear Units
+View
+
+Top 10 Countries/Areas by Count of Prospective Nuclear Units
+View
+
+Top 10 Countries/Areas by Count of Cancelled Nuclear Units
+View
+
+Top 10 Countries/Areas by Prospective Nuclear Power Capacity (MW) Growth (Prosp…
+View
+
+ GEM.Wiki
+View All 
+Nuclear power plants
+View
+
+Nuclear capacity definitions
+View
+
+Meet the team
+If you have questions about this project, please contact the Project Manager, Joe Bernardi.
+Get in touch
+View full program
+Diren Kocakuşak
+Director, Renewables & Other Power
+View Profile
+Janna Smith
+Project Manager, Global Wind Power Tracker
+View Profile
+Joe Bernardi
+Project Manager, Global Hydro & Nuclear Trackers
+View Profile
+Vanessa Levy
+Senior Researcher
+View Profile
+Ye Huang
+Data Into Action Strategist
+View Profile
+View full profile
+‍
+‍
+
+Related projects
+ Tracker
+Global Nuclear Power Tracker
+The Global Nuclear Power Tracker (GNPT) is a worldwide dataset of nuclear power facilities and includes information such as status, technology type, l...
+Open Tracker
+
+ Tracker
+Global Wind Power Tracker
+The Global Wind Power Tracker is composed of worldwide facility-level data for utility-scale onshore and offshore wind power facilities (10 MW+).
+Open Tracker
+
+ Tracker
+Global Hydropower Tracker
+The Global Hydropower Tracker (GHT) is a worldwide dataset of hydroelectric power facilities and includes information such as status, technology type,...
+Open Tracker
+
+ Tracker
+Global Solar Power Tracker
+The Global Solar Power Tracker consists of worldwide facility-level data on utility-scale solar power facilities, as well as country-aggregated distri...
+Open Tracker
+
+ Tracker
+Global Bioenergy Power Tracker
+The Global Bioenergy Power Tracker (GBPT) is a worldwide dataset of bioenergy power facilities detailing capacity, operational status, technology type...
+Open Tracker
+
+Insights and updates
+The latest news and resources from GEM.
+Blog
+Renewables and other power
+New data insights: Global Nuclear Power Tracker
+August 2026
+Big tech is reviving U.S. nuclear power, but global pipeline delays keep long-term growth incremental
+Read Blog
+
+Report
+Nuclear outpaced fourteen to one by wind and solar in Europe
+September 2025
+By Joe Bernardi, Vanessa Levy, Ye Huang, Jessie Cato
+Read Report
+
+Report
+China is building half of the world’s new nuclear power despite inland plants pause
+August 2024
+By Joe Bernardi, Ye Huang
+Read Report
+
+View all insights
+Methodology
+Architecture
+Global Energy Monitor’s Global Nuclear Power Tracker uses a two-level system for organizing information, consisting of both a database and wiki pages with further information. The database tracks individual nuclear power plant units and includes information such as project owner, status, reactor type, and location. A wiki page for each project is created within the Global Energy Monitor wiki. The database and wiki pages are updated annually.
+Status categories
+Announced: The unit has been described in corporate or government plans but concrete steps such as applying for permits have not yet been taken.
+Pre-construction: The unit is actively moving forward in seeking governmental approvals, land rights, or financing.
+Construction: The unit has site preparation and equipment installation underway.
+Operating: The unit has been formally commissioned; commercial operation has begun.
+Shelved: Unit suspension has been announced.
+Shelved – inferred 2 y : The unit is inferred to be shelved because no progress has been observed for at least two years.
+Cancelled: A cancellation announcement for the unit has been made.
+Cancelled – inferred 4 y : The unit is inferred to be cancelled because no progress has been observed for at least four years.
+Mothballed : The project is disused, but not dismantled.
+Retired: The unit has been decommissioned.
+Research process
+The Global Nuclear Power Tracker data set draws on various public data sources, including:
+Industry data on individual nuclear power units
+Government websites tracking project permits and applications
+Reports by power companies (both state-owned and private)
+News and media reports
+Local non-governmental organizations tracking nuclear projects or permits
+A list of major data sources can be found here .
+Global Energy Monitor researchers perform data validation by comparing GEM’s dataset against proprietary and public data such as the World Resource Institute’s Global Power Plant Database, as well as various company and government sources.
+Wiki pages
+For each nuclear power project, a wiki page is created on Global Energy Monitor’s wiki. Under standard wiki convention, all information is linked to a publicly-accessible published reference, such as a news article, company or government report, or a regulatory permit. In order to ensure data integrity in the open-access wiki environment, Global Energy Monitor researchers review all edits of project wiki pages.
+Mapping
+To allow easy public access to the results, Global Energy Monitor worked with Earth Genome to develop a map-based and table-based interface. In the case of exact coordinates, locations have been visually determined using Google Maps, Google Earth, Wikimapia, or OpenStreetMap. Exact locations for proposed projects, if available, are obtained from sources such as permit applications, other government documentation, or company reports. If the location of a project or proposal is not known, Global Energy Monitor identifies the most accurate location possible based on available information.
+Release notes
+August 2026
+This is the fifth release of the Global Nuclear Power Tracker dataset. This edition catalogs every nuclear power plant unit of any capacity and of any status.
+This update covers all regions of the globe, and uses the United Nations’ Statistics Division definitions of region and subregion.
+All prospective projects have been re-researched for recent updates. Newly announced projects and those with revised or new information have been incorporated.
+A new data field has been added to indicate when a unit has an established Power Purchase Agreement (PPA) with a data center. A new technology type of “fusion” has been added to the data.
+September 2025
+This is the fourth release of the Global Nuclear Power Tracker dataset. This edition catalogs every nuclear power plant unit of any capacity and of any status.
+This update covers all regions of the globe, and uses the United Nations’ Statistics Division definitions of region and subregion.
+All prospective projects have been re-researched for recent updates. Newly announced projects and those with revised or new information have been incorporated.
+A new technology type of “microreactor” has been added to the data.
+July 2024
+This is the third release of the Global Nuclear Power Tracker dataset. This edition catalogs every nuclear power plant unit of any capacity and of any status.
+This update covers all regions of the globe, and uses the United Nations’ Statistics Division definitions of region and subregion.
+The column name “Country” has been changed to “Country/Area”. The Country/Area column presents energy data within various economic contexts, and the geographical unit does not strictly follow political boundaries.
+GEM ID formats have changed from an L7+5 digit number to L1+11 digit number for location IDs and a G7+5 digit number to a G1+11 digit number. Previous GEM ID numbers have been preserved. For example, a previous GEM ID of L500064 is now L100000500064.
+Shelved and cancelled statuses have been broken down into two subcategories depending on if there was an announcement of delay or cancellation, or if the status is inferred by lack of observed progress.
+October 2023
+This is the second release of the Global Nuclear Power Tracker dataset. This edition catalogs every nuclear power plant unit of any capacity and of any status.
+This update covers all regions of the globe, and uses the United Nations’ Statistics Division definitions of region and subregion.
+The Global Nuclear Power Tracker now includes nuclear power units with a status of “cancelled”, representing over 500 GW of tracked capacity worldwide, as well as the data attribute “Cancellation Year”.
+January 2023
+Global Energy Monitor releases the first version of the Global Nuclear Power Tracker. All global regions have been researched for this edition, which catalogs every nuclear power plant unit of any capacity and which has a status that is operating, prospective, or retired.
+Global Energy Monitor has transitioned to using the United Nations’ region and subregion definitions .
+The Global Nuclear Power Tracker has replaced the word “development” in the status domain with the term “pre-construction” to support consistent language across all of Global Energy Monitor’s trackers. The definition of “pre-construction” is consistent with the tracker’s previous definition of “development.”
+Global Energy Monitor has adopted the name “Türkiye” as a replacement for “Turkey.”
+Frequently Asked Questions
+What nuclear projects does the tracker include?
+The tracker catalogs every nuclear power plant unit of any capacity and of any status, including operating, announced, pre-construction, under construction, shelved, cancelled, mothballed, or retired.
+How do you define capacity?
+Capacity is measured in megawatts, and refers to the collective nameplate capacity of the nuclear power plant unit.
+How are the terms “project”, “plant”, and “unit” used and how do they relate to one another?
+The collection of physical infrastructure that necessarily operates together is defined as a unit. In the case of nuclear power, a unit consists of a nuclear reactor used as a heat source; the heat ultimately is used to drive a steam turbine connected to a generator, producing electricity.
+Nuclear plants or projects can consist of one or more units, which may be built and commissioned at nearly the same time or at different times.
+What if I find an error or a missing project?
+Please fill out an error report here .
+Who built this tool?
+The tracker was designed and produced by Global Energy Monitor, a network of researchers seeking to develop collaborative informational resources on fossil fuel impacts and alternatives.
+The recommended citation is "Global Nuclear Power Tracker, Global Energy Monitor, August 2026 release."
+Contact
+For questions about the Global Nuclear Power Tracker, contact Joe Bernardi:
+Email
+Joe Bernardi
+Project Manager, Global Hydro & Nuclear Trackers
+View Profile
+
+Subscribe to stay informed about our latest work and updates
+Join our mailing list
+Footer
+Browse data
+Oil and gas
+Coal
+Renewables and other power
+Heavy industry
+Finance and corporates
+Energy transition
+Insights and updates
+Reports and briefings
+Press releases
+In the news
+Coal Wire
+Inside Gas
+About
+What is a tracker?
+People
+Financial information
+Careers
+Contact Us
+© 2026 Global Energy Monitor
+All Rights Reserved
+440 N Barranca Ave #2878, Covina, CA 91723
+Built by 89up
+
+
+

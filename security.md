@@ -2,6 +2,11 @@
 
 Last updated: 2026-08-05
 
+> Historical assessment, not current security clearance. No dependencies were installed
+> in the November 30 data/research pass. Refresh advisories before the next install or
+> upgrade. The deployment Actions now use full SHAs; the older posture text below
+> describes its original review date.
+
 ## Resolved 2026-08-05: Next.js raised to 16.2.12
 
 The 2026-08-05 sweep found a Next.js advisory published 2026-07-20 covering

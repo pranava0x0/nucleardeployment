@@ -1,0 +1,101 @@
+{
+  "reviewed_at": "2026-11-30",
+  "sources": [
+    {
+      "id": "smrmap-us-browser",
+      "url": "https://smrmap.com/countries/us/",
+      "title": "United States SMR projects",
+      "publisher": "SMRMap",
+      "accessed_at": "2026-11-30",
+      "method": "Chrome rendered DOM",
+      "observations": [
+        "89 selected U.S. projects/proposals displayed, including cancellations; not verified as an exhaustive census",
+        "Project, design, organization and agreement entities; project role coverage counts",
+        "Dated schedule revisions; source/event/review dates; filters and sort; upcoming targets explicitly labeled"
+      ],
+      "limits": [
+        "Individual project claims not audited",
+        "Counts are publisher-displayed snapshots, not compatible with Deployment Core’s 28 projects"
+      ]
+    },
+    {
+      "id": "smrmap-downloads-browser",
+      "url": "https://smrmap.com/downloads.html",
+      "title": "Downloads",
+      "publisher": "SMRMap",
+      "accessed_at": "2026-11-30",
+      "method": "Chrome rendered DOM",
+      "supporting_excerpt": "Download all SMRMap data as CSV or JSON under CC BY 4.0.",
+      "observations": [
+        "Readable reporting-projects.csv plus full structured bundle",
+        "Relationship-specific citations and direct/inherited distinction",
+        "Schedule revisions, policies, regulatory actions and publication-history files",
+        "Fingerprint and build date explicitly differ from review dates"
+      ],
+      "limits": [
+        "Files were not bulk imported or validated",
+        "License statement observed; attribution obligations must accompany any future reuse"
+      ]
+    },
+    {
+      "id": "gnei-browser",
+      "url": "https://gnei.net/new-nuclear-tracker/",
+      "title": "New Nuclear Tracker",
+      "publisher": "Global New Energy Institute",
+      "accessed_at": "2026-11-30",
+      "method": "Chrome rendered DOM",
+      "observations": [
+        "Four visible project cards: Long Mott, Kemmerer, Darlington, Hermes 2",
+        "Milestone, next gate, regulatory/commercial significance, risk and replication analysis",
+        "Records display November 25 review dates",
+        "Methodology says SMRMap is used for discovery, followed by source checks"
+      ],
+      "limits": [
+        "No claim-level fact audit performed",
+        "No bulk export or contractual license verified"
+      ]
+    },
+    {
+      "id": "doewatch-browser",
+      "url": "https://doewatch.pplx.app/",
+      "title": "DOE WATCH",
+      "publisher": "DOE Watch independent dashboard",
+      "accessed_at": "2026-11-30",
+      "method": "Chrome rendered DOM",
+      "observations": [
+        "Homepage displays November 19 update",
+        "Topic tabs for emergency orders, nuclear programs, governance, contracts/map, brief and sources",
+        "Changed-since-prior-refresh labels and anomaly explanations"
+      ],
+      "limits": [
+        "Only homepage inspected; underlying claims/relationships and charts not audited",
+        "Governance anomalies are publisher assessments; not imported as facts"
+      ]
+    },
+    {
+      "id": "faherty-microreactor-discussion",
+      "url": "https://x.com/davidefaherty/status/2119252870339993800",
+      "title": "Microreactor commercial viability discussion",
+      "publisher": "David Faherty on X",
+      "published_at": "2026-11-07",
+      "accessed_at": "2026-11-30",
+      "method": "Chrome rendered post",
+      "observations": [
+        "Author says firm PPA and customer capital at risk would change his investment view",
+        "Discusses alternative energy choices, capital/site/fuel cost, retained backup and reliability",
+        "Quoted exchange with Rod Adams presents a different microreactor investment view"
+      ],
+      "limits": [
+        "Opinion and product-discovery lead only",
+        "Not a survey, representative demand measurement or independently verified cost model",
+        "Referenced numerical case studies not promoted to product data"
+      ]
+    }
+  ],
+  "x_queries": [
+    "(nuclear deployment) (fuel OR financing OR construction) since:2026-11-01 until:2026-12-01",
+    "nuclear (tracker OR dashboard) -filter:replies",
+    "(nuclear OR SMR) (HALEU OR bankability OR \"first concrete\") since:2026-11-01 until:2026-12-01 -filter:replies"
+  ],
+  "x_limits": "Small purposive read of visible Top results, dominated partly by company promotion; not a representative social analysis. Ads and unrelated weapons/stock-trading results excluded. NANO financial and DOE SRS leads verified against original releases."
+}

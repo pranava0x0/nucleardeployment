@@ -38,3 +38,13 @@ test("Pages exports the fission reference and preserves the national/sample dist
   assert.match(homepage, /U.S. national fleet statistics/);
   assert.match(homepage, /Selected advanced-reactor sample totals/);
 });
+
+
+test("Pages exposes the 2050 tracker under its base path", async () => {
+  assert.match(homepage, /href="\/nucleardeployment\/tracker\.html"/);
+  const tracker = await readFile(new URL("../out/tracker.html", import.meta.url), "utf8");
+  assert.match(tracker, /id="capacity-chart"/);
+  assert.match(tracker, /data-page="government"/);
+  assert.match(tracker, /not a forecast/);
+  assert.equal((tracker.match(/class="project-row"/g) ?? []).length, 28);
+});
