@@ -1,6 +1,7 @@
 project,milestone,said,target,by,source,from,to
 natrium-kemmerer,Commercial operation,2021-11,2028,"TerraPower, reported by POWER",https://www.powermag.com/terrapowers-kemmerer-1-enters-construction-timeline-of-the-natrium-projects-road-to-first-power/,2028,2029
 natrium-kemmerer,Commercial operation,2022-12,2030,"TerraPower, reported by NEI",https://www.neimagazine.com/news/pacificorp-considers-adding-two-more-natrium-units-to-its-generation-mix-by-2033-10759748/,2030,2031
+natrium-kemmerer,Commercial operation,2026-03-04,2030,TerraPower,https://www.terrapower.com/NRC-Approves-Natrium-Reactor-Construction-Permit,2030,2031
 natrium-kemmerer,Commercial operation,2026-04-23,2030 to 2031,"TerraPower, reported by POWER",https://www.powermag.com/terrapowers-kemmerer-1-enters-construction-timeline-of-the-natrium-projects-road-to-first-power/,2030,2032
 long-mott-xe-100,Startup,2021-03-01,Within seven years,"Department of Energy, reported by X-energy",https://x-energy.com/news/x-energy-signs-department-of-energys-advanced-reactor-demonstration-program-ardp-cooperative-agreement/,2028.17,2028.17
 long-mott-xe-100,Startup,2026-11-24,Early 2030s,"Dow, reported by POWER",https://www.powermag.com/landmark-nrc-construction-permit-ushers-in-next-phase-for-dows-xe-100-htgr-nuclear-project/,2030,2034
@@ -13,7 +14,7 @@ palisades-restart,Restart,2023-09,Late 2025,"Holtec, reported by Utility Dive",h
 palisades-restart,Restart,2026-01,End of February 2026,"Holtec, reported by ANS",https://www.ans.org/news/2026-07-08/article-8187/palisades-restart-projects-holtec-ipo-lawsuit-dismissal-but-no-restart-date/,2026.16,2026.16
 palisades-restart,Restart,2026-07,Before the end of 2026,"Holtec, reported by ANS",https://www.ans.org/news/2026-07-08/article-8187/palisades-restart-projects-holtec-ipo-lawsuit-dismissal-but-no-restart-date/,2027,2027
 crane-restart,Restart,2024-09-20,2028,Constellation,https://www.constellationenergy.com/news/2024/Constellation-to-Launch-Crane-Clean-Energy-Center-Restoring-Jobs-and-Carbon-Free-Power-to-The-Grid.html,2028,2029
-crane-restart,Restart,2026-11-12,Second half of 2027,"Constellation, reported by ANS",https://www.ans.org/news/article-8576/constellation-q3-updates-new-peak-uprates-restart-midterm-elections/,2027.5,2028
+crane-restart,Restart,2026-11-12,Second half of 2027,"Constellation’s chief executive, reported by ANS",https://www.ans.org/news/article-8576/constellation-q3-updates-new-peak-uprates-restart-midterm-elections/,2027.5,2028
 duane-arnold-restart,Restart,2025-01-23,Late 2028,"NextEra, in a letter to the NRC",https://www.nrc.gov/docs/ML2502/ML25023A265.pdf,2028.75,2029
 duane-arnold-restart,Restart,2025-10-27,By March 2029,NextEra,https://newsroom.nexteraenergy.com/NextEra-Energy-and-Google-Announce-New-Collaboration-to-Accelerate-Nuclear-Energy-Deployment-in-the-U-S?l=12,2029.25,2029.25
 hermes-2,First operation,2023-06-29,2028,"Kairos Power, reported by Teknovation",https://www.teknovation.biz/kairos-power-developing-a-second-hermes-facility-in-oak-ridge/,2028,2029
@@ -31,6 +32,7 @@ vc-summer-2-3,Both units in service,2008,January 2019,"SCANA, quoted in an SEC c
 vc-summer-2-3,Both units in service,2015-10-27,August 2020,"SCANA, quoted in an SEC complaint",https://www.sec.gov/files/litigation/complaints/2020/comp24751.pdf,2020.66,2020.66
 cfpp-nuscale,Full plant running,2021-07,2030,"UAMPS and NuScale, reported by NRECA",https://www.cooperative.com/programs-services/bts/documents/advisories/advisory-nuscale-and-uamps-end-smr-project-cfpp-dec-2023.pdf,2030,2031
 kaleidos-dome,First fueled test,2025-07-01,Spring 2026,Department of Energy,https://www.energy.gov/ne/articles/energy-department-announces-first-microreactor-experiments-dome-test-bed,2026.2,2026.45
+aalo-x-critical-assembly,Power reactor starts,2025-09-10,Critical in July 2026,Aalo,https://www.businesswire.com/news/home/20250910715287/en/Aalo-Atomics-Becomes-First-U.S.-Nuclear-Reactor-Company-with-a-Contract-for-Commercial-Delivery-of-Enriched-Uranium-Hits-Crucial-Next-Milestone-on-Path-to-2026-Startup,2026.5,2026.58
 aalo-x-critical-assembly,Power reactor starts,2026-11,Early 2027,Aalo,https://www.aalo.com/aalo-x,2027,2027.25
 aalo-x-critical-assembly,Power reactor starts,2026-12-23,2027 to 2028,"Aalo, reported by ANS",https://www.ans.org/news/2026-12-23/article-8696/status-check-where-are-the-rpp-reactors-today/,2027,2029
 antares-mark-0,Mark-1 makes electricity,2026-07,2027,"Antares, reported by Washington Technology",https://www.washingtontechnology.com/companies/2026/07/antares-fetches-470m-move-military-base-reactor-push/415052/,2027,2028

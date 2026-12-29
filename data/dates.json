@@ -20,6 +20,14 @@
         "to": 2031
       },
       {
+        "said": "2026-03-04",
+        "target": "2030",
+        "by": "TerraPower",
+        "source": "https://www.terrapower.com/NRC-Approves-Natrium-Reactor-Construction-Permit",
+        "from": 2030,
+        "to": 2031
+      },
+      {
         "said": "2026-04-23",
         "target": "2030 to 2031",
         "by": "TerraPower, reported by POWER",
@@ -163,7 +171,7 @@
       {
         "said": "2026-11-12",
         "target": "Second half of 2027",
-        "by": "Constellation, reported by ANS",
+        "by": "Constellation’s chief executive, reported by ANS",
         "source": "https://www.ans.org/news/article-8576/constellation-q3-updates-new-peak-uprates-restart-midterm-elections/",
         "from": 2027.5,
         "to": 2028
@@ -171,7 +179,7 @@
     ],
     "actual": null,
     "ended": null,
-    "note": null
+    "note": "The second-half date comes from one trade report of the November 2026 earnings call. Constellation’s own release for that quarter gives no restart date."
   },
   {
     "project": "duane-arnold-restart",
@@ -413,6 +421,14 @@
     "milestone": "Power reactor starts",
     "targets": [
       {
+        "said": "2025-09-10",
+        "target": "Critical in July 2026",
+        "by": "Aalo",
+        "source": "https://www.businesswire.com/news/home/20250910715287/en/Aalo-Atomics-Becomes-First-U.S.-Nuclear-Reactor-Company-with-a-Contract-for-Commercial-Delivery-of-Enriched-Uranium-Hits-Crucial-Next-Milestone-on-Path-to-2026-Startup",
+        "from": 2026.5,
+        "to": 2026.58
+      },
+      {
         "said": "2026-11",
         "target": "Early 2027",
         "by": "Aalo",
@@ -431,7 +447,7 @@
     ],
     "actual": null,
     "ended": null,
-    "note": null
+    "note": "A separate zero-power unit went critical in July 2026. These dates are for the reactor that is meant to make power."
   },
   {
     "project": "antares-mark-0",
