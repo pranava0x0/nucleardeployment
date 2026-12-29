@@ -279,6 +279,8 @@ export function companyPage(item) {
   const funds = m.money.funding.filter((entry) => entry.company === item.slug);
   const cash = m.money.cash.filter((entry) => entry.company === item.slug).sort((a, b) => b.asOf.localeCompare(a.asOf))[0];
   const goals = m.money.targets.filter((entry) => entry.company === item.slug);
+  const rows = m.dateRows.filter((row) => row.project.company === item.slug);
+  const range = rows.some((row) => row.first.from < ahead[0]) ? whole : ahead;
   const by = m.rungs.map((rung) => ({ rung, mwe: claims.filter((claim) => claim.rung === rung.id).reduce((t, claim) => t + claim.mwe, 0) })).filter((entry) => entry.mwe);
   const total = by.reduce((t, entry) => t + entry.mwe, 0);
   const body = `<article class="file">
@@ -290,7 +292,8 @@ ${total ? `<div class="strip" role="img" aria-label="${by.map((entry) => `${entr
 ${item.design ? `<dl class="facts"><div><dt>Reactor</dt><dd>${esc(item.design.name)}${item.design.unitMWe ? `, ${item.design.unitMWe} MW each` : ""}</dd></div>${item.design.note ? `<div><dt>Rating</dt><dd>${esc(item.design.note)}</dd></div>` : ""}</dl>` : ""}
 ${claims.length ? `<section><h2>Power it has claimed</h2><ul class="claims">${claims.map((claim) => `<li><b>${mw(claim.mwe)}</b><div>${chip(claim.rung)}<p>${esc(claim.text)}</p><p class="meta"><span>${day(claim.date)}</span> ${cite(claim.source)}</p></div></li>`).join("")}</ul></section>` : ""}
 ${own.length ? `<section><h2>Projects</h2><ul class="mini">${own.map((entry) => `<li><a href="${link(root, projectPath(entry.slug))}"><b>${esc(entry.name)}</b><span>${esc(entry.statusLine)}</span></a></li>`).join("")}</ul></section>` : ""}
-${goals.length ? `<section><h2>What it says comes next</h2><ul class="plain">${goals.map((goal) => `<li><p>${esc(goal.target)}</p><p class="meta">${goal.said ? `<span>Said ${day(goal.said)}</span> ` : ""}${cite(goal.source)}</p></li>`).join("")}</ul></section>` : ""}
+${rows.length ? `<section><h2>How its dates have moved</h2>${axis(range)}<ol class="dates">${rows.map((row) => dateRow(row, root, range, false)).join("")}</ol></section>` : ""}
+${goals.length ? `<section><h2>What else it is aiming for</h2><ul class="plain">${goals.map((goal) => `<li><p>${esc(goal.target)}</p><p class="meta">${goal.said ? `<span>Said ${day(goal.said)}</span> ` : ""}${cite(goal.source)}</p></li>`).join("")}</ul></section>` : ""}
 ${funds.length || cash ? `<section><h2>Money</h2>${cash ? `<p class="kv"><b>On hand</b> ${esc(cash.amount)}, as of ${day(cash.asOf)}. ${out(cash.source)}</p>` : ""}${fundingGroups.map(([name, kinds]) => { const rows = funds.filter((entry) => kinds.includes(entry.kind)); return rows.length ? `<h3>${name}</h3><ul class="plain">${rows.map((entry) => `<li><p>${esc(entry.amount)}, ${esc(entry.from_)}</p><p class="meta"><span>${day(entry.date)}</span> ${cite(entry.source)}</p></li>`).join("")}</ul>` : ""; }).join("")}</section>` : ""}
 ${news.length ? `<section><h2>What happened, newest first</h2><ol class="events">${news.map((event) => eventItem(event, root, { who: false })).join("")}</ol></section>` : ""}
 <section><h2>Source for this profile</h2><p>${cite(item.source)}</p></section>
@@ -304,7 +307,7 @@ export function datesPage() {
   const block = (title, text, rows, range) => `<section class="group"><h2>${title}</h2><p>${text}</p>${axis(range)}<ol class="dates">${rows.map((row) => dateRow(row, root, range)).join("")}</ol></section>`;
   const body = `<section class="lead small"><h1>${m.moved.later} of ${m.moved.compared} dates have moved later. ${cap(count(m.moved.earlier))} moved earlier.</h1>
 <p>When a project slips, the old date tends to disappear. Here every date stays, with who gave it and when.</p>
-<ul class="legend"><li><i class="first"></i>First date given</li><li><i class="now"></i>Latest date</li><li><i class="done"></i>Happened</li><li><i class="stop"></i>Ended</li><li><u></u>Today</li></ul></section>
+<ul class="legend"><li><i class="first"></i>First date given</li><li><i class="now late"></i>Latest date, moved later</li><li><i class="now early"></i>Latest date, moved earlier</li><li><i class="done"></i>Happened</li><li><i class="stop"></i>Ended</li><li><u></u>Today</li></ul></section>
 ${block("Power plants still to come", "Soonest first, by the latest date given.", powerDates, ahead)}
 ${block("Test reactors still to come", "These prove a design. They are not power plants.", testDates, ahead)}
 ${block("Finished or ended", "What became of dates that have already run out.", overDates, whole)}
@@ -360,7 +363,7 @@ export function methodPage() {
 <li>Hermes 2 is under construction but is not counted as being built, because its 50 MW design is larger than the one in its NRC permits.</li>
 <li>Some agreements give no size: ${m.capacity.filter((claim) => claim.mwe === 0).map((claim) => esc(claim.name)).join(", ")}.</li>
 <li>Totals add plants with different rating methods. They are good for comparing sizes, not for grid planning.</li></ul></section>
-<section><h2>How a moved date is measured</h2><p>From the middle of the first window given to the middle of the latest one. “2028” means the middle of 2028. “Early 2030s” means 2030 to 2033. A later date that falls inside the first window does not count as a move.</p></section>
+<section><h2>How a moved date is measured</h2><p>From the middle of the first window given to the middle of the latest one. “2028” means the middle of 2028. “Early 2030s” means 2030 to 2033. “By March 2029” means the end of March 2029. A later date that falls inside the first window does not count as a move.</p></section>
 <section><h2>Who is speaking</h2><p>Every source carries a label that says who published it.</p><ul class="dots">${m.voiceList.map((name) => `<li>${name}</li>`).join("")}</ul><p>A company statement is good evidence of what the company promised. It is weak evidence that the thing happened.</p></section>
 <section><h2>Two regulators</h2><p>The Nuclear Regulatory Commission licenses commercial plants, with one permit to build and another to operate. The Department of Energy can authorize test reactors under its own rules. A DOE authorization does not let a plant sell power commercially.</p></section>
 <section><h2>What this site does not know</h2><p>It is a tracked set of ${m.projects.length} projects, not a national count. An empty field means that no source was found, not that nothing happened. Records run through ${day(m.newest)}.</p></section>

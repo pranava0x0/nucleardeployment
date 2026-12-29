@@ -367,18 +367,6 @@
   ],
   "targets": [
     {
-      "company": "terrapower",
-      "target": "First Natrium plant completed in 2030",
-      "said": "2026-03",
-      "source": "https://www.terrapower.com/NRC-Approves-Natrium-Reactor-Construction-Permit"
-    },
-    {
-      "company": "oklo",
-      "target": "First commercial Aurora-INL plant in late 2027 to early 2028",
-      "said": "2025-03",
-      "source": "https://www.utilitydive.com/news/oklo-75-mw-reactor-design-smr-nuclear/743578/"
-    },
-    {
       "company": "kairos-power",
       "target": "First six commercial 75 MWe reactors (450 MWe) delivered by 2035 under the Google agreement",
       "said": null,
@@ -437,12 +425,6 @@
       "target": "Mark-1 producing electricity in 2027 and installation deployment by 2028",
       "said": "2026-07",
       "source": "https://www.washingtontechnology.com/companies/2026/07/antares-fetches-470m-move-military-base-reactor-push/415052/"
-    },
-    {
-      "company": "deep-fission",
-      "target": "Deep Fission was drilling data-acquisition wells for its proposed underground nuclear pilot at Parsons, Kansas.",
-      "said": null,
-      "source": "https://interestingengineering.com/energy/us-firm-deep-fission-6000-ft-well"
     },
     {
       "company": "nano-nuclear",
