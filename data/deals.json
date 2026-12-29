@@ -35,7 +35,7 @@
     "where": "Reactors in the PJM grid",
     "text": "Signed for 20 years. The first extra output is expected by 2028.",
     "date": "2026-10-06",
-    "source": "https://www.ans.org/news/2026-10-06/article-8467/",
+    "source": "https://www.constellationenergy.com/news/2026/10/google-and-constellation-announce-landmark-agreement-to-bring-890-mw-of-new-nuclear-capacity-to-pjm-grid.html",
     "capacity": "google-uprates"
   },
   {
@@ -48,7 +48,7 @@
     "where": "Plants already running",
     "text": "A separate 15-year supply agreement.",
     "date": "2026-10-06",
-    "source": "https://www.ans.org/news/2026-10-06/article-8467/",
+    "source": "https://www.constellationenergy.com/news/2026/10/google-and-constellation-announce-landmark-agreement-to-bring-890-mw-of-new-nuclear-capacity-to-pjm-grid.html",
     "capacity": null
   },
   {
@@ -126,7 +126,7 @@
     "where": "Calvert Cliffs, Maryland",
     "text": "The part of a 690 MW sale that comes from existing output.",
     "date": "2026-09-30",
-    "source": "https://www.ans.org/news/article-8452/amazon-constellation-partner-for-calvert-cliffs-uprate/",
+    "source": "https://www.constellationenergy.com/news/2026/09/constellation-and-amazon-announce-20-year-power-purchase-agreement-at-calvert-cliffs.html",
     "capacity": null
   },
   {
@@ -139,7 +139,7 @@
     "where": "Calvert Cliffs, Maryland",
     "text": "The part of a 690 MW sale that comes from new output.",
     "date": "2026-09-30",
-    "source": "https://www.ans.org/news/article-8452/amazon-constellation-partner-for-calvert-cliffs-uprate/",
+    "source": "https://www.constellationenergy.com/news/2026/09/constellation-and-amazon-announce-20-year-power-purchase-agreement-at-calvert-cliffs.html",
     "capacity": "calvert-uprate"
   },
   {
@@ -169,14 +169,27 @@
     "capacity": "beaver-valley-new"
   },
   {
+    "id": "amazon-sullivan-county",
+    "buyer": "Amazon",
+    "sector": "tech",
+    "seller": "X-energy and American Electric Power",
+    "mwe": 960,
+    "kind": "funded",
+    "where": "Sullivan County, Indiana",
+    "text": "Amazon is paying for part of the early work. No power contract is announced.",
+    "date": "2026-11-12",
+    "source": "https://investors.x-energy.com/news-releases/news-release-details/x-energy-reports-third-quarter-2026-results",
+    "capacity": "sullivan-county"
+  },
+  {
     "id": "amazon-rest",
     "buyer": "Amazon",
     "sector": "tech",
     "seller": "X-energy",
-    "mwe": 3720,
+    "mwe": 2760,
     "kind": "words",
     "where": "Sites not named",
-    "text": "The rest of a goal of 5 GW by 2039. A 960 MW study in Indiana falls inside it.",
+    "text": "The rest of a goal of 5 GW by 2039.",
     "date": "2024-10",
     "source": "https://www.ans.org/news/article-6480/amazon-investing-in-smrs-to-deploy-5gw-by-2039/",
     "capacity": "amazon-xenergy"

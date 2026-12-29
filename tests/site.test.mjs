@@ -48,7 +48,7 @@ test("a deal and the power it points to agree on size", () => {
 
 test("Amazon's named projects are taken off its 5 GW goal", () => {
   const size = (id) => m.capacity.find((claim) => claim.id === id).mwe;
-  assert.equal(size("amazon-xenergy") + size("cascade") + size("beaver-valley-new"), 5000);
+  assert.equal(size("amazon-xenergy") + size("cascade") + size("beaver-valley-new") + size("sullivan-county"), 5000);
 });
 
 test("dates are well formed, in order and never in the future", () => {

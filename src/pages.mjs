@@ -365,7 +365,7 @@ export function methodPage() {
 <section><h2>What is left out of the totals</h2><ul class="dots">
 <li>Test reactors count as zero. Going critical is not the same as making electricity.</li>
 <li>Reactors abroad are not counted.</li>
-<li>Overlapping claims are counted once. Cascade and Beaver Valley are taken off Amazon’s 5 GW goal, and Hermes 2 stays inside Google’s 500 MW.</li>
+<li>Overlapping claims are counted once. Cascade, Beaver Valley and Sullivan County are taken off Amazon’s 5 GW goal, and Hermes 2 stays inside Google’s 500 MW.</li>
 <li>Hermes 2 is under construction but is not counted as being built, because its 50 MW design is larger than the one in its NRC permits.</li>
 <li>Some agreements give no size: ${m.capacity.filter((claim) => claim.mwe === 0).map((claim) => esc(claim.name)).join(", ")}.</li>
 <li>Totals add plants with different rating methods. They are good for comparing sizes, not for grid planning.</li></ul></section>
