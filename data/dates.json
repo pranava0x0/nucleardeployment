@@ -1,0 +1,642 @@
+[
+  {
+    "project": "natrium-kemmerer",
+    "milestone": "Commercial operation",
+    "targets": [
+      {
+        "said": "2021-11",
+        "target": "2028",
+        "by": "TerraPower, reported by POWER",
+        "source": "https://www.powermag.com/terrapowers-kemmerer-1-enters-construction-timeline-of-the-natrium-projects-road-to-first-power/",
+        "from": 2028,
+        "to": 2029
+      },
+      {
+        "said": "2022-12",
+        "target": "2030",
+        "by": "TerraPower, reported by NEI",
+        "source": "https://www.neimagazine.com/news/pacificorp-considers-adding-two-more-natrium-units-to-its-generation-mix-by-2033-10759748/",
+        "from": 2030,
+        "to": 2031
+      },
+      {
+        "said": "2026-04-23",
+        "target": "2030 to 2031",
+        "by": "TerraPower, reported by POWER",
+        "source": "https://www.powermag.com/terrapowers-kemmerer-1-enters-construction-timeline-of-the-natrium-projects-road-to-first-power/",
+        "from": 2030,
+        "to": 2032
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": null
+  },
+  {
+    "project": "long-mott-xe-100",
+    "milestone": "Startup",
+    "targets": [
+      {
+        "said": "2021-03-01",
+        "target": "Within seven years",
+        "by": "Department of Energy, reported by X-energy",
+        "source": "https://x-energy.com/news/x-energy-signs-department-of-energys-advanced-reactor-demonstration-program-ardp-cooperative-agreement/",
+        "from": 2027.8,
+        "to": 2027.8
+      },
+      {
+        "said": "2026-11-24",
+        "target": "Early 2030s",
+        "by": "Dow, reported by POWER",
+        "source": "https://www.powermag.com/landmark-nrc-construction-permit-ushers-in-next-phase-for-dows-xe-100-htgr-nuclear-project/",
+        "from": 2030,
+        "to": 2034
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": "The first date was for DOE’s demonstration project, before the Texas site was chosen."
+  },
+  {
+    "project": "clinch-river-bwrx-300",
+    "milestone": "Commercial operation",
+    "targets": [
+      {
+        "said": "2022-02-10",
+        "target": "2032",
+        "by": "TVA, reported by POWER",
+        "source": "https://www.powermag.com/tva-unveils-major-new-nuclear-program-first-smr-at-clinch-river-site/",
+        "from": 2032,
+        "to": 2033
+      },
+      {
+        "said": "2025-05-21",
+        "target": "End of 2032",
+        "by": "TVA, reported by Utility Dive",
+        "source": "https://www.utilitydive.com/news/tva-first-utility-small-modular-reactor-construction-permit/748734/",
+        "from": 2032.75,
+        "to": 2033
+      },
+      {
+        "said": "2026-10-01",
+        "target": "2033",
+        "by": "NEI Magazine",
+        "source": "https://www.neimagazine.com/news/construction-permit-for-tva-bwrx-300/",
+        "from": 2033,
+        "to": 2034
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": null
+  },
+  {
+    "project": "palisades-pioneer-smr-300",
+    "milestone": "Commercial operation",
+    "targets": [
+      {
+        "said": "2025-02-26",
+        "target": "2030",
+        "by": "Holtec, reported by World Nuclear News",
+        "source": "https://world-nuclear-news.org/articles/holtec-and-hyundai-ec-target-10gw-fleet-of-smrs-in-us",
+        "from": 2030,
+        "to": 2031
+      },
+      {
+        "said": "2026-07-30",
+        "target": "Early 2030s",
+        "by": "Holtec, reported by POWER",
+        "source": "https://www.powermag.com/holtec-targets-2036-for-1-36-gw-smr-300-project-at-oyster-creek/",
+        "from": 2030,
+        "to": 2034
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": null
+  },
+  {
+    "project": "palisades-restart",
+    "milestone": "Restart",
+    "targets": [
+      {
+        "said": "2023-09",
+        "target": "Late 2025",
+        "by": "Holtec, reported by Utility Dive",
+        "source": "https://www.utilitydive.com/news/palisades-nuclear-holtec-wolverine-hoosier-power-purchase-ppa/693480/",
+        "from": 2025.75,
+        "to": 2026
+      },
+      {
+        "said": "2026-01",
+        "target": "End of February 2026",
+        "by": "Holtec, reported by ANS",
+        "source": "https://www.ans.org/news/2026-07-08/article-8187/palisades-restart-projects-holtec-ipo-lawsuit-dismissal-but-no-restart-date/",
+        "from": 2026.16,
+        "to": 2026.16
+      },
+      {
+        "said": "2026-07",
+        "target": "Before the end of 2026",
+        "by": "Holtec, reported by ANS",
+        "source": "https://www.ans.org/news/2026-07-08/article-8187/palisades-restart-projects-holtec-ipo-lawsuit-dismissal-but-no-restart-date/",
+        "from": 2026.5,
+        "to": 2027
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": "Holtec has given no newer date, and the plant was still shut down on November 30, 2026."
+  },
+  {
+    "project": "crane-restart",
+    "milestone": "Restart",
+    "targets": [
+      {
+        "said": "2024-09-20",
+        "target": "2028",
+        "by": "Constellation",
+        "source": "https://www.constellationenergy.com/news/2024/Constellation-to-Launch-Crane-Clean-Energy-Center-Restoring-Jobs-and-Carbon-Free-Power-to-The-Grid.html",
+        "from": 2028,
+        "to": 2029
+      },
+      {
+        "said": "2026-11-12",
+        "target": "Second half of 2027",
+        "by": "Constellation, reported by ANS",
+        "source": "https://www.ans.org/news/article-8576/constellation-q3-updates-new-peak-uprates-restart-midterm-elections/",
+        "from": 2027.5,
+        "to": 2028
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": null
+  },
+  {
+    "project": "duane-arnold-restart",
+    "milestone": "Restart",
+    "targets": [
+      {
+        "said": "2025-01-23",
+        "target": "Late 2028",
+        "by": "NextEra, in a letter to the NRC",
+        "source": "https://www.nrc.gov/docs/ML2502/ML25023A265.pdf",
+        "from": 2028.75,
+        "to": 2029
+      },
+      {
+        "said": "2025-10-27",
+        "target": "By March 2029",
+        "by": "NextEra",
+        "source": "https://newsroom.nexteraenergy.com/NextEra-Energy-and-Google-Announce-New-Collaboration-to-Accelerate-Nuclear-Energy-Deployment-in-the-U-S?l=12",
+        "from": 2029,
+        "to": 2029.25
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": null
+  },
+  {
+    "project": "hermes-2",
+    "milestone": "First operation",
+    "targets": [
+      {
+        "said": "2023-06-29",
+        "target": "2028",
+        "by": "Kairos Power, reported by Teknovation",
+        "source": "https://www.teknovation.biz/kairos-power-developing-a-second-hermes-facility-in-oak-ridge/",
+        "from": 2028,
+        "to": 2029
+      },
+      {
+        "said": "2025-08-18",
+        "target": "2030",
+        "by": "Kairos Power",
+        "source": "https://www.kairospower.com/updates/google-kairos-power-tva-collaborate-to-meet-americas-growing-energy-needs",
+        "from": 2030,
+        "to": 2031
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": null
+  },
+  {
+    "project": "kairos-hermes",
+    "milestone": "First operation",
+    "targets": [
+      {
+        "said": "2021-12-22",
+        "target": "2026",
+        "by": "Kairos Power",
+        "source": "https://www.kairospower.com/updates/engineering-test-unit-hermes-licensing-progress",
+        "from": 2026,
+        "to": 2027
+      },
+      {
+        "said": "2024-07-30",
+        "target": "2027",
+        "by": "Kairos Power",
+        "source": "https://www.kairospower.com/updates/kairos-power-begins-construction-on-hermes-low-power-demonstration-reactor",
+        "from": 2027,
+        "to": 2028
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": "The NRC deadline to finish construction is now April 30, 2029. That is a limit, not a target."
+  },
+  {
+    "project": "oklo-aurora-pilot",
+    "milestone": "First operation",
+    "targets": [
+      {
+        "said": "2024-08-15",
+        "target": "2027",
+        "by": "Oklo, reported by Utility Dive",
+        "source": "https://www.utilitydive.com/news/oklo-advanced-nuclear-microreactor-project-pipeline-nrc/724343/",
+        "from": 2027,
+        "to": 2028
+      },
+      {
+        "said": "2025-03-24",
+        "target": "Late 2027 or early 2028",
+        "by": "Oklo, reported by Utility Dive",
+        "source": "https://www.utilitydive.com/news/oklo-75-mw-reactor-design-smr-nuclear/743578/",
+        "from": 2027.75,
+        "to": 2028.25
+      },
+      {
+        "said": "2026-11",
+        "target": "2028 to 2029",
+        "by": "Oklo quarterly report, reported by TIKR",
+        "source": "https://www.tikr.com/blog/oklo-is-down-75-in-2026-its-first-isotope-deal-cant-hide-a-slipping-aurora-timeline",
+        "from": 2028,
+        "to": 2030
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": null
+  },
+  {
+    "project": "fermi-america-matador",
+    "milestone": "First reactor running",
+    "targets": [
+      {
+        "said": "2025-09-09",
+        "target": "2032",
+        "by": "Fermi America, reported by POWER",
+        "source": "https://www.powermag.com/nrc-accepts-cola-for-fermi-americas-behemoth-four-unit-ap1000-nuclear-plant-in-texas/",
+        "from": 2032,
+        "to": 2033
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": null
+  },
+  {
+    "project": "vogtle-3-4",
+    "milestone": "Both units in service",
+    "targets": [
+      {
+        "said": "2008",
+        "target": "April 2017",
+        "by": "Georgia Power, reported by IEEFA",
+        "source": "https://ieefa.org/wp-content/uploads/2022/01/Southern-Companys-Troubled-Vogtle-Nuclear-Project_January-2022.pdf",
+        "from": 2017.25,
+        "to": 2017.25
+      },
+      {
+        "said": "2021-02",
+        "target": "November 2022",
+        "by": "Georgia Power, reported by IEEFA",
+        "source": "https://ieefa.org/wp-content/uploads/2022/01/Southern-Companys-Troubled-Vogtle-Nuclear-Project_January-2022.pdf",
+        "from": 2022.88,
+        "to": 2022.88
+      },
+      {
+        "said": "2021-10",
+        "target": "By June 2023",
+        "by": "Georgia Power, reported by IEEFA",
+        "source": "https://ieefa.org/wp-content/uploads/2022/01/Southern-Companys-Troubled-Vogtle-Nuclear-Project_January-2022.pdf",
+        "from": 2023.17,
+        "to": 2023.5
+      }
+    ],
+    "actual": {
+      "date": "2024-04-29",
+      "year": 2024.3,
+      "source": "https://www.georgiapower.com/news-hub/press-releases/vogtle-unit-4-enters-commercial-operation.html"
+    },
+    "ended": null,
+    "note": null
+  },
+  {
+    "project": "vc-summer-2-3",
+    "milestone": "Both units in service",
+    "targets": [
+      {
+        "said": "2008",
+        "target": "January 2019",
+        "by": "SCANA, quoted in an SEC complaint",
+        "source": "https://www.sec.gov/files/litigation/complaints/2020/comp24751.pdf",
+        "from": 2019,
+        "to": 2019
+      },
+      {
+        "said": "2015-10-27",
+        "target": "August 2020",
+        "by": "SCANA, quoted in an SEC complaint",
+        "source": "https://www.sec.gov/files/litigation/complaints/2020/comp24751.pdf",
+        "from": 2020.66,
+        "to": 2020.66
+      }
+    ],
+    "actual": null,
+    "ended": {
+      "date": "2017",
+      "year": 2017.6,
+      "text": "Abandoned in 2017",
+      "source": "https://dspace.mit.edu/bitstream/handle/1721.1/133049/Jacopo's%20and%20Jessika's%20paper%20on%20nuclear%20cost%20Sep%202020.pdf"
+    },
+    "note": "Brookfield is deciding whether to finish them and has published no new date."
+  },
+  {
+    "project": "cfpp-nuscale",
+    "milestone": "Full plant running",
+    "targets": [
+      {
+        "said": "2021-07",
+        "target": "2030",
+        "by": "UAMPS and NuScale, reported by NRECA",
+        "source": "https://www.cooperative.com/programs-services/bts/documents/advisories/advisory-nuscale-and-uamps-end-smr-project-cfpp-dec-2023.pdf",
+        "from": 2030,
+        "to": 2031
+      }
+    ],
+    "actual": null,
+    "ended": {
+      "date": "2023-11-08",
+      "year": 2023.85,
+      "text": "Cancelled in 2023",
+      "source": "https://www.cooperative.com/programs-services/bts/documents/advisories/advisory-nuscale-and-uamps-end-smr-project-cfpp-dec-2023.pdf"
+    },
+    "note": null
+  },
+  {
+    "project": "kaleidos-dome",
+    "milestone": "First fueled test",
+    "targets": [
+      {
+        "said": "2025-07-01",
+        "target": "Spring 2026",
+        "by": "Department of Energy",
+        "source": "https://www.energy.gov/ne/articles/energy-department-announces-first-microreactor-experiments-dome-test-bed",
+        "from": 2026.2,
+        "to": 2026.45
+      }
+    ],
+    "actual": {
+      "date": "2026-12-16",
+      "year": 2026.96,
+      "source": "https://www.energy.gov/node/4861947"
+    },
+    "ended": null,
+    "note": null
+  },
+  {
+    "project": "aalo-x-critical-assembly",
+    "milestone": "Power reactor starts",
+    "targets": [
+      {
+        "said": "2026-11",
+        "target": "Early 2027",
+        "by": "Aalo",
+        "source": "https://www.aalo.com/aalo-x",
+        "from": 2027,
+        "to": 2027.25
+      },
+      {
+        "said": "2026-12-23",
+        "target": "2027 to 2028",
+        "by": "Aalo, reported by ANS",
+        "source": "https://www.ans.org/news/2026-12-23/article-8696/status-check-where-are-the-rpp-reactors-today/",
+        "from": 2027,
+        "to": 2029
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": null
+  },
+  {
+    "project": "antares-mark-0",
+    "milestone": "Mark-1 makes electricity",
+    "targets": [
+      {
+        "said": "2026-07",
+        "target": "2027",
+        "by": "Antares, reported by Washington Technology",
+        "source": "https://www.washingtontechnology.com/companies/2026/07/antares-fetches-470m-move-military-base-reactor-push/415052/",
+        "from": 2027,
+        "to": 2028
+      },
+      {
+        "said": "2026-10-27",
+        "target": "2027",
+        "by": "Antares, reported by POWER",
+        "source": "https://www.powermag.com/antares-secures-bwxt-fuel-agreement-advances-doe-review-for-electricity-producing-mark-1/",
+        "from": 2027,
+        "to": 2028
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": null
+  },
+  {
+    "project": "natura-acu-pilot",
+    "milestone": "Reactor running",
+    "targets": [
+      {
+        "said": "2023",
+        "target": "2026",
+        "by": "Natura, reported by Fortune",
+        "source": "https://fortune.com/2026/07/04/texas-oilman-transformed-organic-farming-leading-advanced-nuclear/",
+        "from": 2026,
+        "to": 2027
+      },
+      {
+        "said": "2026-07-04",
+        "target": "2028",
+        "by": "Natura, reported by Fortune",
+        "source": "https://fortune.com/2026/07/04/texas-oilman-transformed-organic-farming-leading-advanced-nuclear/",
+        "from": 2028,
+        "to": 2029
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": null
+  },
+  {
+    "project": "last-energy-pwr-5",
+    "milestone": "Reactor startup",
+    "targets": [
+      {
+        "said": "2025-12-16",
+        "target": "2026",
+        "by": "Last Energy, reported by TechCrunch",
+        "source": "https://techcrunch.com/2025/12/16/nuclear-startup-last-energy-raises-100m-for-its-steel-encased-micro-reactor/",
+        "from": 2026,
+        "to": 2027
+      },
+      {
+        "said": "2026-09-10",
+        "target": "About November 2026",
+        "by": "Last Energy, reported by KBTX",
+        "source": "https://www.kbtx.com/2026/09/11/nuclear-reactor-rellis-could-be-running-within-months/",
+        "from": 2026.85,
+        "to": 2026.85
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": "No startup had been reported by December 28, 2026."
+  },
+  {
+    "project": "deep-fission-dbr",
+    "milestone": "Fuel on site or later",
+    "targets": [
+      {
+        "said": "2025-12",
+        "target": "Critical by July 4, 2026",
+        "by": "Deep Fission, reported by KCUR",
+        "source": "https://www.kcur.org/2026-07-23/the-one-mile-underground-kansas-reactor-didnt-meet-a-july-4-goal-but-is-still-on-track",
+        "from": 2026.5,
+        "to": 2026.5
+      },
+      {
+        "said": "2026-12-08",
+        "target": "Fuel on site in 2027 or 2028",
+        "by": "KMUW, relayed by Autonocion",
+        "source": "https://www.autonocion.com/us/underground-nuclear-reactor-kansas-storefront-fuel-2028/",
+        "from": 2027,
+        "to": 2029
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": "The new date is for fuel arriving. No new criticality date has been given.",
+    "atLeast": true
+  },
+  {
+    "project": "project-pele",
+    "milestone": "Running in Idaho",
+    "targets": [
+      {
+        "said": "2022-06",
+        "target": "2024",
+        "by": "Department of Defense, reported by POWER",
+        "source": "https://www.powermag.com/dod-picks-bwxt-to-manufacture-project-pele-prototype-nuclear-microreactor/",
+        "from": 2024,
+        "to": 2025
+      },
+      {
+        "said": "2024-09-24",
+        "target": "2026",
+        "by": "Department of Energy",
+        "source": "https://www.energy.gov/ne/articles/department-defense-breaks-ground-project-pele-microreactor",
+        "from": 2026,
+        "to": 2027
+      },
+      {
+        "said": "2025-12-02",
+        "target": "2027",
+        "by": "BWXT",
+        "source": "https://www.bwxt.com/bwxt-delivers-full-core-of-triso-nuclear-fuel-for-project-pele-microreactor/",
+        "from": 2027,
+        "to": 2028
+      },
+      {
+        "said": "2026-04",
+        "target": "2028",
+        "by": "Department of Energy, reported by POWER",
+        "source": "https://www.powermag.com/air-force-anpi-picks-put-radiant-antares-westinghouse-on-track-for-first-on%E2%80%91base-microreactors-by-2028/",
+        "from": 2028,
+        "to": 2029
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": "The first date was for delivery to Idaho. The later ones are for testing or first power."
+  },
+  {
+    "project": "evinci-dome",
+    "milestone": "Test in DOME",
+    "targets": [
+      {
+        "said": "2023",
+        "target": "2026",
+        "by": "Department of Energy, reported by POWER",
+        "source": "https://www.powermag.com/westinghouse-secures-first-customer-for-evinci-nuclear-microreactor/",
+        "from": 2026,
+        "to": 2027
+      },
+      {
+        "said": "2025-07",
+        "target": "2027",
+        "by": "Idaho National Laboratory, reported by ANS",
+        "source": "https://www.ans.org/news/article-8455/deployable-energy-next-in-line-for-testing-in-nrics-dome/",
+        "from": 2027,
+        "to": 2028
+      }
+    ],
+    "actual": null,
+    "ended": {
+      "date": "2025-09",
+      "year": 2025.7,
+      "text": "Slot given up in 2025",
+      "source": "https://www.ans.org/news/article-8455/deployable-energy-next-in-line-for-testing-in-nrics-dome/"
+    },
+    "note": null
+  },
+  {
+    "project": "mcre-lotus",
+    "milestone": "Six-month run",
+    "targets": [
+      {
+        "said": "2025-12-03",
+        "target": "2028",
+        "by": "Department of Energy",
+        "source": "https://www.energy.gov/ne/articles/idaho-national-lab-creates-first-batch-fuel-worlds-first-fast-spectrum-molten-salt",
+        "from": 2028,
+        "to": 2029
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": null
+  },
+  {
+    "project": "uiuc-kronos",
+    "milestone": "Reactor running",
+    "targets": [
+      {
+        "said": "2026-03",
+        "target": "By 2030",
+        "by": "University of Illinois",
+        "source": "https://npre.illinois.edu/news/stories/imdp-cpa",
+        "from": 2029.5,
+        "to": 2030
+      }
+    ],
+    "actual": null,
+    "ended": null,
+    "note": null
+  }
+]

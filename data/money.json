@@ -1,0 +1,460 @@
+{
+  "funding": [
+    {
+      "company": "radiant-industries",
+      "date": "2026-08-26",
+      "kind": "Federal award",
+      "amount": "Up to $750M Janus contract ceiling, subject to milestones; not cash received",
+      "from_": "U.S. Army / Defense Innovation Unit",
+      "source": "https://www.radiantnuclear.com/news/radiant-wins-750m-janus-army-contract"
+    },
+    {
+      "company": "terrapower",
+      "date": "2025-06",
+      "kind": "Venture equity",
+      "amount": "$650M round",
+      "from_": "NVentures (NVIDIA), Bill Gates, HD Hyundai",
+      "source": "https://www.terrapower.com/terrapower-announces-650-million-fundraise"
+    },
+    {
+      "company": "terrapower",
+      "date": "2022-08",
+      "kind": "Venture equity",
+      "amount": "$750M minimum equity raise",
+      "from_": "SK Inc. and SK Innovation",
+      "source": "https://www.terrapower.com/fundraise"
+    },
+    {
+      "company": "terrapower",
+      "date": null,
+      "kind": "Cost share",
+      "amount": "Up to $2B DOE ceiling, 50% of project costs",
+      "from_": "DOE Advanced Reactor Demonstration Program",
+      "source": "https://www.terrapower.com/fundraise"
+    },
+    {
+      "company": "oklo",
+      "date": "2024-05",
+      "kind": "IPO / listing",
+      "amount": "Approximately $306M gross transaction proceeds received at the AltC combination close",
+      "from_": "AltC Acquisition Corp (NYSE)",
+      "source": "https://oklo.com/newsroom/oklo-inc-begins-trading-on-the-new-york-stock-exchange"
+    },
+    {
+      "company": "oklo",
+      "date": "2026-05",
+      "kind": "Public offering",
+      "amount": "Up to $1B at-the-market program, replacing a prior program that placed ~$1.5B gross",
+      "from_": "Public markets",
+      "source": "https://www.tipranks.com/news/oklo-is-about-to-report-q2-earnings-heres-what-to-expect-from-the-nuclear-energy-stock"
+    },
+    {
+      "company": "kairos-power",
+      "date": "2024-02",
+      "kind": "Cost share",
+      "amount": "Up to $303M of a $629M project, milestone-based",
+      "from_": "DOE Advanced Reactor Demonstration Program",
+      "source": "https://www.powermag.com/doe-kairos-unveil-milestone-based-funding-agreement-for-advanced-nuclear-demonstration-project/"
+    },
+    {
+      "company": "kairos-power",
+      "date": "2026-02",
+      "kind": "Federal award",
+      "amount": "$27M agreement",
+      "from_": "Oak Ridge National Laboratory",
+      "source": "https://www.nucnet.org/news/oak-ridge-lab-signs-usd27m-deal-with-kairos-power-for-advanced-reactor-development-2-5-2026"
+    },
+    {
+      "company": "x-energy",
+      "date": "2026-04",
+      "kind": "IPO / listing",
+      "amount": "~$1.018B gross at $23.00/share",
+      "from_": "Nasdaq Global Select Market",
+      "source": "https://techcrunch.com/2026/04/24/x-energy-stock-pops-27-on-first-day-of-trading-following-upsized-ipo/"
+    },
+    {
+      "company": "x-energy",
+      "date": "2025-11",
+      "kind": "Venture equity",
+      "amount": "$700M Series D",
+      "from_": "Jane Street (lead), ARK Invest, Galvanize, Point72",
+      "source": "https://x-energy.com/news/x-energy-closes-oversubscribed-700-million-series-d-financing-round-to-continue-expansion-to-meet-global-energy-demand/"
+    },
+    {
+      "company": "x-energy",
+      "date": "2025-02",
+      "kind": "Venture equity",
+      "amount": "$700M Series C-1",
+      "from_": "Segra Capital, Jane Street, Ares Management",
+      "source": "https://x-energy.com/news/x-energy-closes-upsized-700-million-series-c-1-financing-round-to-accelerate-the-development-of-advanced-small-modular-nuclear-technology/"
+    },
+    {
+      "company": "holtec",
+      "date": "2025-12",
+      "kind": "Federal award",
+      "amount": "$400M Tier 1 milestone-based cost share",
+      "from_": "DOE Gen III+ SMR Pathway to Deployment",
+      "source": "https://holtecinternational.com/hh-40-24/"
+    },
+    {
+      "company": "holtec",
+      "date": "2026-07",
+      "kind": "Offering filed",
+      "amount": "Public S-1 filed; terms not priced",
+      "from_": "Nasdaq, targeting ticker HNUC",
+      "source": "https://www.sec.gov/Archives/edgar/data/0002104277/000119312526301023/d40440ds1.htm"
+    },
+    {
+      "company": "holtec",
+      "date": "2024-09",
+      "kind": "Federal loan",
+      "amount": "$1.52B loan to Holtec Palisades LLC for the existing 800 MW reactor, not the new units",
+      "from_": "DOE Loan Programs Office",
+      "source": "https://www.energy.gov/edf/palisades"
+    },
+    {
+      "company": "gev-hitachi",
+      "date": "2025-12",
+      "kind": "Federal award",
+      "amount": "Selected for up to $400M in DOE cost-shared funding to TVA for Clinch River.",
+      "from_": "DOE Gen III+ SMR Pathway to Deployment",
+      "source": "https://www.energy.gov/articles/energy-department-selects-tva-and-holtec-advance-deployment-us-small-modular-reactors"
+    },
+    {
+      "company": "nuscale",
+      "date": "2022-05",
+      "kind": "IPO / listing",
+      "amount": "~$380M proceeds including a $235M PIPE",
+      "from_": "Spring Valley Acquisition Corp (NYSE)",
+      "source": "https://www.nuscalepower.com/press-releases/2022/nuscale-completes-merger-with-spring-valley"
+    },
+    {
+      "company": "terrestrial-energy",
+      "date": "2025-10",
+      "kind": "IPO / listing",
+      "amount": "Over $292M gross including a $50M PIPE",
+      "from_": "HCM II Acquisition Corp (Nasdaq)",
+      "source": "https://www.barchart.com/story/news/35743041/terrestrial-energy-inc-completes-business-combination-with-hcm-ii-acquisition-corp"
+    },
+    {
+      "company": "westinghouse",
+      "date": "2026-06",
+      "kind": "Federal loan",
+      "amount": "$17.5B conditional commitment, scoped to AP1000 long-lead items only",
+      "from_": "EXIM and DOE Office of Energy Dominance Financing",
+      "source": "https://info.westinghousenuclear.com/news/westinghouse-announces-department-of-energy-partnership-to-jumpstart-large-scale-nuclear-supply-chain"
+    },
+    {
+      "company": "westinghouse",
+      "date": "2026-07",
+      "kind": "Offering filed",
+      "amount": "Confidential draft S-1 filed; share count, price and venue not disclosed",
+      "from_": "Not disclosed",
+      "source": "https://www.bloomberg.com/news/articles/2026-07-31/nuclear-tech-firm-westinghouse-files-confidentially-for-ipo"
+    },
+    {
+      "company": "aalo-atomics",
+      "date": "2025-08",
+      "kind": "Venture equity",
+      "amount": "$100M Series B",
+      "from_": "Valor Equity Partners (lead), NRG Energy, Hitachi Ventures",
+      "source": "https://www.businesswire.com/news/home/20250820559252/en/Aalo-Atomics-Secures-$100-Million-in-Series-B-Funding-to-Build-Modular-Nuclear-Plants-Purpose-Built-for-Powering-AI-Data-Centers"
+    },
+    {
+      "company": "radiant-industries",
+      "date": "2025-12",
+      "kind": "Venture equity",
+      "amount": "$300M+ Series D at a valuation above $1.8B",
+      "from_": "Draper Associates and Boost VC",
+      "source": "https://www.bloomberg.com/news/articles/2025-12-17/nuclear-startup-radiant-raises-300-million-for-small-reactors"
+    },
+    {
+      "company": "radiant-industries",
+      "date": "2025-05",
+      "kind": "Venture equity",
+      "amount": "$165M Series C",
+      "from_": "DCVC",
+      "source": "https://www.radiantnuclear.com/blog/series-c-close/"
+    },
+    {
+      "company": "valar-atomics",
+      "date": "2026-08",
+      "kind": "Venture equity",
+      "amount": "$1B Series B at a $6B valuation",
+      "from_": "Sequoia Capital (lead)",
+      "source": "https://www.valaratomics.com/docs/Announcing-our-1B-Series-B-Led-By-Sequoia"
+    },
+    {
+      "company": "valar-atomics",
+      "date": "2026-08",
+      "kind": "Venture debt",
+      "amount": "$200M credit facility, announced alongside the Series B",
+      "from_": "Erebor Bank (lead), J.P. Morgan, Crescent Cove, Hercules Capital",
+      "source": "https://www.valaratomics.com/docs/Announcing-our-1B-Series-B-Led-By-Sequoia"
+    },
+    {
+      "company": "valar-atomics",
+      "date": "2026-03",
+      "kind": "Venture equity",
+      "amount": "$340M equity within a $450M round at a $2B valuation",
+      "from_": "Not disclosed",
+      "source": "https://theaiworld.org/news/valar-atomics-raises-450m-to-power-ai-data-centres"
+    },
+    {
+      "company": "valar-atomics",
+      "date": "2026-03",
+      "kind": "Venture debt",
+      "amount": "$110M debt within the same $450M round",
+      "from_": "Not disclosed",
+      "source": "https://theaiworld.org/news/valar-atomics-raises-450m-to-power-ai-data-centres"
+    },
+    {
+      "company": "valar-atomics",
+      "date": "2025-11",
+      "kind": "Venture equity",
+      "amount": "$130M Series A",
+      "from_": "Not disclosed",
+      "source": "https://techfundingnews.com/a-high-school-dropouts-nuclear-startup-just-landed-1b-from-sequoia-at-a-6b-valuation/"
+    },
+    {
+      "company": "antares-nuclear",
+      "date": "2026-07",
+      "kind": "Venture equity",
+      "amount": "$370M equity within a $470M Series C",
+      "from_": "Paradigm and Caffeinated Capital",
+      "source": "https://www.washingtontechnology.com/companies/2026/07/antares-fetches-470m-move-military-base-reactor-push/415052/"
+    },
+    {
+      "company": "antares-nuclear",
+      "date": "2026-07",
+      "kind": "Venture debt",
+      "amount": "$100M debt within the same $470M Series C",
+      "from_": "Not disclosed",
+      "source": "https://www.washingtontechnology.com/companies/2026/07/antares-fetches-470m-move-military-base-reactor-push/415052/"
+    },
+    {
+      "company": "antares-nuclear",
+      "date": "2025-12",
+      "kind": "Venture equity",
+      "amount": "$71M equity within a $96M Series B",
+      "from_": "Shine Capital",
+      "source": "https://www.businesswire.com/news/home/20251202017776/en/Antares-Raises-$96-Million-in-Series-B-Funding-to-Accelerate-Nuclear-Microreactor-Development"
+    },
+    {
+      "company": "antares-nuclear",
+      "date": "2025-12",
+      "kind": "Venture debt",
+      "amount": "$25M debt within the same $96M Series B",
+      "from_": "Not disclosed",
+      "source": "https://www.businesswire.com/news/home/20251202017776/en/Antares-Raises-$96-Million-in-Series-B-Funding-to-Accelerate-Nuclear-Microreactor-Development"
+    },
+    {
+      "company": "deep-fission",
+      "date": "2026-06",
+      "kind": "IPO / listing",
+      "amount": "$40M gross at $16/share, scaled back from a ~$156M roadshow target",
+      "from_": "Nasdaq (FISN)",
+      "source": "https://www.gurufocus.com/news/8922229/deep-fission-fisn-prices-ipo-at-16-raising-40-million"
+    },
+    {
+      "company": "last-energy",
+      "date": "2025-12",
+      "kind": "Venture equity",
+      "amount": "$100M Series C",
+      "from_": "Astera Institute",
+      "source": "https://techcrunch.com/2025/12/16/nuclear-startup-last-energy-raises-100m-for-its-steel-encased-micro-reactor/"
+    },
+    {
+      "company": "last-energy",
+      "date": "2024-08",
+      "kind": "Venture equity",
+      "amount": "$40M Series B",
+      "from_": "Gigafund and the Autodesk Foundation",
+      "source": "https://www.nucnet.org/news/us-startup-last-energy-raises-usd40-million-for-ambitious-microreactor-project-8-5-2024"
+    },
+    {
+      "company": "deployable-energy",
+      "date": null,
+      "kind": "Venture equity",
+      "amount": "~$1.7M raised to date alongside substantial founder self-funding",
+      "from_": "Blue Corridor Ventures, Capital Factory, Nucleation Capital",
+      "source": "https://www.premieralts.com/companies/deployable-energy"
+    },
+    {
+      "company": "nano-nuclear",
+      "date": "2025-09",
+      "kind": "Federal award",
+      "amount": "~$1.25M AFWERX Direct-to-Phase-II contract, a feasibility study rather than a unit order",
+      "from_": "U.S. Air Force",
+      "source": "https://www.globenewswire.com/news-release/2025/09/09/3147107/0/en/FOR-IMMEDIATE-RELEASE-UPDATE-NANO-Nuclear-Awarded-AFWERX-Direct-to-Phase-II-Contract-for-KRONOS-MMR-RDT-E-at-Joint-Base-Anacostia-Bolling.html"
+    },
+    {
+      "company": "bwxt",
+      "date": "2020-12",
+      "kind": "Cost share",
+      "amount": "Share of a $30M DOE risk-reduction award split across five companies",
+      "from_": "DOE Advanced Reactor Demonstration Program",
+      "source": "https://www.neimagazine.com/news/bwxt-awarded-second-contract-to-evaluate-microreactor-for-wyoming/"
+    }
+  ],
+  "cash": [
+    {
+      "company": "oklo",
+      "asOf": "2026-03-31",
+      "amount": "~$2.5B cash and marketable securities, no debt",
+      "source": "https://www.tipranks.com/news/oklo-is-about-to-report-q2-earnings-heres-what-to-expect-from-the-nuclear-energy-stock"
+    },
+    {
+      "company": "nuscale",
+      "asOf": "2026-03-31",
+      "amount": "$1.0B cash, equivalents and investments",
+      "source": "https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-first-quarter-2026-results"
+    },
+    {
+      "company": "x-energy",
+      "asOf": "2026-03-31",
+      "amount": "$944.0M total liquidity, a pre-IPO balance date",
+      "source": "https://x-energy.com/news/x-energy-reports-first-quarter-2026-results/"
+    },
+    {
+      "company": "nano-nuclear",
+      "asOf": "2026-03-31",
+      "amount": "$568.7M cash and short-term investments",
+      "source": "https://www.stocktitan.net/news/NNE/nano-nuclear-reports-q1-fy-2026-financial-results-and-provides-awkjhq74zjnt.html"
+    },
+    {
+      "company": "terrestrial-energy",
+      "asOf": "2026-03-31",
+      "amount": "$289.9M cash and investments",
+      "source": "https://www.businesswire.com/news/home/20260514188075/en/Terrestrial-Energy-Reports-First-Quarter-2026-Results"
+    },
+    {
+      "company": "oklo",
+      "asOf": "2026-09-30",
+      "amount": "$3,130.8M cash, equivalents and marketable debt securities; restricted cash excluded",
+      "source": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm"
+    },
+    {
+      "company": "nuscale",
+      "asOf": "2026-09-30",
+      "amount": "$1.9B cash, equivalents, and short- and long-term investments",
+      "source": "https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-third-quarter-2026-results"
+    },
+    {
+      "company": "x-energy",
+      "asOf": "2026-09-30",
+      "amount": "$1,805.5M total liquidity: cash and short- and long-term investments; no debt",
+      "source": "https://investors.x-energy.com/news-releases/news-release-details/x-energy-reports-third-quarter-2026-results"
+    },
+    {
+      "company": "nano-nuclear",
+      "asOf": "2026-06-30",
+      "amount": "$580.0M total liquidity: $298.5M cash and equivalents plus $281.5M short-term investments",
+      "source": "https://ir.nanonuclearenergy.com/node/8816/html"
+    },
+    {
+      "company": "terrestrial-energy",
+      "asOf": "2026-09-30",
+      "amount": "$276.3M cash, equivalents and short-term investments; no debt",
+      "source": "https://ir.terrestrialenergy.com/news-releases/news-release-details/terrestrial-energy-reports-third-quarter-2026-results"
+    },
+    {
+      "company": "nano-nuclear",
+      "asOf": "2026-09-30",
+      "amount": "Approximately $563M cash, cash equivalents and short-term investments; reported November 30, 2026",
+      "source": "https://www.globenewswire.com/news-release/2026/11/30/3412452/0/en/nano-nuclear-reports-fy-2026-financial-results-and-provides-business-update.html"
+    }
+  ],
+  "targets": [
+    {
+      "company": "terrapower",
+      "target": "First Natrium plant completed in 2030",
+      "said": "2026-03",
+      "source": "https://www.terrapower.com/NRC-Approves-Natrium-Reactor-Construction-Permit"
+    },
+    {
+      "company": "oklo",
+      "target": "First commercial Aurora-INL plant in late 2027 to early 2028",
+      "said": "2025-03",
+      "source": "https://www.utilitydive.com/news/oklo-75-mw-reactor-design-smr-nuclear/743578/"
+    },
+    {
+      "company": "kairos-power",
+      "target": "First six commercial 75 MWe reactors (450 MWe) delivered by 2035 under the Google agreement",
+      "said": null,
+      "source": "https://www.kairospower.com/iterative-development"
+    },
+    {
+      "company": "x-energy",
+      "target": "TX-1 is intended to manufacture TRISO fuel for Xe-100 deployment after construction is complete.",
+      "said": "2026-02",
+      "source": "https://www.energy.gov/ne/articles/triso-x-receives-nrc-special-nuclear-material-license-advanced-fuel-fabrication"
+    },
+    {
+      "company": "holtec",
+      "target": "Execute a power contract for PIONEER in 2026, NRC permit in 2028, interconnection in 2029",
+      "said": null,
+      "source": "https://energy-communities-alliance.squarespace.com/s/Holtec-Slides.pdf"
+    },
+    {
+      "company": "nuscale",
+      "target": "Management targets converting the TVA collaboration into a signed power contract by the end of 2026",
+      "said": "2026-05",
+      "source": "https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-first-quarter-2026-results"
+    },
+    {
+      "company": "westinghouse",
+      "target": "Full-scale commercial eVinci deployment could begin as early as 2029, contingent on NRC licensing and HALEU supply",
+      "said": null,
+      "source": "https://www.powermag.com/westinghouse-secures-first-customer-for-evinci-nuclear-microreactor/"
+    },
+    {
+      "company": "westinghouse",
+      "target": "AP300 design certification around 2027, first-unit construction toward the end of the decade, with no U.S. site named",
+      "said": null,
+      "source": "https://www.world-nuclear-news.org/Articles/Westinghouse-unveils-AP300-small-modular-reactor"
+    },
+    {
+      "company": "terrestrial-energy",
+      "target": "Commercial IMSR plant at RELLIS in the early 2030s; no construction-start or first-power date disclosed",
+      "said": "2026-06",
+      "source": "https://www.ans.org/news/2026-06-23/article-8139/terrestrial-energy-and-texas-am-reach-agreement-on-reactor-siting/"
+    },
+    {
+      "company": "aalo-atomics",
+      "target": "Aalo-X built by the end of 2026 and a reactor paired with a data centre by July 2027",
+      "said": null,
+      "source": "https://www.aalo.com/aalo-x"
+    },
+    {
+      "company": "radiant-industries",
+      "target": "Factory-scale manufacturing and first customer deliveries beginning 2028",
+      "said": "2026-11-19",
+      "source": "https://radiantnuclear.com/news/radiant-expands-manufacturing"
+    },
+    {
+      "company": "antares-nuclear",
+      "target": "Mark-1 producing electricity in 2027 and installation deployment by 2028",
+      "said": "2026-07",
+      "source": "https://www.washingtontechnology.com/companies/2026/07/antares-fetches-470m-move-military-base-reactor-push/415052/"
+    },
+    {
+      "company": "deep-fission",
+      "target": "Deep Fission was drilling data-acquisition wells for its proposed underground nuclear pilot at Parsons, Kansas.",
+      "said": null,
+      "source": "https://interestingengineering.com/energy/us-firm-deep-fission-6000-ft-well"
+    },
+    {
+      "company": "nano-nuclear",
+      "target": "Potential KRONOS construction start in the second half of 2027, after an estimated 12-month NRC review clock",
+      "said": "2026-05",
+      "source": "https://www.globenewswire.com/news-release/2026/05/20/3298411/0/en/NANO-Nuclear-s-KRONOS-MMR-and-the-University-of-Illinois-Urbana-Champaign-Advance-to-Next-Regulatory-Milestone-as-U-S-NRC-Formally-Accepts-Construction-Permit-Application-for-Revie.html"
+    },
+    {
+      "company": "bwxt",
+      "target": "Tata Chemicals installation targeted for the early 2030s, with commercial terms still to be established",
+      "said": "2024-12",
+      "source": "https://www.tatachemicals.com/upload/content_pdf/BWXT-Tata-LOI-12-December-2024.pdf"
+    }
+  ]
+}

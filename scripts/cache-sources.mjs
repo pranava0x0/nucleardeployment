@@ -3,11 +3,11 @@
  * Fetch every cited source once and store a readable snapshot under
  * `data/sources/`, so the evidence survives the page changing.
  *
- *   npm run data:cache                  fetch anything not already cached
- *   npm run data:cache -- --refresh     re-fetch everything, even if cached
- *   npm run data:cache -- --url <URL>   cache one URL, for a new record
- *   npm run data:cache -- --stale 90    re-fetch anything older than 90 days
- *   npm run data:cache -- --dry-run     show what would be fetched
+ *   npm run cache                  fetch anything not already cached
+ *   npm run cache -- --refresh     re-fetch everything, even if cached
+ *   npm run cache -- --url <URL>   cache one URL, for a new record
+ *   npm run cache -- --stale 90    re-fetch anything older than 90 days
+ *   npm run cache -- --dry-run     show what would be fetched
  *
  * Polite by construction: one request per host every 2 seconds, an honest
  * user agent, and no retries against a wall. Hosts that block scripted fetches
@@ -18,7 +18,7 @@
  * reader in a year can see what a source said on the day it was cited.
  */
 
-import { hostOf, loadData, sourcedRecords } from "./lib/records.mjs";
+import { sourceUrls } from "../src/model.mjs";
 import {
   apiUrlFor, cachedHashes, htmlToText, looksLikeWall, readIndex, textFromFederalRegisterApi,
   titleOf, urlHash, writeCachedPage, writeIndex,
@@ -41,14 +41,14 @@ if (valueOf("--stale") && (!Number.isFinite(staleDays) || staleDays <= 0)) {
   process.exit(2);
 }
 
-const data = await loadData();
+const hostOf = (url) => new URL(url).host;
 const index = await readIndex();
 const alreadyCached = await cachedHashes();
 
 /** Every URL the dataset cites, or the single one asked for. */
 const allUrls = singleUrl
   ? [singleUrl]
-  : [...new Set(sourcedRecords(data).map((row) => row.source))];
+  : sourceUrls;
 
 const stale = (url) => {
   if (!staleDays) return false;
@@ -149,8 +149,8 @@ for (const [position, url] of todo.entries()) {
       state,
       note: state === "blocked"
         ? (wall
-          ? `Server answered ${status} with a refusal page (${wall}). Verify in a browser and record the read in link-check-history.jsonl.`
-          : "Host refuses scripted fetches. Verify in a browser and record the read in link-check-history.jsonl.")
+          ? `Server answered ${status} with a refusal page (${wall}). Read it in a browser before citing it.`
+          : "Host refuses scripted fetches. Read it in a browser before citing it.")
         : state === "not-text"
           ? "Real response, not readable as text. A PDF or binary; read it with a PDF tool."
           : `Could not fetch: ${error?.cause?.code ?? error?.name ?? status}`,

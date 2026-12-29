@@ -1,57 +1,13 @@
 {
   "name": "deployment-core",
-  "version": "0.1.0",
+  "version": "2.0.0",
   "private": true,
-  "engines": {
-    "node": ">=22.18.0"
-  },
+  "type": "module",
+  "engines": { "node": ">=22" },
   "scripts": {
-    "dev": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext dev",
-    "build": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext build",
-    "build:pages": "GITHUB_PAGES=true NEXT_PUBLIC_SITE_URL=https://pranava0x0.github.io next build",
-    "test:pages": "npm run build:pages && node --test tests/pages-export.test.mjs",
-    "start": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext start",
-    "test": "npm run build && node --test tests/rendered-html.test.mjs tests/claim-audit.test.mjs tests/2050-sketch.test.mjs",
-    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
-    "db:generate": "drizzle-kit generate",
-    "data:validate": "node scripts/validate-sources.mjs",
-    "data:press": "node scripts/validate-sources.mjs --press",
-    "data:links": "node scripts/check-links.mjs",
-    "data:news": "node scripts/check-news.mjs",
-    "data:llms": "node scripts/build-llms-txt.mjs",
-    "data:seo": "node scripts/build-seo.mjs",
-    "data:prose": "node scripts/audit-prose.mjs",
-    "data:check": "node scripts/validate-audit.mjs && node scripts/validate-sources.mjs && node scripts/build-llms-txt.mjs --check && node scripts/build-seo.mjs --check && node scripts/audit-prose.mjs && node scripts/build-2050-preview.mjs --check",
-    "data:cache": "node scripts/cache-sources.mjs",
-    "data:claims": "node scripts/validate-claims.mjs",
-    "prebuild": "node scripts/build-llms-txt.mjs && node scripts/build-seo.mjs && node scripts/build-2050-preview.mjs",
-    "data:audit": "node scripts/validate-audit.mjs",
-    "data:tracker": "node scripts/build-2050-preview.mjs",
-    "prebuild:pages": "node scripts/build-2050-preview.mjs"
-  },
-  "dependencies": {
-    "drizzle-orm": "0.45.2",
-    "next": "16.2.12",
-    "react": "19.2.6",
-    "react-dom": "19.2.6"
-  },
-  "devDependencies": {
-    "@cloudflare/vite-plugin": "1.45.1",
-    "@tailwindcss/postcss": "4.2.1",
-    "@types/node": "22.19.19",
-    "@types/react": "19.2.14",
-    "@types/react-dom": "19.2.3",
-    "@vitejs/plugin-react": "6.0.2",
-    "@vitejs/plugin-rsc": "0.5.26",
-    "drizzle-kit": "0.31.10",
-    "eslint": "9.39.4",
-    "eslint-config-next": "16.2.12",
-    "react-server-dom-webpack": "19.2.6",
-    "tailwindcss": "4.2.1",
-    "typescript": "5.9.3",
-    "vinext": "0.0.50",
-    "vite": "8.1.5",
-    "wrangler": "4.112.0"
-  },
-  "type": "module"
+    "build": "node build.mjs",
+    "test": "node build.mjs && node --test tests/*.test.mjs",
+    "start": "node build.mjs && node scripts/serve.mjs",
+    "cache": "node scripts/cache-sources.mjs"
+  }
 }

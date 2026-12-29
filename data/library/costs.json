@@ -1,0 +1,288 @@
+{
+  "reviewed": "2026-11-22",
+  "benchmarks": [
+    {
+      "lane": "Large LWR",
+      "series": "Modeled",
+      "figure": "$169/MWh",
+      "scope": "Vogtle 3&4 as built: ~2.2 GW, ~$32.3B total capital cost, ~97% capacity factor, 70-year life, with ~30% cost learning between unit 3 and unit 4.",
+      "basis": "Lazard model using completed Vogtle project capital-cost inputs; not a measured electricity tariff",
+      "date": "2025-06",
+      "source": "https://www.lazard.com/media/eijnqja3/lazards-lcoeplus-june-2025.pdf",
+      "report": {
+        "reportSlug": "lazard-lcoe-june-2025",
+        "page": 8
+      }
+    },
+    {
+      "lane": "Large LWR",
+      "series": "Modeled",
+      "figure": "$175–255/MWh",
+      "scope": "Unsubsidized U.S. nuclear LCOE modeled from publicly available Vogtle 3&4 capital costs, including 0–30% learning between units, in Lazard's July 2026 analysis. An estimate, not an observed electricity tariff.",
+      "basis": "Lazard LCOE+ version 19.0 estimate",
+      "date": "2026-07",
+      "source": "https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf",
+      "report": {
+        "reportSlug": "lazard-lcoe-july-2026",
+        "page": 7
+      }
+    },
+    {
+      "lane": "Cross-class",
+      "series": "Early units",
+      "figure": "$61–122/MWh",
+      "scope": "New nuclear with the 30% 48E investment tax credit, on overnight capital of $7,000–20,000/kW and six-year construction. DOE labels the range early-of-a-kind, between FOAK and NOAK.",
+      "basis": "DOE Pathways to Commercial Liftoff: Advanced Nuclear",
+      "date": "2024-09",
+      "source": "https://gain.inl.gov/content/uploads/4/2024/11/DOE-Advanced-Nuclear-Liftoff-Report.pdf",
+      "report": {
+        "reportSlug": "doe-liftoff-advanced-nuclear-2024",
+        "page": 14
+      }
+    },
+    {
+      "lane": "Grid-scale SMR",
+      "series": "FOAK",
+      "figure": "C$7.7B first unit",
+      "scope": "Historical May 2025 budget: C$6.1B for Unit 1 plus C$1.6B in shared systems; C$20.9B for four units, including interest, cost escalation, and contingency. OPG’s November 2026 update says Unit 1 will not meet the prior budget or October 2030 target; reassessment is expected substantially complete by mid 2027.",
+      "basis": "OPG May 2025 release-quality project budget; includes financing, escalation and contingency",
+      "date": "2025-05",
+      "source": "https://www.opg.com/news-resources/newsroom/release/opg-reports-2025-first-quarter-financial-results/",
+      "additionalSources": [
+        {
+          "url": "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/",
+          "label": "OPG November 2026 budget and schedule reassessment"
+        }
+      ]
+    },
+    {
+      "lane": "Grid-scale SMR",
+      "series": "Company target",
+      "figure": "~$4B all-in",
+      "scope": "Historical company estimate reported for the 2021 site announcement, retrospectively covered in 2026. A projected all-in cost, not a completed cost or a newly reaffirmed 2026 budget.",
+      "basis": "Company statement, reported by POWER",
+      "date": "2021-11",
+      "source": "https://www.powermag.com/terrapowers-kemmerer-1-enters-construction-timeline-of-the-natrium-projects-road-to-first-power/"
+    },
+    {
+      "lane": "Grid-scale SMR",
+      "series": "Company target",
+      "figure": "$89/MWh",
+      "scope": "The CFPP's updated target power price, January 2023, with Inflation Reduction Act support; the project terminated later that year.",
+      "basis": "NuScale 8-K",
+      "date": "2023-01",
+      "source": "https://www.sec.gov/Archives/edgar/data/1822966/000182296623000008/pressreleasenuscalereach.htm"
+    },
+    {
+      "lane": "Microreactor",
+      "series": "FOAK",
+      "figure": "$325/MWh",
+      "scope": "INL bottom-up estimate for a first-of-a-kind 20 MWt heat-pipe microreactor: ~$14,500/kWe overnight excluding fuel, ~$19,800/kWe with fuel, over $22,000/kWe total capital with interest.",
+      "basis": "INL/RPT-24-80433",
+      "date": "2024",
+      "source": "https://gain.inl.gov/content/uploads/4/2025/03/2024-Document-INL-RPT-24-80433.pdf",
+      "report": {
+        "reportSlug": "inl-microreactor-bottom-up-2024",
+        "page": 61,
+        "quote": "approximately $14,500 per kilowatt electrical (kWe)"
+      }
+    },
+    {
+      "lane": "Microreactor",
+      "series": "NOAK",
+      "figure": "~$120/MWh",
+      "scope": "The same INL model at factory production: ~$6,000/kWe overnight.",
+      "basis": "INL/RPT-24-80433",
+      "date": "2024",
+      "source": "https://gain.inl.gov/content/uploads/4/2025/03/2024-Document-INL-RPT-24-80433.pdf",
+      "report": {
+        "reportSlug": "inl-microreactor-bottom-up-2024",
+        "page": 5,
+        "quote": "an NOAK microreactor could reach overnight costs of around ~$6,000/kWe"
+      }
+    },
+    {
+      "lane": "Microreactor",
+      "series": "FOAK",
+      "figure": "$0.14–0.41/kWh",
+      "scope": "Historical NEI estimate for first microreactor electricity generation, attributed by INL; a model range for remote-market comparison, not an observed tariff.",
+      "basis": "NEI estimate, reported by Idaho National Laboratory",
+      "date": null,
+      "source": "https://inl.gov/trending-topics/microreactors/"
+    },
+    {
+      "lane": "Microreactor",
+      "series": "Contract value",
+      "figure": "up to $300M",
+      "scope": "The Project Pele prototype award: an option-dependent DOD cost-type contract under a 1–5 MWe programme target. A contract ceiling, not an outturn cost.",
+      "basis": "DOD Strategic Capabilities Office award, reported by POWER",
+      "date": "2022-06",
+      "source": "https://www.powermag.com/dod-picks-bwxt-to-manufacture-project-pele-prototype-nuclear-microreactor/"
+    },
+    {
+      "lane": "Microreactor",
+      "series": "Company target",
+      "figure": "$40–90/MWh",
+      "scope": "Oklo's expected levelized cost range for its plants, per its shareholder presentation.",
+      "basis": "Company presentation, reported by Utility Dive",
+      "date": "2024-08",
+      "source": "https://www.utilitydive.com/news/oklo-advanced-nuclear-microreactor-project-pipeline-nrc/724343/"
+    },
+    {
+      "lane": "Microreactor",
+      "series": "Company target",
+      "figure": "5–7¢/kWh",
+      "scope": "Deep Fission and Endeavour's target for the 2 GW data-center framework.",
+      "basis": "Partnership announcement, reported by World Nuclear News",
+      "date": "2025-01",
+      "source": "https://www.world-nuclear-news.org/articles/deep-fission-and-endeavour-announce-strategic-partnership"
+    }
+  ],
+  "learning": [
+    {
+      "units": "Unit 1 → 3",
+      "effect": "Most learning lands early: DOE cites estimated capital-cost reductions of ~45–60% between the first and third plant of a reactor concept.",
+      "basis": "DOE Liftoff, p. 35",
+      "source": "https://gain.inl.gov/content/uploads/4/2024/11/DOE-Advanced-Nuclear-Liftoff-Report.pdf",
+      "report": {
+        "reportSlug": "doe-liftoff-advanced-nuclear-2024",
+        "page": 35,
+        "quote": "between the first and third plant deployed of a given reactor concept"
+      }
+    },
+    {
+      "units": "Unit 3 → 4",
+      "effect": "Vogtle's two units showed ~30% cost learning from unit 3 to unit 4, the only U.S. actual on record.",
+      "basis": "Lazard LCOE+, p. 8",
+      "source": "https://www.lazard.com/media/eijnqja3/lazards-lcoeplus-june-2025.pdf",
+      "report": {
+        "reportSlug": "lazard-lcoe-june-2025",
+        "page": 8
+      }
+    },
+    {
+      "units": "5–10 committed units",
+      "effect": "DOE's threshold for liftoff in SMRs and large reactors: a committed orderbook of 5–10 deployments of one design is the first essential step.",
+      "basis": "DOE Liftoff, p. 6",
+      "source": "https://gain.inl.gov/content/uploads/4/2024/11/DOE-Advanced-Nuclear-Liftoff-Report.pdf",
+      "report": {
+        "reportSlug": "doe-liftoff-advanced-nuclear-2024",
+        "page": 6,
+        "quote": "orderbook of 5–10 deployments of at least one reactor design"
+      }
+    },
+    {
+      "units": "10+ units, one consortium",
+      "effect": "A consortium committing to 10+ units can cut ~15% from the first unit and absorb early overruns across the book.",
+      "basis": "DOE Liftoff, p. 37",
+      "source": "https://gain.inl.gov/content/uploads/4/2024/11/DOE-Advanced-Nuclear-Liftoff-Report.pdf",
+      "report": {
+        "reportSlug": "doe-liftoff-advanced-nuclear-2024",
+        "page": 37,
+        "quote": "even helping to negate the effect of cost overruns from the first few plants"
+      }
+    },
+    {
+      "units": "~30–50 units",
+      "effect": "Microreactors need a far deeper orderbook, roughly 30–50 reactors, before factory production pencils.",
+      "basis": "DOE Liftoff, p. 31",
+      "source": "https://gain.inl.gov/content/uploads/4/2024/11/DOE-Advanced-Nuclear-Liftoff-Report.pdf",
+      "report": {
+        "reportSlug": "doe-liftoff-advanced-nuclear-2024",
+        "page": 31,
+        "quote": "orderbook of ~30-50 reactors"
+      }
+    },
+    {
+      "units": "Unit 1 → n, U.S. history",
+      "effect": "The caution: across the U.S. fleet, nth-of-a-kind plants have been more, not less expensive than first-of-a-kind. Learning is a design goal, not a law.",
+      "basis": "Eash-Gates et al., Joule (2020), p. 1",
+      "source": "https://dspace.mit.edu/bitstream/handle/1721.1/133049/Jacopo's%20and%20Jessika's%20paper%20on%20nuclear%20cost%20Sep%202020.pdf",
+      "report": {
+        "reportSlug": "eash-gates-2020-joule",
+        "page": 1,
+        "quote": "nth-of-a-kind plants have been more, not less expensive than"
+      }
+    }
+  ],
+  "overruns": [
+    {
+      "subject": "U.S. plants begun after 1970",
+      "figure": "241% average overnight-cost overrun",
+      "note": "Soft factors external to the reactor hardware contributed over half the 1976–1987 cost rise.",
+      "date": "2020-11",
+      "source": "https://dspace.mit.edu/bitstream/handle/1721.1/133049/Jacopo's%20and%20Jessika's%20paper%20on%20nuclear%20cost%20Sep%202020.pdf",
+      "report": {
+        "reportSlug": "eash-gates-2020-joule",
+        "page": 1,
+        "quote": "cost overrun of 241%"
+      }
+    },
+    {
+      "subject": "Vogtle 3&4, mid-build",
+      "figure": "$14B initial estimate → $25B by 2020",
+      "note": "Nearly double the initial estimate with construction still underway, at $11,000/kW.",
+      "date": "2020-11",
+      "source": "https://dspace.mit.edu/bitstream/handle/1721.1/133049/Jacopo's%20and%20Jessika's%20paper%20on%20nuclear%20cost%20Sep%202020.pdf",
+      "report": {
+        "reportSlug": "eash-gates-2020-joule",
+        "page": 1,
+        "quote": "almost twice as high as the initial estimate of $14B"
+      }
+    },
+    {
+      "subject": "Vogtle 3&4, as built",
+      "figure": "~$32.3B total capital",
+      "note": "Lazard’s completed-project capital-cost assumption for 2.2 GW, used in its modeled $169/MWh LCOE; not an observed electricity tariff.",
+      "date": "2025-06",
+      "source": "https://www.lazard.com/media/eijnqja3/lazards-lcoeplus-june-2025.pdf",
+      "report": {
+        "reportSlug": "lazard-lcoe-june-2025",
+        "page": 8
+      }
+    },
+    {
+      "subject": "The 48E buffer",
+      "figure": "ITC pays 30-50% of capital regardless of budget",
+      "note": "DOE's framing: because the investment tax credit applies to capital cost whatever the final bill, it functions as overrun insurance for the equity behind a project.",
+      "date": "2024-09",
+      "source": "https://gain.inl.gov/content/uploads/4/2024/11/DOE-Advanced-Nuclear-Liftoff-Report.pdf",
+      "report": {
+        "reportSlug": "doe-liftoff-advanced-nuclear-2024",
+        "page": 35,
+        "quote": "the ITC applies 30-50% to capital cost regardless of initial budget"
+      }
+    },
+    {
+      "subject": "V.C. Summer 2&3",
+      "figure": "$9B sunk, abandoned",
+      "note": "The other post-1990 U.S. large-reactor start, cancelled in 2017 before completion.",
+      "date": "2020-11",
+      "source": "https://dspace.mit.edu/bitstream/handle/1721.1/133049/Jacopo's%20and%20Jessika's%20paper%20on%20nuclear%20cost%20Sep%202020.pdf",
+      "report": {
+        "reportSlug": "eash-gates-2020-joule",
+        "page": 1,
+        "quote": "sunk costs of $9B"
+      }
+    },
+    {
+      "subject": "CFPP (NuScale/UAMPS)",
+      "figure": "Target price $55 → $89/MWh before construction",
+      "note": "A 75% construction-cost estimate jump ($5.3B → $9.3B) drove the price up 53% while the project was still on paper; subscription fell short and the project terminated November 2023. Escalation starts before concrete.",
+      "date": "2023-12",
+      "source": "https://www.cooperative.com/programs-services/bts/documents/advisories/advisory-nuscale-and-uamps-end-smr-project-cfpp-dec-2023.pdf"
+    },
+    {
+      "subject": "Class-size asymmetry",
+      "figure": "50% overrun: $4B SMR → $6B; $10B large reactor → $15B",
+      "note": "DOE's argument for smaller units: the same relative overrun caps a smaller absolute loss, leaving capital to apply the learning on the next unit.",
+      "date": "2024-09",
+      "source": "https://gain.inl.gov/content/uploads/4/2024/11/DOE-Advanced-Nuclear-Liftoff-Report.pdf",
+      "report": {
+        "reportSlug": "doe-liftoff-advanced-nuclear-2024",
+        "page": 30,
+        "quote": "with a 50% cost overrun would result in completed FOAK cost of $6B"
+      }
+    }
+  ]
+}

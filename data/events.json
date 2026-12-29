@@ -1,0 +1,632 @@
+[
+  {
+    "date": "2026-12-22",
+    "kind": "Review",
+    "text": "The NRC published notice of Blue Energy’s permit application for Victoria 1 and its request to start early site work.",
+    "note": null,
+    "company": "blue-energy",
+    "project": "blue-energy-victoria",
+    "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-25980.pdf"
+  },
+  {
+    "date": "2026-12-21",
+    "kind": "Agreement",
+    "text": "Vistra, X-energy and Amazon agreed to study twelve Xe-100 reactors at Beaver Valley. Amazon also signed for the existing plant’s output for 20 years.",
+    "note": null,
+    "company": "vistra",
+    "project": "beaver-valley-xe-100",
+    "source": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm"
+  },
+  {
+    "date": "2026-12-18",
+    "kind": "Review",
+    "text": "The NRC finished its draft safety evaluation of the KRONOS research reactor, ahead of schedule.",
+    "note": null,
+    "company": "nano-nuclear",
+    "project": "uiuc-kronos",
+    "source": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/university-of-illinois-urbana-champaign-kronos-micro-modular-reactor-kronos-mmr"
+  },
+  {
+    "date": "2026-12-17",
+    "kind": "Permission",
+    "text": "Valar said DOE cleared Ward 250 for a 24-month research run inside its approved limits.",
+    "note": "Limited to 100 kW of heat. Not an NRC license.",
+    "company": "valar-atomics",
+    "project": "valar-ward-250",
+    "source": "https://www.neimagazine.com/news/doe-clears-ward-250-research-operations/"
+  },
+  {
+    "date": "2026-12-16",
+    "kind": "Criticality",
+    "text": "DOE announced that Radiant’s Kaleidos reached criticality at Idaho National Laboratory, the sixth reactor to do so under DOE authorization.",
+    "note": "Not yet at full power. No electricity.",
+    "company": "radiant-industries",
+    "project": "kaleidos-dome",
+    "source": "https://www.energy.gov/node/4861947"
+  },
+  {
+    "date": "2026-12-16",
+    "kind": "Agreement",
+    "text": "Tract and X-energy agreed to study up to two 960 MW plants in the western United States.",
+    "note": null,
+    "company": "x-energy",
+    "project": null,
+    "source": "https://www.morningstar.com/news/globe-newswire/9896987/tract-x-energy-advancing-xe-100-smr-deployments-in-the-western-united-states"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "Permission",
+    "text": "The NRC let Energy Northwest file the Cascade permit application in two parts.",
+    "note": null,
+    "company": "x-energy",
+    "project": "cascade-xe-100",
+    "source": "https://www.federalregister.gov/documents/2026/12/21/2026-25885/energy-northwest-new-nuclear-llc-cascade-advanced-energy-generating-station-exemption"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "Permission",
+    "text": "Texas regulators approved Amazon’s plan to draw 1,200 MW from the Comanche Peak plant, with six conditions.",
+    "note": null,
+    "company": "vistra",
+    "project": null,
+    "source": "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "Review",
+    "text": "The NRC finished the environmental review of the Duane Arnold restart, with a finding of no significant impact.",
+    "note": null,
+    "company": "nextera",
+    "project": "duane-arnold-restart",
+    "source": "https://www.nrc.gov/info-finder/reactors/duan"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "Permission",
+    "text": "Radiant received DOE authorization to start Kaleidos.",
+    "note": null,
+    "company": "radiant-industries",
+    "project": "kaleidos-dome",
+    "source": "https://www.powermag.com/radiants-kaleidos-microreactor-achieves-criticality-at-inls-dome-advancing-toward-full-power-demonstration/"
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "Review",
+    "text": "The NRC published receipt of the second part of Holtec’s Pioneer application.",
+    "note": null,
+    "company": "holtec",
+    "project": "palisades-pioneer-smr-300",
+    "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-01/pdf/2026-24350.pdf"
+  },
+  {
+    "date": "2026-11-30",
+    "kind": "Agreement",
+    "text": "NANO reported it secured KRONOS fuel-qualification testing at NRG PALLAS' High Flux Reactor, targeted for the second half of 2027.",
+    "note": "Company-reported test arrangement and future target; no completed irradiation or commercial generation.",
+    "company": "nano-nuclear",
+    "project": null,
+    "source": "https://www.globenewswire.com/news-release/2026/11/30/3412452/0/en/nano-nuclear-reports-fy-2026-financial-results-and-provides-business-update.html"
+  },
+  {
+    "date": "2026-11-30",
+    "kind": "Fuel",
+    "text": "Palisades has all 204 fuel assemblies loaded and remains shut down, with no firm restart date.",
+    "note": null,
+    "company": "holtec",
+    "project": "palisades-restart",
+    "source": "https://spectrumlocalnews.com/mi/michigan/news/2026/11/30/nuclear-power-plant-palisades-restart"
+  },
+  {
+    "date": "2026-11-23",
+    "kind": "Review",
+    "text": "NRC published an environmental assessment and finding of no significant impact for Radiant's Oak Ridge fuel-packing application; the materials license remains a separate decision.",
+    "note": "Fuel-facility environmental review; no reactor operating authorization or added electrical capacity.",
+    "company": "radiant-industries",
+    "project": null,
+    "source": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23754.htm"
+  },
+  {
+    "date": "2026-11-19",
+    "kind": "Testing",
+    "text": "Kaleidos remains in DOE readiness review at DOME ahead of the planned full-power test campaign.",
+    "note": null,
+    "company": "radiant-industries",
+    "project": "kaleidos-dome",
+    "source": "https://radiantnuclear.com/news/radiant-expands-manufacturing"
+  },
+  {
+    "date": "2026-11-13",
+    "kind": "Review",
+    "text": "The NRC docketed the first part of Blue Energy’s permit application for Victoria 1.",
+    "note": null,
+    "company": "blue-energy",
+    "project": "blue-energy-victoria",
+    "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-25980.pdf"
+  },
+  {
+    "date": "2026-11-12",
+    "kind": "Fuel",
+    "text": "Reported TX-1 fuel-facility shell completed in Q3 2026; interior buildout, equipment installation, and supporting facilities remain.",
+    "note": null,
+    "company": "x-energy",
+    "project": null,
+    "source": "https://investors.x-energy.com/news-releases/news-release-details/x-energy-reports-third-quarter-2026-results"
+  },
+  {
+    "date": "2026-11-10",
+    "kind": "Agreement",
+    "text": "Selected as advanced nuclear technology supplier for Ameresco at Aberdeen Proving Ground; no plant capacity or operating authorization established.",
+    "note": null,
+    "company": "terrestrial-energy",
+    "project": null,
+    "source": "https://ir.terrestrialenergy.com/news-releases/news-release-details/terrestrial-energy-reports-third-quarter-2026-results"
+  },
+  {
+    "date": "2026-11-09",
+    "kind": "Permission",
+    "text": "The NRC issued the Long Mott construction permit. Operation needs a separate license.",
+    "note": null,
+    "company": "x-energy",
+    "project": "long-mott-xe-100",
+    "source": "https://content.govdelivery.com/accounts/USNRC/bulletins/4323d99"
+  },
+  {
+    "date": "2026-10-29",
+    "kind": "Permission",
+    "text": "DOE approved the Kaleidos documented safety analysis; readiness review and startup authorization remain before nuclear operations.",
+    "note": null,
+    "company": "radiant-industries",
+    "project": "kaleidos-dome",
+    "source": "https://www.radiantnuclear.com/news/radiant-secure-doe-approval-for-full-power-operations"
+  },
+  {
+    "date": "2026-10-29",
+    "kind": "Agreement",
+    "text": "NuScale signed a Doosan agreement for fabrication of upper reactor coolant system components; no U.S. power-plant construction is established.",
+    "note": null,
+    "company": "nuscale",
+    "project": null,
+    "source": "https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-third-quarter-2026-results"
+  },
+  {
+    "date": "2026-10-07",
+    "kind": "Permission",
+    "text": "DOE approved Last Energy’s pilot-reactor documented safety analysis; readiness review precedes startup authorization.",
+    "note": null,
+    "company": "last-energy",
+    "project": "last-energy-pwr-5",
+    "source": "https://www.lastenergy.com/news-press/last-energy-receives-doe-approval-of-pilot-reactor-documented-safety-analysis"
+  },
+  {
+    "date": "2026-10-06",
+    "kind": "Agreement",
+    "text": "Google signed a 20-year agreement for 890 MW of added output from Constellation reactors.",
+    "note": null,
+    "company": "constellation",
+    "project": null,
+    "source": "https://www.ans.org/news/2026-10-06/article-8467/"
+  },
+  {
+    "date": "2026-09-30",
+    "kind": "Agreement",
+    "text": "Amazon signed for 690 MW from Calvert Cliffs, 190 MW of it new output.",
+    "note": null,
+    "company": "constellation",
+    "project": null,
+    "source": "https://www.ans.org/news/article-8452/amazon-constellation-partner-for-calvert-cliffs-uprate/"
+  },
+  {
+    "date": "2026-09-28",
+    "kind": "Permission",
+    "text": "The NRC issued construction permit CPAR-2 for Clinch River Unit 1.",
+    "note": null,
+    "company": "gev-hitachi",
+    "project": "clinch-river-bwrx-300",
+    "source": "https://www.govinfo.gov/content/pkg/FR-2026-10-05/html/2026-20345.htm"
+  },
+  {
+    "date": "2026-09-28",
+    "kind": "Review",
+    "text": "The NRC and DOE finished the environmental review of the Crane restart.",
+    "note": null,
+    "company": "constellation",
+    "project": "crane-restart",
+    "source": "https://www.world-nuclear-news.org/articles/nrc-completes-environmental-review-of-crane-restart"
+  },
+  {
+    "date": "2026-09-03",
+    "kind": "Criticality",
+    "text": "eVinci test achieved high-temperature zero-power criticality at NCERC in Nevada.",
+    "note": "Critical experiment; no commercial startup or electricity delivery. Contributes 0 MWe.",
+    "company": "westinghouse",
+    "project": "evinci-dome",
+    "source": "https://www.energy.gov/ne/articles/westinghouse-evinci-microreactor-achieves-criticality-milestone"
+  },
+  {
+    "date": "2026-08-26",
+    "kind": "Agreement",
+    "text": "Antares selected for Army Janus vendor and installation pairing at Fort Bragg, North Carolina; payments depend on technical milestones.",
+    "note": null,
+    "company": "antares-nuclear",
+    "project": null,
+    "source": "https://www.army.mil/article/294891/army_reaches_agreement_with_private_industry_for_nuclear_micro_reactors"
+  },
+  {
+    "date": "2026-08-26",
+    "kind": "Agreement",
+    "text": "BWXT selected for Army Janus vendor and installation pairing at Fort Campbell, Kentucky; payments depend on technical milestones.",
+    "note": null,
+    "company": "bwxt",
+    "project": null,
+    "source": "https://www.army.mil/article/294891/army_reaches_agreement_with_private_industry_for_nuclear_micro_reactors"
+  },
+  {
+    "date": "2026-08-26",
+    "kind": "Agreement",
+    "text": "Westinghouse selected for Army Janus vendor and installation pairing at Fort Drum, New York; payments depend on technical milestones.",
+    "note": null,
+    "company": "westinghouse",
+    "project": null,
+    "source": "https://www.army.mil/article/294891/army_reaches_agreement_with_private_industry_for_nuclear_micro_reactors"
+  },
+  {
+    "date": "2026-08-26",
+    "kind": "Agreement",
+    "text": "Radiant selected for Army Janus vendor and installation pairing at Fort Benning, Georgia; payments depend on technical milestones.",
+    "note": null,
+    "company": "radiant-industries",
+    "project": null,
+    "source": "https://www.army.mil/article/294891/army_reaches_agreement_with_private_industry_for_nuclear_micro_reactors"
+  },
+  {
+    "date": "2026-08-06",
+    "kind": "Criticality",
+    "text": "Groves reached first criticality on a private greenfield site in Texas, less than a year after groundbreaking.",
+    "note": "A zero-power critical assembly. DOE's environmental determination puts its maximum power at 100 watts, and Oklo states it does not generate electricity for the grid. Contributes 0 MWe.",
+    "company": "oklo",
+    "project": "atomic-alchemy-groves",
+    "source": "https://oklo.com/newsroom/news-details/2026/Oklos-Groves-Reactor-Achieves-First-Criticality-in-Under-a-Year/default.aspx"
+  },
+  {
+    "date": "2026-07",
+    "kind": "Criticality",
+    "text": "Aalo’s zero-power unit reached criticality, the fourth DOE-authorized reactor to do so before July 4.",
+    "note": "Zero-power test reactor. Contributes 0 MWe.",
+    "company": "aalo-atomics",
+    "project": "aalo-x-critical-assembly",
+    "source": "https://www.energy.gov/articles/department-energy-celebrates-fourth-criticality-ahead-july-4th-goal"
+  },
+  {
+    "date": "2026-07",
+    "kind": "Permission",
+    "text": "DOE issued startup authorization for the Groves isotope test reactor, clearing fuel load and first criticality.",
+    "note": null,
+    "company": "oklo",
+    "project": "atomic-alchemy-groves",
+    "source": "https://oklo.com/newsroom/news-details/2026/Oklo-Receives-U-S--Department-of-Energy-Startup-Authorization-for-Groves-Reactor-Clearing-Way-for-Fuel-Loading-and-First-Criticality/default.aspx"
+  },
+  {
+    "date": "2026-07",
+    "kind": "Fuel",
+    "text": "Radiant received its first TRISO fuel shipment at the DOME facility at Idaho National Laboratory.",
+    "note": null,
+    "company": "radiant-industries",
+    "project": "kaleidos-dome",
+    "source": "https://www.radiantnuclear.com/blog/triso-fuel-inl/"
+  },
+  {
+    "date": "2026-07",
+    "kind": "Testing",
+    "text": "An unfuelled prototype reactor canister arrived at the Parsons, Kansas site for installation testing.",
+    "note": null,
+    "company": "deep-fission",
+    "project": "deep-fission-dbr",
+    "source": "https://www.deepfission.com/pr-media-kit/press-releases/detail/114/deep-fission-prototype-reactor-canister-arrives-at-kansas-site-advancing-reactor-proof-of-concept-program"
+  },
+  {
+    "date": "2026-07",
+    "kind": "Agreement",
+    "text": "One of three finalists competing for Air Force installation assignments in Colorado and Montana; no award made.",
+    "note": null,
+    "company": "antares-nuclear",
+    "project": null,
+    "source": "https://www.washingtontechnology.com/companies/2026/07/antares-fetches-470m-move-military-base-reactor-push/415052/"
+  },
+  {
+    "date": "2026-06-30",
+    "kind": "Criticality",
+    "text": "Unity reached criticality at Idaho National Laboratory, about 150 days after work began.",
+    "note": "Demonstration reactor. Contributes 0 MWe.",
+    "company": "deployable-energy",
+    "project": "deployable-unity",
+    "source": "https://www.energy.gov/articles/us-department-energy-meets-president-trumps-goal-delivers-third-advanced-reactor"
+  },
+  {
+    "date": "2026-06-18",
+    "kind": "Criticality",
+    "text": "Ward 250 reached fuelled criticality in Emery County, Utah, DOE’s first outside-laboratory pilot-reactor milestone.",
+    "note": "Ran at 100 kWt, a zero-power demonstration. Contributes 0 MWe.",
+    "company": "valar-atomics",
+    "project": "valar-ward-250",
+    "source": "https://www.energy.gov/articles/department-energy-celebrates-second-advanced-reactor-achieving-criticality"
+  },
+  {
+    "date": "2026-06-04",
+    "kind": "Criticality",
+    "text": "Mark-0 reached criticality at Idaho National Laboratory, the first reactor in DOE’s pilot program to do so.",
+    "note": "Zero-power demonstrator. Contributes 0 MWe.",
+    "company": "antares-nuclear",
+    "project": "antares-mark-0",
+    "source": "https://www.army.mil/article/293057/antares_nuclears_successful_zero_power_criticality_test_marks_major_step_for_military_applications_of_advanced_microreactors"
+  },
+  {
+    "date": "2026-06",
+    "kind": "Permission",
+    "text": "DOE issued a categorical exclusion determination for Groves-1, authorizing it to take possession of nuclear fuel and operate the reactor in Caldwell County, Texas.",
+    "note": "Describes a zero-power critical assembly with a maximum power level of 100 watts. Contributes 0 MWe.",
+    "company": "oklo",
+    "project": "atomic-alchemy-groves",
+    "source": "https://www.energy.gov/nepa/articles/cx-271014-groves-1-project"
+  },
+  {
+    "date": "2026-06",
+    "kind": "Abroad",
+    "text": "Holtec and EDF submitted a joint proposal for up to four SMR-300 units at Cottam, England.",
+    "note": "UK proposal. Contributes 0 MWe to the U.S. race.",
+    "company": "holtec",
+    "project": null,
+    "source": "https://www.ans.org/news/2026-06-29/article-8155/holtec-and-edf-submit-proposal-to-deploy-smr300-at-cottam-nottinghamshire/"
+  },
+  {
+    "date": "2026-05-13",
+    "kind": "Permission",
+    "text": "NRC extended the Hermes construction-completion deadline from December 31, 2026 to April 30, 2029.",
+    "note": null,
+    "company": "kairos-power",
+    "project": "kairos-hermes",
+    "source": "https://public-inspection.federalregister.gov/2026-09880.pdf?1778849121="
+  },
+  {
+    "date": "2026-05",
+    "kind": "Permission",
+    "text": "DOE approved the preliminary documented safety analysis for Last Energy’s PWR-5 pilot at Texas A&M-RELLIS.",
+    "note": null,
+    "company": "last-energy",
+    "project": "last-energy-pwr-5",
+    "source": "https://www.nucnet.org/news/us-doe-approves-pdsa-for-last-energy-pilot-nuclear-reactor-at-texas-university-5-5-2026"
+  },
+  {
+    "date": "2026-05",
+    "kind": "Permission",
+    "text": "NRC formally accepted the KRONOS construction-permit application for full review, an estimated 12-month clock.",
+    "note": null,
+    "company": "nano-nuclear",
+    "project": "uiuc-kronos",
+    "source": "https://www.globenewswire.com/news-release/2026/05/20/3298411/0/en/NANO-Nuclear-s-KRONOS-MMR-and-the-University-of-Illinois-Urbana-Champaign-Advance-to-Next-Regulatory-Milestone-as-U-S-NRC-Formally-Accepts-Construction-Permit-Application-for-Revie.html"
+  },
+  {
+    "date": "2026-04",
+    "kind": "Construction",
+    "text": "TerraPower announced the start of nuclear construction at Kemmerer.",
+    "note": null,
+    "company": "terrapower",
+    "project": "natrium-kemmerer",
+    "source": "https://www.terrapower.com/TerraPower-Commences-Construction-on-Americas-First-Utility-Scale-Advanced-Nuclear-Power-Plant"
+  },
+  {
+    "date": "2026-04",
+    "kind": "Construction",
+    "text": "Groundbreaking at Hermes 2, the first power-producing Gen IV reactor to hold an NRC construction permit.",
+    "note": null,
+    "company": "kairos-power",
+    "project": "hermes-2",
+    "source": "https://www.kairospower.com/updates/kairos-power-breaks-ground-on-hermes-2-demonstration-plant"
+  },
+  {
+    "date": "2026-04",
+    "kind": "Permission",
+    "text": "DOE approved the final documented safety analysis for Ward 250, an expedited pathway that bypassed NRC licensing for this test unit.",
+    "note": null,
+    "company": "valar-atomics",
+    "project": "valar-ward-250",
+    "source": "https://oodaloop.com/briefs/technology/valar-atomics-begins-construction-on-ward-250-nuclear-reactor-utah/"
+  },
+  {
+    "date": "2026-04",
+    "kind": "Agreement",
+    "text": "Named one of the first four developers in DOE's Nuclear Energy Launch Pad.",
+    "note": null,
+    "company": "deployable-energy",
+    "project": null,
+    "source": "https://inl.gov/news-release/national-reactor-innovation-center-announces-first-selections-for-nuclear-energy-launch-pad/"
+  },
+  {
+    "date": "2026-03-09",
+    "kind": "Permission",
+    "text": "The NRC issued construction permit CPAR-1 for Kemmerer 1.",
+    "note": null,
+    "company": "terrapower",
+    "project": "natrium-kemmerer",
+    "source": "https://www.nrc.gov/node/2156776"
+  },
+  {
+    "date": "2026-03",
+    "kind": "Abroad",
+    "text": "Shaft excavation completed for the first BWRX-300 at Darlington, Ontario.",
+    "note": "Canadian unit. Contributes 0 MWe to the U.S. race.",
+    "company": "gev-hitachi",
+    "project": null,
+    "source": "https://www.nucnet.org/news/opg-completes-excavation-works-at-darlington-bwrx-300-smr-project-3-1-2026"
+  },
+  {
+    "date": "2026-03",
+    "kind": "Permission",
+    "text": "The University of Illinois, with NANO Nuclear, submitted a construction-permit application to the NRC for a KRONOS reactor on its campus.",
+    "note": "A non-power research reactor. Contributes 0 MWe.",
+    "company": "nano-nuclear",
+    "project": "uiuc-kronos",
+    "source": "https://npre.illinois.edu/news/stories/imdp-cpa"
+  },
+  {
+    "date": "2026-02",
+    "kind": "Permission",
+    "text": "DOE approved the Kaleidos preliminary documented safety analysis for the DOME test.",
+    "note": null,
+    "company": "radiant-industries",
+    "project": "kaleidos-dome",
+    "source": "https://www.radiantnuclear.com/blog/doe-pdsa-approval/"
+  },
+  {
+    "date": "2026-02",
+    "kind": "Permission",
+    "text": "NRC issued TRISO-X a 40-year special nuclear material license for commercial HALEU fuel manufacture.",
+    "note": null,
+    "company": "x-energy",
+    "project": null,
+    "source": "https://www.energy.gov/ne/articles/triso-x-receives-nrc-special-nuclear-material-license-advanced-fuel-fabrication"
+  },
+  {
+    "date": "2026-02",
+    "kind": "Abroad",
+    "text": "RoPower took a final investment decision for a 462 MWe six-module plant at Doicești, Romania.",
+    "note": "Romanian project. Contributes 0 MWe to the U.S. race.",
+    "company": "nuscale",
+    "project": null,
+    "source": "https://www.world-nuclear-news.org/articles/final-investment-decision-taken-for-romanias-smrs"
+  },
+  {
+    "date": "2026-02",
+    "kind": "Agreement",
+    "text": "DOE conditionally selected Westinghouse for the first fuelled microreactor experiments at the DOME test bed.",
+    "note": null,
+    "company": "westinghouse",
+    "project": "evinci-dome",
+    "source": "https://www.energy.gov/ne/articles/energy-department-announces-first-microreactor-experiments-dome-test-bed"
+  },
+  {
+    "date": "2026-01",
+    "kind": "Agreement",
+    "text": "Executed a DOE Other Transaction Authority agreement for Project TETRA, a pilot using Integral Molten Salt Reactor technology.",
+    "note": null,
+    "company": "terrestrial-energy",
+    "project": "terrestrial-tetra-1",
+    "source": "https://ir.terrestrialenergy.com/news-releases/news-release-details/terrestrial-energy-executes-doe-agreement-project-tetra-under"
+  },
+  {
+    "date": "2025-12",
+    "kind": "Testing",
+    "text": "Fast-spectrum plutonium criticality experiment with Los Alamos National Laboratory.",
+    "note": "Research collaboration, not a licensed power reactor. Contributes 0 MWe.",
+    "company": "oklo",
+    "project": null,
+    "source": "https://oklo.com/newsroom/news-details/2025/Oklo-and-Los-Alamos-National-Lab-Conduct-Fast-Spectrum-Plutonium-Criticality-Experiment/default.aspx"
+  },
+  {
+    "date": "2025-09",
+    "kind": "Construction",
+    "text": "Groundbreaking on the first Aurora powerhouse at Idaho National Laboratory, under the DOE Reactor Pilot Program.",
+    "note": null,
+    "company": "oklo",
+    "project": "oklo-aurora-pilot",
+    "source": "https://oklo.com/newsroom/news-details/2025/Oklo-Breaks-Ground-on-First-Aurora-Powerhouse/default.aspx"
+  },
+  {
+    "date": "2025-09",
+    "kind": "Permission",
+    "text": "DOE approved the conceptual design for the Aurora Fuel Fabrication Facility at INL, which will feed the first Aurora core.",
+    "note": null,
+    "company": "oklo",
+    "project": "oklo-aurora-pilot",
+    "source": "https://www.energy.gov/ne/articles/us-department-energy-signs-oklo-fuel-fabrication-facility-design-concept"
+  },
+  {
+    "date": "2025-09",
+    "kind": "Permission",
+    "text": "NRC approved the IMSR principal design criteria, including its inherent power-control mechanism.",
+    "note": null,
+    "company": "terrestrial-energy",
+    "project": null,
+    "source": "https://www.globenewswire.com/news-release/2025/09/10/3147707/0/en/NRC-Completes-Safety-Evaluation-and-Approves-Terrestrial-Energy-IMSR-Principal-Design-Criteria-Including-its-Mechanism-for-Inherent-Reactor-Power-Control.html"
+  },
+  {
+    "date": "2025-09",
+    "kind": "Agreement",
+    "text": "Signed what Aalo describes as the first U.S. commercial contract for delivery of enriched uranium to a reactor company.",
+    "note": null,
+    "company": "aalo-atomics",
+    "project": null,
+    "source": "https://www.businesswire.com/news/home/20250910715287/en/Aalo-Atomics-Becomes-First-U.S.-Nuclear-Reactor-Company-with-a-Contract-for-Commercial-Delivery-of-Enriched-Uranium-Hits-Crucial-Next-Milestone-on-Path-to-2026-Startup"
+  },
+  {
+    "date": "2025-05",
+    "kind": "Permission",
+    "text": "NRC issued a standard design approval for NuScale’s uprated 77 MWe design; this is not a site operating license.",
+    "note": null,
+    "company": "nuscale",
+    "project": null,
+    "source": "https://www.energy.gov/ne/articles/nrc-approves-nuscale-powers-uprated-small-modular-reactor-design"
+  },
+  {
+    "date": "2024-11-21",
+    "kind": "Permission",
+    "text": "NRC issued permits for two 35 MWth Hermes 2 test reactors. Commercial electrical MWe are not inferred from thermal ratings.",
+    "note": null,
+    "company": "kairos-power",
+    "project": "hermes-2",
+    "source": "https://www.nrc.gov/reactors/non-power/new-facility-licensing/hermes2-kairos"
+  },
+  {
+    "date": "2024-09",
+    "kind": "Construction",
+    "text": "The Department of Defense broke ground at INL for the Project Pele prototype site.",
+    "note": null,
+    "company": "bwxt",
+    "project": "project-pele",
+    "source": "https://www.energy.gov/ne/articles/department-defense-breaks-ground-project-pele-microreactor"
+  },
+  {
+    "date": "2024-04-29",
+    "kind": "Operation",
+    "text": "Vogtle Unit 4 entered commercial operation.",
+    "note": null,
+    "company": "georgia-power",
+    "project": "vogtle-3-4",
+    "source": "https://www.georgiapower.com/news-hub/press-releases/vogtle-unit-4-enters-commercial-operation.html"
+  },
+  {
+    "date": "2023-11-08",
+    "kind": "Cancelled",
+    "text": "NuScale and UAMPS ended the Carbon Free Power Project.",
+    "note": null,
+    "company": "nuscale",
+    "project": "cfpp-nuscale",
+    "source": "https://www.cooperative.com/programs-services/bts/documents/advisories/advisory-nuscale-and-uamps-end-smr-project-cfpp-dec-2023.pdf"
+  },
+  {
+    "date": null,
+    "kind": "Abroad",
+    "text": "The Saskatchewan Research Council is the first commercial eVinci customer, planning a pilot by 2029.",
+    "note": "Canadian customer. Contributes 0 MWe to the U.S. race.",
+    "company": "westinghouse",
+    "project": null,
+    "source": "https://www.powermag.com/westinghouse-secures-first-customer-for-evinci-nuclear-microreactor/"
+  },
+  {
+    "date": null,
+    "kind": "Abroad",
+    "text": "Signed power purchase agreements for 34 units, 680 MW, with four industrial partners in Poland and the UK.",
+    "note": "Non-U.S. capacity. Contributes 0 MWe to the U.S. race.",
+    "company": "last-energy",
+    "project": null,
+    "source": "https://www.powermag.com/last-energy-secures-ppas-for-34-smr-nuclear-power-plants-in-poland-and-the-uk/"
+  },
+  {
+    "date": null,
+    "kind": "Fuel",
+    "text": "BWXT delivered a full core of TRISO fuel for the Project Pele microreactor.",
+    "note": null,
+    "company": "bwxt",
+    "project": "project-pele",
+    "source": "https://www.bwxt.com/bwxt-delivers-full-core-of-triso-nuclear-fuel-for-project-pele-microreactor/"
+  }
+]

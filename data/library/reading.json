@@ -1,0 +1,552 @@
+[
+  {
+    "topic": "The product frame",
+    "note": "",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=26652"
+  },
+  {
+    "topic": "Purpose and first screen",
+    "note": "DOE fact sheet.",
+    "url": "https://www.energy.gov/articles/fact-sheet-energy-department-delivering-accelerating-deployment-nuclear-power"
+  },
+  {
+    "topic": "July 4 criticality source audit · 2026-07-17",
+    "note": "DOE Office of Nuclear Energy's LinkedIn feed first reported 11 pilot selections and four approved preliminary documented safety analyses, then reported Unity as criticality number three under the separate Nuclear Energy Launch Pad.",
+    "url": "https://www.linkedin.com/posts/nuclearenergygov_reactor-pilot-program-progress-report-activity-7434991138165563392-yxhT"
+  },
+  {
+    "topic": "July 4 criticality source audit · 2026-07-17",
+    "note": "DOE Office of Nuclear Energy's LinkedIn feed first reported 11 pilot selections and four approved preliminary documented safety analyses, then reported Unity as criticality number three under the separate Nuclear Energy Launch Pad.",
+    "url": "https://www.linkedin.com/posts/nuclearenergygov_criticality-number-three-on-june-30-activity-7478100277536043009-NvZD"
+  },
+  {
+    "topic": "What other trackers contribute",
+    "note": "Sources: GEM, CSIS, NRC dashboard index, Third Way.",
+    "url": "https://www.csis.org/programs/energy-security-and-climate-change-program/projects/advanced-nuclear-deployment-dashboard"
+  },
+  {
+    "topic": "What other trackers contribute",
+    "note": "Sources: GEM, CSIS, NRC dashboard index, Third Way.",
+    "url": "https://www.nrc.gov/documents-reports/document-collections/public-dashboards"
+  },
+  {
+    "topic": "Federal and defense",
+    "note": "",
+    "url": "https://www.federalregister.gov/documents/2025/04/07/2025-05936/request-for-information-on-artificial-intelligence-infrastructure-on-doe-lands"
+  },
+  {
+    "topic": "Federal and defense",
+    "note": "",
+    "url": "https://www.powermag.com/air-force-anpi-picks-put-radiant-antares-westinghouse-on-track-for-first-on‑base-microreactors-by-2028/"
+  },
+  {
+    "topic": "The finding that changes the plan",
+    "note": "SMRMap’s U.S. page already shows separate",
+    "url": "https://smrmap.com/countries/us/"
+  },
+  {
+    "topic": "The finding that changes the plan",
+    "note": "Its downloads offer a readable project CSV,",
+    "url": "https://smrmap.com/downloads.html"
+  },
+  {
+    "topic": "Other observed alternatives",
+    "note": "GNEI New Nuclear Tracker Four concise cards connect latest milestone, regulatory/commercial significance, risk, next gate and replication Good editorial entry point. Its own methodology describes discovering leads in SMRMap and checking original sources. Our brief needs sharper selection and dated changes, not more generic explanatory text.",
+    "url": "https://gnei.net/new-nuclear-tracker/"
+  },
+  {
+    "topic": "Other observed alternatives",
+    "note": "DOE Watch The homepage groups federal actions, nuclear programs, governance and contracts, and flags what changed since the prior refresh A useful “what changed” pattern. Its scope is broader federal oversight; its anomaly labels are an editorial judgment. Only the homepage was inspected.",
+    "url": "https://doewatch.pplx.app/"
+  },
+  {
+    "topic": "X: questions to test, not demand validation",
+    "note": "David Faherty’s November 7 discussion",
+    "url": "https://x.com/davidefaherty/status/2119252870339993800"
+  },
+  {
+    "topic": "TerraPower",
+    "note": "2024-05-14: NRC accepted the Kemmerer Unit 1 construction permit application for docketing.",
+    "url": "https://www.ans.org/news/article-7818/nrc-approves-terrapower-construction-permit/"
+  },
+  {
+    "topic": "TerraPower",
+    "note": "2025-12-01: NRC completed its final safety evaluation for the Kemmerer construction permit application.",
+    "url": "https://www.ans.org/news/2025-12-03/article-7590/nrc-completes-safety-review-for-terrapowers-kemmerer-project/"
+  },
+  {
+    "topic": "TerraPower",
+    "note": "2022-10: TerraPower and PacifiCorp began a joint feasibility study for up to 5 additional Natrium units in PacifiCorp territory by 2035.",
+    "url": "https://www.utilitydive.com/news/pacificorp-terrapower-feasibility-natrium-nuclear-reactor-bill-gates/635552/"
+  },
+  {
+    "topic": "TerraPower",
+    "note": "HALEU fuel: TerraPower's supply strategy includes Centrus Energy (HALEU UF6 gas/enrichment services) and an October 2024 term sheet with ASP Isotopes to invest in and purchase HALEU from a planned enrichment facility in South Africa.",
+    "url": "https://www.ans.org/news/article-6526/terrapower-plans-to-invest-in-south-african-haleu-laser-enrichment-technology/"
+  },
+  {
+    "topic": "TerraPower",
+    "note": "2025-06-20: DOE exercised a contract option extending Centrus's HALEU production (which supplies TerraPower and other developers) through June 30, 2026.",
+    "url": "https://www.centrusenergy.com/news/centrus-energy-secures-contract-extension-from-department-of-energy-to-continue-haleu-production/"
+  },
+  {
+    "topic": "TerraPower",
+    "note": "2026-04-24 (published): ANS confirms Kemmerer construction start and frames it as the first utility-scale advanced nuclear plant under construction in the US.",
+    "url": "https://www.ans.org/news/2026-04-24/article-7975/terrapower-begins-construction-on-natrium-power-plant-in-kemmerer/"
+  },
+  {
+    "topic": "X-energy",
+    "note": "2026-04-27: X-energy closed its IPO, raising approximately $1.1 billion in net proceeds — the largest nuclear public equity offering on record per contemporaneous coverage.",
+    "url": "https://techcrunch.com/2026/04/24/nuclear-startup-x-energy-raises-1b-in-data-center-driven-ipo/"
+  },
+  {
+    "topic": "X-energy",
+    "note": "2025-11-18 (published): construction began on TRISO-X's TX-1 advanced nuclear fuel fabrication facility in Oak Ridge, TN.",
+    "url": "https://www.ans.org/news/2025-11-18/article-7547/construction-begins-on-xenergys-oak-ridge-advanced-fuel-facility/"
+  },
+  {
+    "topic": "X-energy",
+    "note": "2026-07-15: TRISO-X received an $11 million economic-development grant from the State of Tennessee to support fuel-campus expansion, including a potential second commercial fuel facility and a dedicated R&D center.",
+    "url": "https://www.globenewswire.com/news-release/2026/07/15/3327610/0/en/TRISO-X-Awarded-Tennessee-Grant-to-Support-Expansion-of-Nuclear-Fuel-Campus.html"
+  },
+  {
+    "topic": "X-energy",
+    "note": "2026-08-04: TRISO-X announced a 70-acre expansion of its Oak Ridge nuclear fuel campus, bringing the total site footprint to roughly 180 acres.",
+    "url": "https://www.globenewswire.com/news-release/2026/08/04/3338143/0/en/TRISO-X-Announces-70-Acre-Expansion-of-Oak-Ridge-Nuclear-Fuel-Campus.html"
+  },
+  {
+    "topic": "Kairos Power",
+    "note": "Design: KP-FHR is a fluoride-salt-cooled, high-temperature reactor using TRISO fuel pebbles in a graphite-moderated pebble bed with Flibe (2LiF:BeF2) molten fluoride-salt coolant; the full-scale commercial KP-FHR product is rated 140 MWe.",
+    "url": "https://www.powermag.com/kairos-power-gets-nrc-green-light-for-second-molten-salt-nuclear-facility/"
+  },
+  {
+    "topic": "Kairos Power",
+    "note": "Hermes 1 is a 35 MWth non-power test reactor at the East Tennessee Technology Park in Oak Ridge, TN; broke ground July 2024, excavation completed October 2024, safety-related construction began May 1, 2025.",
+    "url": "https://world-nuclear-news.org/articles/regulator-extends-hermes-1-reactor-construction-deadline"
+  },
+  {
+    "topic": "Kairos Power",
+    "note": "2026-01 (reported): Kairos Power finalized a contract with DOE to receive HALEU for Hermes 1 startup and operation, to be fabricated into HALEU TRISO fuel pebbles in partnership with Los Alamos National Laboratory.",
+    "url": "https://www.world-nuclear-news.org/articles/kairos-secures-haleu-for-hermes-first-fuel-load"
+  },
+  {
+    "topic": "Kairos Power",
+    "note": "Hermes 2 output is reported two ways: NEI Magazine states a combined electrical output of 20 MWe with plans to begin operating by December 2027; Kairos's own release frames the plant as supplying \"up to 50 megawatts\" to the TVA grid to help power Google data centers in Tennessee and Alabama. Both figures recorded — conflict not resolved by sources found.",
+    "url": "https://www.globenewswire.com/news-release/2026/04/17/3276457/0/en/kairos-power-breaks-ground-on-hermes-2-demonstration-plant.html"
+  },
+  {
+    "topic": "Kairos Power",
+    "note": "Kairos Power did not achieve criticality at any reactor by the DOE Reactor Pilot Program's July 4, 2026 deadline; four companies met that deadline — Antares Nuclear (2026-06-04), Valar Atomics (2026-06-18), Deployable Energy (2026-07-01), and Aalo Atomics (CTR, 2026-07-04) — and Kairos was not among them. The ANS \"deadline arrives\" piece names only the first three because it published before Aalo's July 4 criticality",
+    "url": "https://www.ans.org/news/article-8178/the-deadline-arrives-checking-in-on-the-reactor-pilot-program/"
+  },
+  {
+    "topic": "Oklo",
+    "note": "Aurora-INL: Oklo broke ground on its first Aurora powerhouse at Idaho National Laboratory on September 22, 2025. NRC accepted Oklo Power LLC's combined license (COL) application for review — the first COL application for an advanced fission technology ever accepted for NRC review — after Oklo completed the NRC's Phase 1 COLA pre-application readiness assessment in July 2025. COL not yet issued as of sources found.",
+    "url": "https://gain.inl.gov/regulatory-update-oklos-combined-license-application-accepted-by-nrc-for-review/"
+  },
+  {
+    "topic": "Oklo",
+    "note": "2026-05-23 (reported): Oklo's total customer pipeline reached approximately 14 GW of potential demand per Q1 2026 financial results — overwhelmingly non-binding (Switch's 12 GW alone is an explicit non-binding master agreement).",
+    "url": "https://www.foreignpolicyjournal.com/2026/05/23/oklo-nyse-oklo-stock-rises-to-66-as-nuclear-ai-pipeline-reaches-14-gigawatts/"
+  },
+  {
+    "topic": "Oklo",
+    "note": "Oklo Isotopes (Atomic Alchemy) Groves Isotope Test Reactor: a 15 MWt pool-type, LEU-fueled reactor near Lockhart, Caldwell County, TX. DOE approved the final Documented Safety Analysis around 2026-07-01 and issued startup authorization on 2026-07-23, clearing the path to fuel load and first criticality.",
+    "url": "https://www.businesswire.com/news/home/20260701843499/en/U.S.-Department-of-Energy-Approves-Final-Safety-Analysis-for-Oklos-Groves-Isotope-Test-Reactor-Advancing-the-Project-Toward-Operational-Authorization"
+  },
+  {
+    "topic": "Oklo",
+    "note": "Kills a stale assumption: the company had targeted Groves criticality \"by July 4, 2026,\" but as of the latest reports found (late July 2026), criticality had NOT been confirmed achieved — startup authorization (July 23) only clears fuel loading and imminent criticality, it does not itself confirm criticality occurred.",
+    "url": "https://www.world-nuclear-news.org/articles/oklo-cleared-to-start-up-test-reactor"
+  },
+  {
+    "topic": "Natura Resources",
+    "note": "Design: MSR-1 is a 1 MWt molten-salt research reactor at Abilene Christian University's NEXT Lab in Abilene, TX; the commercial follow-on, MSR-100, is a 100 MWe design.",
+    "url": "https://acu.edu/2024/09/23/nrc-issues-construction-permit-for-natura-resources-molten-salt-reactor-at-acu/"
+  },
+  {
+    "topic": "Natura Resources",
+    "note": "ACU submitted its construction license application in August 2022, following a March 2020 Letter of Intent and a July 2020 Regulatory Engagement Plan; the environmental review was completed with a finding of no significant impact.",
+    "url": "https://www.world-nuclear-news.org/articles/construction-permit-granted-for-molten-salt-research-reactor"
+  },
+  {
+    "topic": "Natura Resources",
+    "note": "As of 2026-07-21 (updated figure): Natura states it has secured more than $120 million in private funding, plus a $120 million commitment from the State of Texas.",
+    "url": "http://www.prnewswire.com/news-releases/natura-resources-receives-us-doe-approval-of-its-nuclear-safety-design-agreement-for-its-molten-salt-nuclear-reactor-deployment-302830977.html"
+  },
+  {
+    "topic": "Natura Resources",
+    "note": "2026-01-05 (reported): Natura secured a DOE allocation of historic FLiBE coolant/fuel salt (99.99% enriched Li-7) recovered from the Molten Salt Reactor Experiment, which operated at Oak Ridge National Laboratory 1965–1969, for use in MSR-1.",
+    "url": "https://www.prnewswire.com/news-releases/natura-secures-enriched-molten-salt-allocation-from-department-of-energy-302652731.html"
+  },
+  {
+    "topic": "Natura Resources",
+    "note": "2025-12-19: Natura executed an Other Transaction Agreement (OTA) with DOE to pursue authorization for MSR-1 under the department's Reactor Pilot Program, advancing the reactor toward criticality.",
+    "url": "https://www.ans.org/news/2025-12-19/article-7631/natura-executes-an-ota-with-the-doe/"
+  },
+  {
+    "topic": "Natura Resources",
+    "note": "2025-12-10: Natura Resources acquired Shepherd Power from NOV Inc. in a stock-for-stock transaction and signed a partnership with NOV to combine Natura's reactor design with NOV's manufacturing, supply-chain, and project-management capability, targeting delivery of \"multiple gigawatts\" of SMRs for data-center and industrial customers between 2029 and 2032. No specific contracted MW figure disclosed — NON-BINDING.",
+    "url": "https://www.prnewswire.com/news-releases/natura-resources-purchases-shepherd-power-partners-with-nov-to-deploy-gigawatts-of-smrs-in-early-2030s-302638436.html"
+  },
+  {
+    "topic": "Natura Resources",
+    "note": "2026-02-03: Natura signed an agreement with NGL Water Solutions Permian LLC to jointly pursue combining the MSR-100 (100 MWe) with NGL's produced-water treatment and thermal-desalination expertise in the Permian Basin — a collaboration/framework agreement; no specific contracted MW or executed PPA disclosed. NON-BINDING.",
+    "url": "https://www.prnewswire.com/news-releases/natura-resources-partners-with-ngl-energy-partners-to-enable-large-scale-produced-water-treatment-with-small-modular-nuclear-reactors-in-the-permian-basin-302677613.html"
+  },
+  {
+    "topic": "Natura Resources",
+    "note": "Natura describes MSR-1 as capable of burning recycled/used nuclear fuel and states it is one of only two Gen IV advanced-reactor technologies cleared for construction by the NRC as of that release.",
+    "url": "https://www.prnewswire.com/news-releases/natura-resources-advancing-nations-first-gen-iv-nuclear-reactor-302583716.html"
+  },
+  {
+    "topic": "NuScale Power",
+    "note": "Design: NuScale Power Module / VOYGR plant, integral pressurized-water SMR. Current standard unit is 77 MWe (250 MWt); the earlier certified design was 50 MWe (US600, 160 MWt).",
+    "url": "https://www.nuscalepower.com/press-releases/2025/nuscale-powers-small-modular-reactor-smr-achieves-standard-design-approval-from-us-nuclear-regulatory-commission-for-77-mwe"
+  },
+  {
+    "topic": "NuScale Power",
+    "note": "Licensing: NRC certified the 50 MWe US600 design via final rule effective 2023-02-21, published 2023-01-19 — the first SMR design certified in the U.S.",
+    "url": "https://www.federalregister.gov/documents/2023/01/19/2023-00729/nuscale-small-modular-reactor-design-certification"
+  },
+  {
+    "topic": "NuScale Power",
+    "note": "Funding: Fluor Corporation (original strategic investor, $570M invested) began selling its NuScale stake in 2025-09; completed its full exit 2026-04-23 (final 40M shares, $473M gross), bringing cumulative sale proceeds to ~$2.43B since 2025-09.",
+    "url": "https://www.theglobeandmail.com/investing/markets/stocks/FLR/pressreleases/1497224/fluor-completes-monetization-of-nuscale-investment-stake/"
+  },
+  {
+    "topic": "NuScale Power",
+    "note": "Pipeline: no binding U.S. order, contract, or PPA for NuScale Power Modules has been disclosed as of 2026-08; regulatory approval has driven customer interest but \"no deals yet\" per utility-trade reporting.",
+    "url": "https://www.utilitydive.com/news/nuclear-regulatory-approval-drives-nuscale-customer-interest-but-no-deals/757318/"
+  },
+  {
+    "topic": "NuScale Power",
+    "note": "Funding/pipeline context: ENTRA1 Energy is positioned to receive up to $25B in investment capital under the U.S.-Japan $550B trade framework announced around 2025-10.",
+    "url": "https://www.nuscalepower.com/press-releases/2025/nuscale-power-proudly-supports-entra1-energys-25-billion-agreement-to-deploy-large-scale-power-infrastructure-assets-across-the-united-states"
+  },
+  {
+    "topic": "NuScale Power",
+    "note": "Supply chain: Framatome and NuScale signed a contract to support the global fuel supply chain and accelerate fuel delivery, announced 2026-03.",
+    "url": "https://www.nuscalepower.com/press-releases/2026/framatome-and-nuscale-power-contract-to-support-global-supply-chain-and-accelerate-fuel-delivery"
+  },
+  {
+    "topic": "NuScale Power",
+    "note": "Competitive position: reporting through mid-2026 continues to describe NuScale as the only U.S. company with NRC design-approved/certified SMR technology.",
+    "url": "https://www.powermag.com/nuscales-77-mwe-smr-clears-nrc-review-sets-stage-for-first-firm-order/"
+  },
+  {
+    "topic": "GE Vernova Hitachi Nuclear Energy (BWRX-300)",
+    "note": "Design: BWRX-300 boiling water reactor SMR, nominal 300 MWe / 870 MWt, developed by GE Vernova Hitachi Nuclear Energy (GVH), a joint venture of GE Vernova and Hitachi headquartered in Wilmington, NC.",
+    "url": "https://www.gevernova.com/nuclear/carbon-free-power/bwrx-300-small-modular-reactor"
+  },
+  {
+    "topic": "GE Vernova Hitachi Nuclear Energy (BWRX-300)",
+    "note": "Corporate structure: the Japan-based JV entity renamed itself Hitachi GE Vernova Nuclear Energy effective 2025-06-01 (GE Vernova Hitachi Nuclear Energy is the name used in the U.S./global business).",
+    "url": "https://www.hitachi.com/New/cnews/month/2025/04/250424.html"
+  },
+  {
+    "topic": "GE Vernova Hitachi Nuclear Energy (BWRX-300)",
+    "note": "Physical progress — NON-US (Canada): Ontario Power Generation is building the first BWRX-300 at Darlington, Ontario. The Canadian Nuclear Safety Commission's first regulatory hold point (reactor-building foundation) and related excavation milestones were tracked through 2026-03; OPG applied for a 20-year operating licence in 2026-03. Targeted online \"by the end of the decade.\" [gov, Canadian]",
+    "url": "https://www.cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/darlington-new-nuclear-project/"
+  },
+  {
+    "topic": "GE Vernova Hitachi Nuclear Energy (BWRX-300)",
+    "note": "Licensing (U.S.): TVA submitted the first U.S. BWRX-300 construction permit application, for Clinch River Unit 1 near Oak Ridge, TN, on 2025-05-20.",
+    "url": "https://www.world-nuclear-news.org/articles/tva-submits-first-us-bwrx-300-construction-application"
+  },
+  {
+    "topic": "GE Vernova Hitachi Nuclear Energy (BWRX-300)",
+    "note": "Licensing (U.S.): NRC staff issued a safety evaluation report in 2026-06 recommending the Commission issue TVA's Clinch River construction permit, reported 2026-07-01. [press, describing NRC SER ML26168A505]",
+    "url": "https://www.ans.org/news/article-8174/clinch-river-construction-permit-recommendation-follows-safety-evaluation/"
+  },
+  {
+    "topic": "GE Vernova Hitachi Nuclear Energy (BWRX-300)",
+    "note": "Pipeline — NON-US: GVH and Orlen Synthos Green Energy advanced the Polish generic BWRX-300 design (2026-02); GE Vernova and Hitachi signed an MOU to explore Southeast Asia deployment (2026-03); GVH signed a Main Services Agreement with AFRY (Sweden) to support BWRX-300 deployment (2026-04).",
+    "url": "https://www.gevernova.com/news/press-releases/ge-vernova-hitachi-explore-deployment-bwrx-300-small"
+  },
+  {
+    "topic": "GE Vernova Hitachi Nuclear Energy (BWRX-300)",
+    "note": "Target date: Darlington Unit 1 (first-of-a-kind, Canada) is targeted online \"by the end of the decade\" (~2030) per current company/press reporting.",
+    "url": "https://www.opg.com/story/opg-ready-to-begin-building-north-americas-first-small-modular-reactor/"
+  },
+  {
+    "topic": "Holtec International (SMR-300)",
+    "note": "Design: SMR-300, a passively safe pressurized light-water SMR rated at 300 MWe net electric in Holtec's own technical bulletin; some 2026 partner materials (Entergy/Hyundai MOA) describe net output as \"approximately 340 MWe.\" Both figures are recorded; 300 MWe is used as the primary nameplate below.",
+    "url": "https://holtecinternational.com/innovation/technical-bulletins/htb-085/"
+  },
+  {
+    "topic": "Holtec International (SMR-300)",
+    "note": "Licensing: the initial partial construction-permit submittal was made 2026-01-14; NRC's published schedule targets completing the safety evaluation and environmental impact statement in 1H 2027.",
+    "url": "https://www.ans.org/news/2026-01-14/article-7673/holtec-submits-partial-construction-permit-application-for-smrs-at-palisades/"
+  },
+  {
+    "topic": "Holtec International (SMR-300)",
+    "note": "Funding: Holtec Nuclear Corporation confidentially filed a draft Form DRS for a U.S. IPO around 2026-01-30; filed a Form DRS/A 2026-06-05; then publicly filed a Form S-1 on 2026-07-10 targeting Nasdaq under ticker \"HNUC.\"",
+    "url": "https://holtecinternational.com/hh-41-11/"
+  },
+  {
+    "topic": "Holtec International (SMR-300)",
+    "note": "Funding: early reporting on the January 2026 confidential filing cited an estimated ~$2.0B IPO; later reporting closer to the July 2026 public S-1 filing cited an IPO valuation above $10B and revenue of $989M for the 12 months ended 2026-03-31 — sources conflict on valuation across the filing timeline, both recorded. ; [gov, S-1]",
+    "url": "https://www.renaissancecapital.com/IPO-Center/News/120417/Nuclear-plant-equipment-provider-Holtec-Nuclear-files-for-an-estimated-$2.0"
+  },
+  {
+    "topic": "Westinghouse (AP300 + eVinci)",
+    "note": "Ownership: Westinghouse is privately held by Cameco Corporation (49%) and Brookfield Renewable Partners with institutional partners (51%); the acquisition closed 2023-11 at roughly $7.9B enterprise value.",
+    "url": "https://info.westinghousenuclear.com/news/westinghouse-acquisition-by-brookfield-and-cameco-complete"
+  },
+  {
+    "topic": "Westinghouse (AP300 + eVinci)",
+    "note": "Pipeline — NON-US: Westinghouse signed an agreement to deploy an AP300 fleet (four units) at North Teesside, Northeast England; commercial operation targeted \"early 2030s.\"",
+    "url": "https://www.power-eng.com/nuclear/new-projects-nuclear/westinghouse-signs-agreement-to-deploy-ap300-smr-fleet-in-the-u-k/"
+  },
+  {
+    "topic": "Westinghouse (AP300 + eVinci)",
+    "note": "Pipeline — NON-US: Westinghouse and Finland's Fortum signed MOUs to evaluate AP1000/AP300 deployment in Finland and Sweden on 2023-06-07; Westinghouse and Fortum followed up with an AP1000-specific Early Works Agreement in 2025-06 (AP300 not named in that later agreement).",
+    "url": "https://info.westinghousenuclear.com/news/westinghouse-and-fortum-sign-mous-to-evaluate-ap1000-reactors-and-ap300-small-modular-reactors-in-finland-and-sweden"
+  },
+  {
+    "topic": "Westinghouse (AP300 + eVinci)",
+    "note": "Licensing (U.S., eVinci): Pennsylvania State University submitted a Letter of Intent to NRC on 2025-02-28 to pursue a construction-permit application for a research eVinci at University Park, PA; as of 2026-08, Penn State/Westinghouse remain in pre-application engagement with NRC, with no formal construction permit application filed.",
+    "url": "https://info.westinghousenuclear.com/news/penn-state-submits-letter-of-intent-to-nrc-to-pursue-application-for-new-nuclear-research-facility"
+  },
+  {
+    "topic": "Terrestrial Energy",
+    "note": "Design: Integral Molten Salt Reactor (IMSR), a Generation IV thermal-spectrum, graphite-moderated, molten-fluoride-salt reactor using standard-assay low-enriched uranium fuel. One IMSR Core-unit is rated ~440 MWth / up to 195 MWe. The commercial IMSR400 plant pairs two Core-units for 390 MWe net.",
+    "url": "https://www.powermag.com/terrestrial-energy-launches-390-mw-molten-salt-nuclear-reactor-design/"
+  },
+  {
+    "topic": "Aalo Atomics",
+    "note": "Physical progress: the CTR went from groundbreaking to sustained chain reaction in under eight months; Aalo took on the largest scope of any Reactor Pilot Program participant, building, licensing, and operating the reactor facility itself and producing its own fuel assemblies.",
+    "url": "https://www.datacenterdynamics.com/en/news/microsoft-backed-smr-firm-aalo-achieves-test-reactor-criticality-first-under-doe-pilot-program/"
+  },
+  {
+    "topic": "Aalo Atomics",
+    "note": "Physical progress: Aalo-X's internal construction target (per Aalo's own update) was to begin construction in April 2026, sited on a previously-disturbed parcel inside the INL boundary formally allocated by INL's Land Use Committee; no confirmed criticality date found for Aalo-X itself as of 2026-08-05 (\"not found 2026-08-05\" — distinct from the CTR, which has already gone critical).",
+    "url": "https://www.aalo.com/post/aalo-x-progress-update-whats-next"
+  },
+  {
+    "topic": "Aalo Atomics",
+    "note": "Deployment pipeline (fuel supply, not power offtake): Aalo signed a contract with Global Nuclear Fuel for fabricated fuel rods, 2026-03-03.",
+    "url": "https://www.businesswire.com/news/home/20260303295968/en/Aalo-Atomics-Signs-Contract-to-Secure-Fabricated-Fuel-Rods-From-Global-Nuclear-Fuel"
+  },
+  {
+    "topic": "Aalo Atomics",
+    "note": "Killed assumption: Aalo itself has not announced the 900-MW Abilene, Texas (Microsoft) or 1-GW Childress, Texas (Lancium) AI campuses as its own pipeline. Those are Crusoe's own data-center deals; Aalo's confirmed role is the smaller Crusoe/INL proof-of-concept above, not a stated supplier of either gigawatt-scale campus.",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure"
+  },
+  {
+    "topic": "Radiant (Radiant Industries)",
+    "note": "Design: Kaleidos is a factory-built, shipping-container-sized, helium-cooled high-temperature reactor generating about 3 MWt / ~1 MWe, designed to be transported by truck, ship, or cargo aircraft and plugged in without heavy site infrastructure.",
+    "url": "https://www.world-nuclear-news.org/articles/triso-fuel-delivered-for-kaleidos-reactor-experiment"
+  },
+  {
+    "topic": "Radiant (Radiant Industries)",
+    "note": "Licensing: Radiant's Part 70 license application for its R-50 fuel-handling/manufacturing facility is in accelerated NRC review.",
+    "url": "https://www.ans.org/news/article-8009/nrc-to-review-radiant-r50-part-70-license-application/"
+  },
+  {
+    "topic": "Valar Atomics",
+    "note": "Design: Ward 250 is a Generation IV, helium-cooled, graphite-moderated, TRISO-fueled high-temperature reactor; the commercial unit is designed to scale to 5 MWe.",
+    "url": "https://www.sltrib.com/news/2026/06/20/utah-reactor-reaches-criticality/"
+  },
+  {
+    "topic": "Valar Atomics",
+    "note": "Physical progress: Ward 250 achieved self-sustaining, fueled criticality on 2026-06-18 at the Utah San Rafael Energy Lab in Emery County, Utah (test run at 100 kWt, a zero-power demonstration) — the second of the four DOE Reactor Pilot Program criticalities, and the first authorized under the program to be built and operated outside a national laboratory (Antares, Aalo, and Deployable Energy all sited their criticali",
+    "url": "https://www.world-nuclear-news.org/articles/valar-atomics-achieves-criticality-in-doe-reactor-pilot-program"
+  },
+  {
+    "topic": "Valar Atomics",
+    "note": "Physical progress: Valar broke ground on Ward 250 in Utah on 2025-09-25.",
+    "url": "https://www.ans.org/news/2025-09-25/article-7408/valar-atomics-breaks-ground-in-utah/"
+  },
+  {
+    "topic": "Antares Nuclear",
+    "note": "Design: R1 is a sodium heat-pipe-cooled, TRISO-fueled microreactor generating 200–300 kWe, designed to run 3+ years without refueling, with automated controls and power management/distribution built in.",
+    "url": "https://www.neimagazine.com/news/antares-raises-funds-for-r1/"
+  },
+  {
+    "topic": "Antares Nuclear",
+    "note": "Funding: $8M seed round, October 2023.",
+    "url": "https://www.crowell.com/en/insights/firm-news/crowell-and-moring-represents-antares-in-dollar96-million-series-b"
+  },
+  {
+    "topic": "Antares Nuclear",
+    "note": "Funding: $30M Series A, October 2024, led by Caffeinated Capital and AltCap.",
+    "url": "https://www.washingtontechnology.com/companies/2025/12/antares-collects-96m-small-nuclear-reactor-development/409904/"
+  },
+  {
+    "topic": "Deep Fission",
+    "note": "Conflicting spec, recorded both: NRC pre-application material describes the \"Deep Fission Borehole Reactor 1\" (DFBR-1) at 45 MWt producing \"up to 15 MWe,\" consistent with the 15 MWe figure above; but 2025-era press coverage of the Endeavour partnership separately describes the reactor as \"15 MWt / 5 MWe.\" [press, 2025-01]",
+    "url": "https://www.datacenterdynamics.com/en/news/deep-fission-to-supply-endeavour-data-centers-with-2gw-of-nuclear-energy-from-mile-deep-smr/"
+  },
+  {
+    "topic": "Deep Fission",
+    "note": "Corporate / killed assumption: Deep Fission completed a reverse merger with Surfside Acquisition Inc. (a Delaware shell company) on 2025-09-05, raising $30M via private placement; the resulting stock never actually traded and had targeted the OTCQB, not Nasdaq — this kills the \"ticker DFIS\" lead outright.",
+    "url": "https://techcrunch.com/2025/09/08/nuclear-startup-deep-fission-goes-public-in-a-curious-spac/"
+  },
+  {
+    "topic": "Last Energy",
+    "note": "Physical progress: as of late June 2026, construction of the RELLIS pilot building was complete, critical reactor components installed, fuel manufactured, and the final Documented Safety Analysis submitted to DOE for review, with an initial criticality test expected \"this summer\" pending DOE authorization. No source found confirming criticality has actually been achieved as of 2026-08-05 — \"not found 2026-08-05.\"",
+    "url": "https://x.com/da_sails/status/2060011021910122968"
+  },
+  {
+    "topic": "Deployable Energy",
+    "note": "Licensing: DOE named Deployable Energy one of the first four developers in its expanded Launch Pad program (the successor to the Reactor Pilot Program, established March 2026), announced 2026-04-27.",
+    "url": "https://www.rdworldonline.com/doe-announces-first-selections-for-nuclear-energy-dome-program/"
+  },
+  {
+    "topic": "NuCube Energy",
+    "note": "Company: co-founded in 2023 at Idealab Studio by entrepreneur Bill Gross and nuclear engineer Dr. Cristian Rabiti; headquartered in Idaho Falls, Idaho (near INL), and expanding into Arizona.",
+    "url": "https://finance.yahoo.com/news/nucube-energy-idealab-studio-founded-130000558.html"
+  },
+  {
+    "topic": "NuCube Energy",
+    "note": "Funding: NuCube raised $13M in a round led by Arizona Nuclear Ventures (with Emission Reduction Corporation, Rob Walton, and Jordan Rose Walton participating), announced 2026-02-19.",
+    "url": "https://www.businesswire.com/news/home/20260219752917/en/NuCube-Energy-Idealab-Studio-Founded-Microreactor-Startup-Raises-$13-Million-Amid-Rising-Industrial-and-Data-Driven-Power-Demand"
+  },
+  {
+    "topic": "NuCube Energy",
+    "note": "Funding: secondary aggregator data puts disclosed cumulative funding at approximately $19.3M; this total is not independently confirmed via a single primary release.",
+    "url": "https://tracxn.com/d/companies/nucubeenergy/__crkTGExcXYIzr_uBa_ERT9beMco8El51g3LF_f9oEwk"
+  },
+  {
+    "topic": "NuCube Energy",
+    "note": "Physical progress: NuCube and Argonne National Laboratory are collaborating to validate remote operations for the NuCube microreactor under an FY2026 GAIN voucher, announced 2026-04-14.",
+    "url": "https://www.businesswire.com/news/home/20260414647830/en/NuCube-Energy-and-Argonne-to-Validate-Remote-Operations-for-NuCube-Microreactor-Through-FY-2026-GAIN-Voucher"
+  },
+  {
+    "topic": "BWXT (reactor programs only)",
+    "note": "Physical progress: Idaho National Laboratory confirmed receipt of the first TRISO fuel delivery for Project Pele, advancing the demonstration microreactor toward assembly.",
+    "url": "https://inl.gov/news-release/inl-advances-department-of-wars-project-pele-demonstration-microreactor-with-first-triso-fuel-delivery/"
+  },
+  {
+    "topic": "BWXT (reactor programs only)",
+    "note": "Physical progress: the plan calls for BWXT to ship TRISO fuel and reactor components to INL in 2026, where INL completes final assembly and tests the unit at its Critical Infrastructure Test Range Complex — truck-transported, positioned in a concrete shield structure, and tied into INL's dedicated microgrid. No confirmed criticality date was found for Project Pele as of 2026-08-05 — \"not found 2026-08-05.\"",
+    "url": "https://www.world-nuclear-news.org/articles/work-starts-at-us-prototype-microreactor-site"
+  },
+  {
+    "topic": "BWXT (reactor programs only)",
+    "note": "Design: the BWXT Advanced Nuclear Reactor (BANR) is a modular, factory-fabricated 75 MWt high-temperature gas reactor using TRISO fuel enriched to 19.75%, passively cooled, for remote power and industrial heat; secondary reporting describes commercial BANR applications at approximately 50 MWe, though BWXT's own materials disclose the 75 MWt figure without a confirmed MWe rating (this corrects the \"~50 MWt\" lead — BWX",
+    "url": "https://www.bwxt.com/sectors/nuclear-energy/smrs-microreactors/bwxt-advanced-nuclear-reactor-banr/"
+  },
+  {
+    "topic": "BWXT (reactor programs only)",
+    "note": "Licensing: BWXT holds an evaluation contract with the Wyoming Energy Authority (Phase 1 signed September 2023) to assess microreactor feasibility in the state; a Phase 2 award followed (exact 2025/2026 date not captured in this pass).",
+    "url": "https://wyoenergy.org/bwxt-phase-2-contract/"
+  },
+  {
+    "topic": "Measurable conditions and government levers",
+    "note": "1. Turn a demand signal into buildable orders. DOE's September 2024 Liftoff update proposes 5–10 binding orders of one design as an initial supplier signal. Its 200 GW new-build scenario is neither observed deployment nor a direct 400 GW pathway. Track per-design executed equipment orders, funded deposits/equity, named sites, construction decisions, and operation dates. The Kairos–TVA–Google agreement is an executed ",
+    "url": "https://www.energy.gov/sites/default/files/2025-07/LIFTOFF_DOE_Advanced-Nuclear-Update.pdf#page=61"
+  },
+  {
+    "topic": "Measurable conditions and government levers",
+    "note": "4. Build qualified throughput before assuming factories solve scale. DOE's 2024 assessment says U.S. N-stamp vendors would be strained above roughly 3 GW/year of new construction and domestic large AP1000 forgings were unavailable. This is not a 2026 capacity census. The 2025 USEER reports 2024 employer perceptions: 85% of nuclear construction firms reported some hiring difficulty; 63% of nuclear manufacturing firms ",
+    "url": "https://www.energy.gov/sites/default/files/2025-08/National%20USEER_08282025.pdf#page=103"
+  },
+  {
+    "topic": "Who underwrites (institutions)",
+    "note": "World Bank: lifted its ban on financing nuclear on 2025-06-11 and signed an IAEA cooperation agreement on 2025-06-26.",
+    "url": "https://www.ans.org/news/2025-06-30/article-7160/world-bank-iaea-partner-to-fund-nuclear-energy/"
+  },
+  {
+    "topic": "Fuel: measure flows, stocks, and qualified product separately",
+    "note": "DOE’s September 2024 Liftoff report is a directional 300-GW mixed-technology scenario, not a 400-GW forecast or present inventory. It gives ranges for annual mining/milling, conversion, enrichment and fabrication, and notes that advanced fuel needs first-core and reload capability. Its comparison values and assumptions are vintage-specific; the archive identifies it as September 2024 despite the current URL’s 2025-07",
+    "url": "https://www.energy.gov/sites/default/files/2025-07/LIFTOFF_DOE_Advanced-Nuclear-Update.pdf#page=56"
+  },
+  {
+    "topic": "Priority findings for the redesign",
+    "note": "1. Commercial and financing status must be two fields, not one. DOE describes its $17.5B AP1000 facility as a *conditional* commitment whose technical, legal, environmental, and financial conditions must be met before definitive documents and funding; it also records upfront equity as a condition. A closed loan and actual disbursement are materially different states: the Palisades record distinguishes a $1.52B closed",
+    "url": "https://www.energy.gov/articles/department-energy-announces-american-nuclear-supply-chain-loans?trk=article-ssr-frontend-pulse_little-text-block"
+  },
+  {
+    "topic": "Priority findings for the redesign",
+    "note": "1. Commercial and financing status must be two fields, not one. DOE describes its $17.5B AP1000 facility as a *conditional* commitment whose technical, legal, environmental, and financial conditions must be met before definitive documents and funding; it also records upfront equity as a condition. A closed loan and actual disbursement are materially different states: the Palisades record distinguishes a $1.52B closed",
+    "url": "https://www.energy.gov/articles/doe-approves-fourth-loan-disbursement-restart-palisades-nuclear-plant"
+  },
+  {
+    "topic": "Priority findings for the redesign",
+    "note": "2. The first delivery constraint is an orderbook plus delivery control, not a technology label. DOE says the first projects need a committed orderbook and calls on-time/on-budget delivery within ±20% essential. It quantifies the scale-up bottlenecks: fuel, N-stamp/forging capacity, skilled labor, licensing throughput, and spent-fuel disposition. The tracker should make each one visible only where it has a project-spe",
+    "url": "https://www.energy.gov/sites/default/files/2025-07/LIFTOFF_DOE_Advanced-Nuclear.pdf#page=8"
+  },
+  {
+    "topic": "Priority findings for the redesign",
+    "note": "3. Fuel is a deployability gate with public signals, but not public inventories. DOE’s allocation page describes supply gaps and publishes conditional allocation selections and a review process requiring schedule and fuel-use capability evidence. Its July 2026 general availability language is not a November inventory measurement; the November 24 H Canyon update describes future supply preparations, not deliveries. Al",
+    "url": "https://www.energy.gov/sites/default/files/2025-08/HALEU%20Allocation%20Process%2008282025%20%28Final%29_0.pdf#page=3"
+  },
+  {
+    "topic": "Priority findings for the redesign",
+    "note": "4. Existing-fleet output is the most comparable near-term outcome series. EIA publishes daily unit status/outages and monthly reactor generation/capacity, while EIA-860M reports preliminary proposed, existing, retired, and cancelled unit inventory. These can support a clearly bounded restart/uprate and fleet-output view; they do not validate early advanced-reactor schedules or commercial terms. EIA nuclear data, EIA-",
+    "url": "https://www.eia.gov/nuclear/data.php"
+  },
+  {
+    "topic": "Priority findings for the redesign",
+    "note": "4. Existing-fleet output is the most comparable near-term outcome series. EIA publishes daily unit status/outages and monthly reactor generation/capacity, while EIA-860M reports preliminary proposed, existing, retired, and cancelled unit inventory. These can support a clearly bounded restart/uprate and fleet-output view; they do not validate early advanced-reactor schedules or commercial terms. EIA nuclear data, EIA-",
+    "url": "https://www.eia.gov/electricity/data/eia860m/"
+  },
+  {
+    "topic": "Coverage and product posture",
+    "note": "IAEA PRIS Global power-reactor specification and performance history; operating, constructing and decommissioning units Catalogue says continuous updates and authoritative national contacts; registered web application access; public export/API/license unknown Use for fleet and constructed-unit baseline, with the reporting frame named.",
+    "url": "https://nucleus.iaea.org/Pages/pris.aspx"
+  },
+  {
+    "topic": "Coverage and product posture",
+    "note": "IAEA ARIS Advanced reactor designs across sizes and development stages Significant-change updates; voluntary vendor input reviewed by IAEA; public export/API unknown Treat design traits as a separate entity from a site or deployment project.",
+    "url": "https://nucleus.iaea.org/Pages/aris.aspx"
+  },
+  {
+    "topic": "Coverage and product posture",
+    "note": "NEA SMR Digital Dashboard and methodology PDF Global SMR/MMR design or project assessments across six enabling conditions Official indexed page says edition 4.0, 2026-09-28; periodic developer submissions; 95 visible of 156 tracked; raw access unknown Progress is multidimensional; make each axis independently evidenced.",
+    "url": "https://www.oecdnea.org/jcms/pl_107879/nea-small-modular-reactor-digital-dashboard"
+  },
+  {
+    "topic": "Coverage and product posture",
+    "note": "NEA SMR Digital Dashboard and methodology PDF Global SMR/MMR design or project assessments across six enabling conditions Official indexed page says edition 4.0, 2026-09-28; periodic developer submissions; 95 visible of 156 tracked; raw access unknown Progress is multidimensional; make each axis independently evidenced.",
+    "url": "https://oecdnea.org/upload/docs/application/pdf/2025-09/web_-_smr_dashboard_-_third_edition.pdf"
+  },
+  {
+    "topic": "Coverage and product posture",
+    "note": "WNA Reactor Database and global dashboard Global reactor records and fleet aggregates Faceted search, recent grid/construction milestone lists; update cadence/export unknown Make search and concrete milestones first-class; label “operable” distinctly.",
+    "url": "https://world-nuclear.org/nuclear-reactor-database/"
+  },
+  {
+    "topic": "Coverage and product posture",
+    "note": "WNA Reactor Database and global dashboard Global reactor records and fleet aggregates Faceted search, recent grid/construction milestone lists; update cadence/export unknown Make search and concrete milestones first-class; label “operable” distinctly.",
+    "url": "https://world-nuclear.org/nuclear-reactor-database/summary"
+  },
+  {
+    "topic": "Coverage and product posture",
+    "note": "NIA U.S. Project Tracker U.S. early-mover projects; five progress indicators Host page promises monthly updates; Airtable embed, raw export unknown The closest public mission overlap; show the evidence chain behind each indicator.",
+    "url": "https://nuclearinnovationalliance.org/index.php/project_tracker"
+  },
+  {
+    "topic": "Coverage and product posture",
+    "note": "NIA Advanced Reactor Deployment Map Nearly 80 global demonstrations, approximate publisher count Interactive map described; embedded content/cadence/export unknown Map can orient users, but it must not imply precise geography or stage.",
+    "url": "https://nuclearinnovationalliance.org/advanced-reactor-deployment-map"
+  },
+  {
+    "topic": "Coverage and product posture",
+    "note": "WNISR DataViz definitions Commercial grid-power reactors after construction has started, historically Baseline updated to 2026-01-01; later updates as needed; export unknown A disciplined construction-start threshold avoids counting projections as buildout.",
+    "url": "https://www.worldnuclearreport.org/Background-Information-and-Definitions"
+  },
+  {
+    "topic": "Coverage and product posture",
+    "note": "Yellowcake reactor tracker Mixed project and unit ladder: curated preconstruction instruments plus PRIS units under construction Public tables/timeline, visible CSV controls; update cadence/license unknown Dated instrument, issuing authority and next gate make a stage interpretable.",
+    "url": "https://www.yellowcakeanalytics.com/reactors"
+  },
+  {
+    "topic": "IAEA PRIS: the official power-reactor reference",
+    "note": "The IAEA PRIS catalogue describes specification data, milestone dates, energy production, losses, outages and operational events. It says records are confirmed with authoritative national contacts and updated continually. Its stated coverage is comprehensive within its reported power-reactor categories; that phrase matters. The catalogue does not present PRIS as an inventory of undeveloped advanced-reactor vendor ann",
+    "url": "https://pris-stats.iaea.org/"
+  },
+  {
+    "topic": "IAEA ARIS: design intelligence, not project execution",
+    "note": "The ARIS catalogue covers advanced design descriptions across reactor families and development stages, with technical reports on steam supply, safety, performance, fuel and waste. Vendor and designer information is reviewed by IAEA staff and experts, but submitted voluntarily; IAEA calls coverage selective. It says designs are updated when a significant change occurs. The catalogue also displays “Last Resource Update",
+    "url": "https://aris.iaea.org/"
+  },
+  {
+    "topic": "Unverified and deliberately excluded",
+    "note": "Potential direct competitors supplied during this research—GNEI New Nuclear Tracker, SMRMap U.S., DOE Watch, and Venture Atlas nuclear fission—were not opened within the 10-search/16-page research cap. They are follow-up leads, not evidence for this comparison.",
+    "url": "https://www.ventureatlas.org/industry/nuclear-fission"
+  }
+]
