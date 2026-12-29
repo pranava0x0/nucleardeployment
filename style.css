@@ -41,6 +41,8 @@ footer{margin-top:5rem;padding-block:1.5rem 3rem;color:var(--soft);font-size:.93
 .r-running span{background:var(--c1);color:#fff}.r-building span{background:var(--c2);color:#fff}.r-restarting span{background:var(--c3);color:#fff}.r-permitted span{background:var(--c4)}.r-review span{background:var(--c5)}
 .r-signed span{background:var(--card);border:2px solid var(--line)}.r-said span{border:1.5px dashed var(--dash)}
 .names{margin-top:.6rem;display:flex;flex-wrap:wrap;gap:0 1.1rem;font-size:.9375rem}.names button{min-height:2.75rem;display:inline-flex;align-items:center;gap:.4rem}.names b{font-weight:560;text-decoration:underline;text-decoration-color:var(--dash);text-underline-offset:.18em}.names button:hover b{text-decoration-color:currentColor}.names span{color:var(--soft);font-variant-numeric:tabular-nums}
+
+.names i{font-style:normal;display:none}@media(min-width:45rem){.names i{display:inline}}
 summary{cursor:pointer;min-height:2.75rem;display:flex;align-items:center;gap:.5rem;color:var(--soft);font-size:.9375rem}summary::before{content:"+";font-weight:700;color:var(--c2);width:.8rem}details[open]>summary::before{content:"\2212"}summary::-webkit-details-marker{display:none}
 .g-said .lab{position:sticky;top:0;z-index:3;padding-bottom:.6rem}
 @media(max-width:44.99rem){.g-said .lab{display:grid;grid-template-columns:1fr auto;align-items:baseline;border-bottom:1px solid var(--rule);margin-bottom:.6rem}.g-said .lab .num{font-size:1.75rem}.g-said .lab p:last-child{grid-column:1/-1}}
