@@ -95,7 +95,7 @@ i.first{background:var(--bg);border:2.5px solid var(--ink)}i.mid{width:.55rem!im
 /* one project or company */
 .file{max-width:50rem;padding-top:1rem}.back a{display:inline-flex;min-height:2.75rem;align-items:center;color:var(--soft)}
 .file h1{font-size:clamp(2.1rem,1.6rem + 2.4vw,3.4rem);font-weight:720;font-stretch:92%;letter-spacing:-.03em}.where{color:var(--soft);margin-top:.35rem}.state{display:flex;align-items:center;gap:.55rem;font-size:1.25rem;font-weight:650;margin-top:1rem}.sum{font-size:1.1875rem;margin-top:.75rem;max-width:42rem}
-.file section{margin-top:2.5rem}.file h2{font-size:1.375rem;font-weight:700;margin-bottom:.6rem}.file h3{font-size:1.0625rem;font-weight:680;margin-top:1.25rem}
+.file section{margin-top:2.5rem}.file h2{font-size:1.375rem;font-weight:700;margin-bottom:.6rem}.file h3{font-size:1.0625rem;font-weight:680;margin:1.25rem 0 .5rem}
 .ladder{display:grid;margin-top:1.5rem}.ladder li{position:relative;padding:.35rem 0 .35rem 1.75rem;color:var(--soft)}.ladder li::before{content:"";position:absolute;left:0;top:.72rem;width:.9rem;height:.9rem;border:2px dashed var(--dash)}.ladder .past::before,.ladder .here::before{background:var(--c2);border:2px solid var(--c2)}.ladder .past{color:var(--ink)}.ladder .here{color:var(--ink);font-weight:700}
 .facts{margin-top:1.5rem;display:grid;gap:.75rem 2rem}.facts dt{color:var(--soft);font-size:.9375rem}.facts dd{font-weight:560}
 .pair{display:grid;gap:0 2.5rem}.todo{background:var(--card);padding:1.1rem 1.25rem 1.25rem}.todo .kv{margin-top:.6rem}
