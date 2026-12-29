@@ -1,0 +1,103 @@
+# Deployment Core
+
+> Promised and built U.S. nuclear power, sorted by proof. Records through December 28, 2026. A tracked set, not a national count.
+
+Each megawatt sits on one rung, the strongest its evidence supports.
+
+- Finished: 2,234 MW. New reactors sending power to the grid since 2023.
+- Being built: 420 MW. A crew is on site, with an NRC permit or a Department of Energy authorization.
+- Being restarted: 2,250 MW. Closed plants under repair. The NRC still has to approve each return to service, or the plant still has to start.
+- Permitted, not started: 620 MW. The NRC has said yes to construction. Nobody has documented reactor work yet.
+- Asking permission: 5,380 MW. At least part of an application is in front of the NRC.
+- Signed: 2,989 MW. A signed, funded agreement for a named plant, with no application filed.
+- Only said: 42,040 MW. Memorandums, letters of intent, options and goals. Nobody has to build any of it.
+
+Of 18 target dates that can be compared, 15 moved later and 1 moved earlier.
+
+## Data
+
+- [capacity.json](https://pranava0x0.github.io/nucleardeployment/data/capacity.json): Every claim of power, its rung and its source
+- [projects.json](https://pranava0x0.github.io/nucleardeployment/data/projects.json): Projects, with the last documented step and the next one
+- [dates.json](https://pranava0x0.github.io/nucleardeployment/data/dates.json): Every target date, who gave it and when
+- [deals.json](https://pranava0x0.github.io/nucleardeployment/data/deals.json): Buyers, sellers and what kind of deal each one is
+- [events.json](https://pranava0x0.github.io/nucleardeployment/data/events.json): Dated events
+- [companies.json](https://pranava0x0.github.io/nucleardeployment/data/companies.json): Companies and their reactors
+- [money.json](https://pranava0x0.github.io/nucleardeployment/data/money.json): Funding, cash and company targets
+- [federal.json](https://pranava0x0.github.io/nucleardeployment/data/federal.json): Federal orders, programs, loans and deadlines
+- [fleet.json](https://pranava0x0.github.io/nucleardeployment/data/fleet.json): The national fleet, from EIA
+
+## Pages
+
+- [Deployment Core](https://pranava0x0.github.io/nucleardeployment/)
+- [Projects](https://pranava0x0.github.io/nucleardeployment/projects/)
+- [Dates](https://pranava0x0.github.io/nucleardeployment/dates/)
+- [Deals](https://pranava0x0.github.io/nucleardeployment/deals/)
+- [Method](https://pranava0x0.github.io/nucleardeployment/method/)
+- [Kemmerer 1](https://pranava0x0.github.io/nucleardeployment/projects/natrium-kemmerer/)
+- [Hermes 2](https://pranava0x0.github.io/nucleardeployment/projects/hermes-2/)
+- [Long Mott](https://pranava0x0.github.io/nucleardeployment/projects/long-mott-xe-100/)
+- [Project Pele](https://pranava0x0.github.io/nucleardeployment/projects/project-pele/)
+- [Kaleidos](https://pranava0x0.github.io/nucleardeployment/projects/kaleidos-dome/)
+- [Ward 250](https://pranava0x0.github.io/nucleardeployment/projects/valar-ward-250/)
+- [Aalo-X](https://pranava0x0.github.io/nucleardeployment/projects/aalo-x-critical-assembly/)
+- [Mark-0 and Mark-1](https://pranava0x0.github.io/nucleardeployment/projects/antares-mark-0/)
+- [Groves](https://pranava0x0.github.io/nucleardeployment/projects/atomic-alchemy-groves/)
+- [Parsons borehole reactor](https://pranava0x0.github.io/nucleardeployment/projects/deep-fission-dbr/)
+- [PWR-5](https://pranava0x0.github.io/nucleardeployment/projects/last-energy-pwr-5/)
+- [Aurora](https://pranava0x0.github.io/nucleardeployment/projects/oklo-aurora-pilot/)
+- [Pluto](https://pranava0x0.github.io/nucleardeployment/projects/oklo-pluto-pilot/)
+- [MSR-1](https://pranava0x0.github.io/nucleardeployment/projects/natura-acu-pilot/)
+- [TETRA](https://pranava0x0.github.io/nucleardeployment/projects/terrestrial-tetra-1/)
+- [Unity](https://pranava0x0.github.io/nucleardeployment/projects/deployable-unity/)
+- [RELLIS campus](https://pranava0x0.github.io/nucleardeployment/projects/tamu-rellis-site/)
+- [Clinch River 1](https://pranava0x0.github.io/nucleardeployment/projects/clinch-river-bwrx-300/)
+- [Pioneer 1 & 2](https://pranava0x0.github.io/nucleardeployment/projects/palisades-pioneer-smr-300/)
+- [eVinci](https://pranava0x0.github.io/nucleardeployment/projects/evinci-dome/)
+- [KRONOS at Illinois](https://pranava0x0.github.io/nucleardeployment/projects/uiuc-kronos/)
+- [Belews Creek](https://pranava0x0.github.io/nucleardeployment/projects/belews-creek-esp/)
+- [New York site](https://pranava0x0.github.io/nucleardeployment/projects/constellation-new-york-smr-site/)
+- [Nebraska site](https://pranava0x0.github.io/nucleardeployment/projects/nppd-nebraska-smr-site/)
+- [Crane restart](https://pranava0x0.github.io/nucleardeployment/projects/crane-restart/)
+- [Molten Chloride Reactor Experiment](https://pranava0x0.github.io/nucleardeployment/projects/mcre-lotus/)
+- [Vogtle 3 & 4](https://pranava0x0.github.io/nucleardeployment/projects/vogtle-3-4/)
+- [Palisades restart](https://pranava0x0.github.io/nucleardeployment/projects/palisades-restart/)
+- [Duane Arnold restart](https://pranava0x0.github.io/nucleardeployment/projects/duane-arnold-restart/)
+- [Fermi America 1–4](https://pranava0x0.github.io/nucleardeployment/projects/fermi-america-matador/)
+- [Victoria 1](https://pranava0x0.github.io/nucleardeployment/projects/blue-energy-victoria/)
+- [Cascade](https://pranava0x0.github.io/nucleardeployment/projects/cascade-xe-100/)
+- [Beaver Valley Xe-100s](https://pranava0x0.github.io/nucleardeployment/projects/beaver-valley-xe-100/)
+- [V.C. Summer 2 & 3](https://pranava0x0.github.io/nucleardeployment/projects/vc-summer-2-3/)
+- [Hermes](https://pranava0x0.github.io/nucleardeployment/projects/kairos-hermes/)
+- [Carbon Free Power Project](https://pranava0x0.github.io/nucleardeployment/projects/cfpp-nuscale/)
+- [TerraPower](https://pranava0x0.github.io/nucleardeployment/companies/terrapower/)
+- [Kairos Power](https://pranava0x0.github.io/nucleardeployment/companies/kairos-power/)
+- [X-energy](https://pranava0x0.github.io/nucleardeployment/companies/x-energy/)
+- [BWXT](https://pranava0x0.github.io/nucleardeployment/companies/bwxt/)
+- [Radiant Industries](https://pranava0x0.github.io/nucleardeployment/companies/radiant-industries/)
+- [Valar Atomics](https://pranava0x0.github.io/nucleardeployment/companies/valar-atomics/)
+- [Aalo Atomics](https://pranava0x0.github.io/nucleardeployment/companies/aalo-atomics/)
+- [Antares Nuclear](https://pranava0x0.github.io/nucleardeployment/companies/antares-nuclear/)
+- [Atomic Alchemy](https://pranava0x0.github.io/nucleardeployment/companies/atomic-alchemy/)
+- [Deep Fission](https://pranava0x0.github.io/nucleardeployment/companies/deep-fission/)
+- [Last Energy](https://pranava0x0.github.io/nucleardeployment/companies/last-energy/)
+- [Oklo](https://pranava0x0.github.io/nucleardeployment/companies/oklo/)
+- [Natura Resources](https://pranava0x0.github.io/nucleardeployment/companies/natura-resources/)
+- [Terrestrial Energy](https://pranava0x0.github.io/nucleardeployment/companies/terrestrial-energy/)
+- [Deployable Energy](https://pranava0x0.github.io/nucleardeployment/companies/deployable-energy/)
+- [Texas A&M University System](https://pranava0x0.github.io/nucleardeployment/companies/texas-am-system/)
+- [Tennessee Valley Authority](https://pranava0x0.github.io/nucleardeployment/companies/tva/)
+- [Holtec International](https://pranava0x0.github.io/nucleardeployment/companies/holtec/)
+- [Westinghouse](https://pranava0x0.github.io/nucleardeployment/companies/westinghouse/)
+- [NANO Nuclear Energy](https://pranava0x0.github.io/nucleardeployment/companies/nano-nuclear/)
+- [Duke Energy](https://pranava0x0.github.io/nucleardeployment/companies/duke-energy/)
+- [Constellation Energy](https://pranava0x0.github.io/nucleardeployment/companies/constellation/)
+- [Nebraska Public Power District](https://pranava0x0.github.io/nucleardeployment/companies/nppd/)
+- [Georgia Power](https://pranava0x0.github.io/nucleardeployment/companies/georgia-power/)
+- [NuScale Power](https://pranava0x0.github.io/nucleardeployment/companies/nuscale/)
+- [GE Vernova Hitachi](https://pranava0x0.github.io/nucleardeployment/companies/gev-hitachi/)
+- [NextEra Energy](https://pranava0x0.github.io/nucleardeployment/companies/nextera/)
+- [Vistra](https://pranava0x0.github.io/nucleardeployment/companies/vistra/)
+- [Fermi America](https://pranava0x0.github.io/nucleardeployment/companies/fermi-america/)
+- [Blue Energy](https://pranava0x0.github.io/nucleardeployment/companies/blue-energy/)
+- [Brookfield](https://pranava0x0.github.io/nucleardeployment/companies/brookfield/)
+- [Elementl Power](https://pranava0x0.github.io/nucleardeployment/companies/elementl/)

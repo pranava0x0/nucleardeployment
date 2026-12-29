@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Method | Deployment Core</title>
+<meta name="description" content="How each claim is sorted, what is left out of the totals, how a moved date is measured, and the data to download.">
+<link rel="canonical" href="https://pranava0x0.github.io/nucleardeployment/method/">
+<meta property="og:title" content="Method | Deployment Core">
+<meta property="og:description" content="How each claim is sorted, what is left out of the totals, how a moved date is measured, and the data to download.">
+<meta property="og:url" content="https://pranava0x0.github.io/nucleardeployment/method/">
+<meta property="og:image" content="https://pranava0x0.github.io/nucleardeployment/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f1f4f9">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Deployment Core: what changed" href="../feed.xml">
+<link rel="preload" href="../archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="mark" href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="10" height="10"/><path d="M14 2h8v8h-8zM2 14h8v8H2zM14 14h8v8h-8z"/></svg>Deployment Core</a>
+  <nav aria-label="Main"><a href="../projects/index.html">Projects</a><a href="../dates/index.html">Dates</a><a href="../deals/index.html">Deals</a><a href="../method/index.html" aria-current="page">Method</a></nav>
+</header>
+<main id="main">
+<article class="file"><h1>How this site decides what counts</h1>
+<p class="sum">One question decides everything here: what has to be true for this power to exist, and who says so?</p>
+<section><h2>The seven rungs</h2><p>Each megawatt sits on the strongest rung its evidence supports, and on only one.</p><dl class="defs"><div><dt><i class="b-running"></i>Finished</dt><dd>New reactors sending power to the grid since 2023.</dd></div><div><dt><i class="b-building"></i>Being built</dt><dd>A crew is on site, with an NRC permit or a Department of Energy authorization.</dd></div><div><dt><i class="b-restarting"></i>Being restarted</dt><dd>Closed plants under repair. The NRC still has to approve each return to service, or the plant still has to start.</dd></div><div><dt><i class="b-permitted"></i>Permitted, not started</dt><dd>The NRC has said yes to construction. Nobody has documented reactor work yet.</dd></div><div><dt><i class="b-review"></i>Asking permission</dt><dd>At least part of an application is in front of the NRC.</dd></div><div><dt><i class="b-signed"></i>Signed</dt><dd>A signed, funded agreement for a named plant, with no application filed.</dd></div><div><dt><i class="b-said"></i>Only said</dt><dd>Memorandums, letters of intent, options and goals. Nobody has to build any of it.</dd></div></dl></section>
+<section><h2>What is left out of the totals</h2><ul class="dots">
+<li>Test reactors count as zero. Going critical is not the same as making electricity.</li>
+<li>Reactors abroad are not counted.</li>
+<li>Overlapping claims are counted once. Cascade and Beaver Valley are taken off Amazon’s 5 GW goal, and Hermes 2 stays inside Google’s 500 MW.</li>
+<li>Hermes 2 is under construction but is not counted as being built, because its 50 MW design is larger than the one in its NRC permits.</li>
+<li>Some agreements give no size: Oklo at Eielson, BWRX-300s with Japan, Valar with NVIDIA, BWXT for Tata Chemicals, Aalo for Crusoe.</li>
+<li>Totals add plants with different rating methods. They are good for comparing sizes, not for grid planning.</li></ul></section>
+<section><h2>How a moved date is measured</h2><p>From the middle of the first window given to the middle of the latest one. “2028” means the middle of 2028. “Early 2030s” means 2030 to 2033. A later date that falls inside the first window does not count as a move.</p></section>
+<section><h2>Who is speaking</h2><p>Every source carries a label that says who published it.</p><ul class="dots"><li>Regulator or official filing</li><li>Government</li><li>Institution</li><li>Company statement</li><li>Press</li></ul><p>A company statement is good evidence of what the company promised. It is weak evidence that the thing happened.</p></section>
+<section><h2>Two regulators</h2><p>The Nuclear Regulatory Commission licenses commercial plants, with one permit to build and another to operate. The Department of Energy can authorize test reactors under its own rules. A DOE authorization does not let a plant sell power commercially.</p></section>
+<section><h2>What this site does not know</h2><p>It is a tracked set of 36 projects, not a national count. An empty field means that no source was found, not that nothing happened. Records run through December 28, 2026.</p></section>
+<section id="data"><h2>Take the data</h2><p>The site is built from these files. Reuse them with a link back.</p><ul class="files"><li><p>Every claim of power, its rung and its source</p><p><a href="../data/capacity.json">JSON</a> <a href="../data/capacity.csv">CSV</a></p></li><li><p>Projects, with the last documented step and the next one</p><p><a href="../data/projects.json">JSON</a> <a href="../data/projects.csv">CSV</a></p></li><li><p>Every target date, who gave it and when</p><p><a href="../data/dates.json">JSON</a> <a href="../data/dates.csv">CSV</a></p></li><li><p>Buyers, sellers and what kind of deal each one is</p><p><a href="../data/deals.json">JSON</a> <a href="../data/deals.csv">CSV</a></p></li><li><p>Dated events</p><p><a href="../data/events.json">JSON</a> <a href="../data/events.csv">CSV</a></p></li><li><p>Companies and their reactors</p><p><a href="../data/companies.json">JSON</a></p></li><li><p>Funding, cash and company targets</p><p><a href="../data/money.json">JSON</a></p></li><li><p>Federal orders, programs, loans and deadlines</p><p><a href="../data/federal.json">JSON</a></p></li><li><p>The national fleet, from EIA</p><p><a href="../data/fleet.json">JSON</a></p></li></ul><h3>Reference records behind earlier versions</h3><ul class="files"><li><p>What reactors have cost and are modeled to cost</p><p><a href="../data/library/costs.json">JSON</a></p></li><li><p>How reactors get paid for, insured and sited</p><p><a href="../data/library/financing.json">JSON</a></p></li><li><p>A wider buyer list, including states and other countries</p><p><a href="../data/library/buyers.json">JSON</a></p></li><li><p>Reactor families and what has run in each</p><p><a href="../data/library/reactor-families.json">JSON</a></p></li></ul></section>
+</article>
+</main>
+<footer>
+  <p>Records through December 28, 2026, from 209 sources. This is a tracked set, not a full national count.</p>
+  <p><a href="../method/index.html#data">Download the data</a> <a href="../feed.xml">RSS</a> <a href="https://github.com/pranava0x0/nucleardeployment/issues">Send a correction</a> <a href="https://github.com/pranava0x0/nucleardeployment">Built by pranava0x0 on GitHub</a></p>
+</footer>
+</body>
+</html>

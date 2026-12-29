@@ -1,0 +1,1013 @@
+[
+  {
+    "slug": "natrium-kemmerer",
+    "name": "Kemmerer 1",
+    "company": "terrapower",
+    "developer": "TerraPower",
+    "place": "Kemmerer, Wyoming",
+    "track": "power",
+    "status": "building",
+    "size": "345 MW, plus molten-salt storage",
+    "technology": "Sodium-cooled fast reactor",
+    "generation": "Gen IV",
+    "statusLine": "Being built with an NRC construction permit",
+    "summary": "The first Natrium reactor, beside a coal plant that is due to retire. The salt tank lets it deliver up to 500 MW for a few hours.",
+    "latest": "TerraPower announced the start of nuclear construction, seven weeks after the NRC issued the construction permit.",
+    "latestDate": "2026-04-23",
+    "next": "Win a separate NRC operating license before loading fuel.",
+    "nextOwner": "TerraPower and NRC",
+    "blocker": "Its fuel, high-assay low-enriched uranium, is not yet made at scale in the United States.",
+    "programs": [
+      "ARDP demonstration"
+    ],
+    "source": "https://www.nrc.gov/reactors/new-reactors/advanced/who-were-working-with/past-license-activities/terrapower",
+    "sourceLabel": "NRC application record",
+    "more": [
+      {
+        "url": "https://www.terrapower.com/TerraPower-Commences-Construction-on-Americas-First-Utility-Scale-Advanced-Nuclear-Power-Plant",
+        "label": "TerraPower construction announcement"
+      }
+    ]
+  },
+  {
+    "slug": "hermes-2",
+    "name": "Hermes 2",
+    "company": "kairos-power",
+    "developer": "Kairos Power",
+    "place": "Oak Ridge, Tennessee",
+    "track": "power",
+    "status": "building",
+    "size": "50 MW, as Kairos now describes it",
+    "technology": "Fluoride salt-cooled high-temperature reactor",
+    "generation": "Gen IV",
+    "statusLine": "Ground broken; the bigger design is not yet squared with its permits",
+    "summary": "A small power plant for the TVA grid. TVA buys the electricity and Google takes the clean-energy credit.",
+    "latest": "Kairos broke ground on a single 50 MW reactor. The NRC permits issued in 2024 describe two smaller 35 MW-thermal test reactors.",
+    "latestDate": "2026-04-17",
+    "next": "Show the NRC basis for the changed design, then finish the build and win permission to operate.",
+    "nextOwner": "Kairos Power and NRC",
+    "blocker": "The regulatory record for the 50 MW design. This site does not count it as being built until that is settled.",
+    "programs": [
+      "ARDP risk reduction"
+    ],
+    "source": "https://www.nrc.gov/reactors/non-power/new-facility-licensing/hermes2-kairos",
+    "sourceLabel": "NRC Hermes 2 permit record",
+    "more": [
+      {
+        "url": "https://www.kairospower.com/updates/kairos-power-breaks-ground-on-hermes-2-demonstration-plant",
+        "label": "Kairos April 2026 groundbreaking and proposed 50 MWe plant"
+      }
+    ]
+  },
+  {
+    "slug": "long-mott-xe-100",
+    "name": "Long Mott",
+    "company": "x-energy",
+    "developer": "X-energy and Dow",
+    "place": "Calhoun County, Texas",
+    "track": "power",
+    "status": "permitted",
+    "size": "320 MW, four reactors, plus steam",
+    "technology": "High-temperature gas-cooled reactor",
+    "generation": "Gen IV",
+    "statusLine": "Permitted, not started",
+    "summary": "Four Xe-100 reactors that would supply power and steam to Dow’s Seadrift chemical plant.",
+    "latest": "The NRC issued the construction permit. Dow says that is not a commitment to build.",
+    "latestDate": "2026-11-09",
+    "next": "A Dow investment decision. A preliminary one could come in 2027.",
+    "nextOwner": "Dow and X-energy",
+    "blocker": "The investment decision, supply of TRISO fuel and a separate operating license.",
+    "programs": [
+      "ARDP demonstration"
+    ],
+    "source": "https://content.govdelivery.com/accounts/USNRC/bulletins/4323d99",
+    "sourceLabel": "NRC construction-permit announcement",
+    "more": [
+      {
+        "url": "https://www.powermag.com/landmark-nrc-construction-permit-ushers-in-next-phase-for-dows-xe-100-htgr-nuclear-project/",
+        "label": "POWER on Dow’s next decisions"
+      }
+    ]
+  },
+  {
+    "slug": "project-pele",
+    "name": "Project Pele",
+    "company": "bwxt",
+    "developer": "BWXT for the Department of Defense",
+    "place": "Idaho National Laboratory",
+    "track": "test",
+    "status": "not-critical",
+    "size": "1.5 MW prototype",
+    "technology": "Transportable high-temperature gas reactor",
+    "generation": "Gen IV",
+    "statusLine": "Being assembled in Virginia",
+    "summary": "A reactor that ships in containers, built to power remote military sites.",
+    "latest": "BWXT has installed the core barrel and is assembling the reactor in Lynchburg.",
+    "latestDate": "2026-09-30",
+    "next": "Ship to Idaho National Laboratory, load fuel and run.",
+    "nextOwner": "BWXT and the Department of Defense",
+    "blocker": "Assembly, delivery and DOE safety approval.",
+    "programs": [
+      "Project Pele"
+    ],
+    "source": "https://www.energy.gov/ne/articles/department-defense-breaks-ground-project-pele-microreactor",
+    "sourceLabel": "DOE Project Pele update",
+    "more": [
+      {
+        "url": "https://axios.com/2026/09/30/bwxt-project-pele-lynchburg-nuclear-janus",
+        "label": "Axios on assembly at Lynchburg"
+      }
+    ]
+  },
+  {
+    "slug": "kaleidos-dome",
+    "name": "Kaleidos",
+    "company": "radiant-industries",
+    "developer": "Radiant Industries",
+    "place": "Idaho National Laboratory",
+    "track": "test",
+    "status": "critical",
+    "size": "About 1 MW commercial unit; test limited to 2.1 MW of heat",
+    "technology": "Gas-cooled microreactor",
+    "generation": "Gen IV",
+    "statusLine": "Critical, not yet at full power",
+    "summary": "A portable gas-cooled microreactor, tested inside the DOME building at Idaho National Laboratory.",
+    "latest": "DOE announced that Kaleidos reached criticality with a full load of fuel.",
+    "latestDate": "2026-12-16",
+    "next": "Climb to 1 MW of heat and hold for at least 150 hours.",
+    "nextOwner": "Radiant and DOE",
+    "blocker": "The present DOE approval stops at 2.1 MW of heat. The design needs 3.5 MW.",
+    "programs": [
+      "DOME",
+      "Reactor Pilot Program"
+    ],
+    "source": "https://www.energy.gov/node/4861947",
+    "sourceLabel": "DOE criticality announcement",
+    "more": [
+      {
+        "url": "https://www.powermag.com/radiants-kaleidos-microreactor-achieves-criticality-at-inls-dome-advancing-toward-full-power-demonstration/",
+        "label": "POWER on power limits and next tests"
+      },
+      {
+        "url": "https://radiantnuclear.com/news/radiant-expands-manufacturing",
+        "label": "Radiant manufacturing update"
+      },
+      {
+        "url": "https://www.energy.gov/sites/default/files/2026-04/NE_10CFR851_VariancePackage_Final_05JAN2026.pdf",
+        "label": "DOE pilot program record"
+      }
+    ]
+  },
+  {
+    "slug": "valar-ward-250",
+    "name": "Ward 250",
+    "company": "valar-atomics",
+    "developer": "Valar Atomics",
+    "place": "Emery County, Utah",
+    "track": "test",
+    "status": "critical",
+    "size": "100 kW of heat, continuous",
+    "technology": "Gas-cooled test reactor",
+    "generation": "Experimental / unclassified",
+    "statusLine": "Critical; cleared for research runs",
+    "summary": "A small test reactor in Utah, the first in DOE’s pilot program built outside a national laboratory.",
+    "latest": "Valar said DOE cleared the reactor for a 24-month research run inside its approved limits. This is not an NRC license.",
+    "latestDate": "2026-12-17",
+    "next": "Design and license a reactor large enough to sell power.",
+    "nextOwner": "Valar Atomics",
+    "blocker": "No site, date or license for a commercial unit has been published.",
+    "programs": [
+      "Reactor Pilot Program"
+    ],
+    "source": "https://www.energy.gov/articles/department-energy-celebrates-second-advanced-reactor-achieving-criticality",
+    "sourceLabel": "DOE criticality announcement",
+    "more": [
+      {
+        "url": "https://www.neimagazine.com/news/doe-clears-ward-250-research-operations/",
+        "label": "NEI on the DOE clearance"
+      }
+    ]
+  },
+  {
+    "slug": "aalo-x-critical-assembly",
+    "name": "Aalo-X",
+    "company": "aalo-atomics",
+    "developer": "Aalo Atomics",
+    "place": "Idaho National Laboratory",
+    "track": "test",
+    "status": "critical",
+    "size": "10 MW planned; the unit that ran makes no power",
+    "technology": "Sodium-cooled reactor",
+    "generation": "Gen IV",
+    "statusLine": "A zero-power version has been critical",
+    "summary": "Aalo’s first reactor at Idaho National Laboratory. DOE’s July milestone was met by a separate zero-power unit.",
+    "latest": "The zero-power unit is in temporary layup, and Aalo now expects the power reactor to start in 2027 or 2028.",
+    "latestDate": "2026-12-23",
+    "next": "Build, fuel and start the 10 MW reactor.",
+    "nextOwner": "Aalo Atomics, DOE, and NRC",
+    "blocker": "Construction, fuel and startup approval for the real plant.",
+    "programs": [
+      "Reactor Pilot Program"
+    ],
+    "source": "https://www.energy.gov/articles/department-energy-celebrates-fourth-criticality-ahead-july-4th-goal",
+    "sourceLabel": "DOE fourth-criticality announcement",
+    "more": [
+      {
+        "url": "https://www.ans.org/news/2026-12-23/article-8696/status-check-where-are-the-rpp-reactors-today/",
+        "label": "ANS status check on the pilot reactors"
+      }
+    ]
+  },
+  {
+    "slug": "antares-mark-0",
+    "name": "Mark-0 and Mark-1",
+    "company": "antares-nuclear",
+    "developer": "Antares Nuclear",
+    "place": "Idaho National Laboratory",
+    "track": "test",
+    "status": "critical",
+    "size": "Mark-0 made no power; Mark-1 is planned at full electrical power",
+    "technology": "Heat-pipe microreactor",
+    "generation": "Gen IV",
+    "statusLine": "Mark-0 critical; Mark-1 is next",
+    "summary": "Antares is working up to a 0.3 MW reactor for military bases. Mark-0 was the first reactor in DOE’s pilot program to go critical.",
+    "latest": "Mark-0 is being rebuilt as a non-nuclear test stand while Antares prepares Mark-1.",
+    "latestDate": "2026-12-23",
+    "next": "Run Mark-1 at full electrical power for six months.",
+    "nextOwner": "Antares and DOE",
+    "blocker": "DOE approval to operate, and fuel.",
+    "programs": [
+      "Reactor Pilot Program"
+    ],
+    "source": "https://www.energy.gov/articles/department-energy-celebrates-first-advanced-reactor-criticality",
+    "sourceLabel": "DOE criticality announcement",
+    "more": [
+      {
+        "url": "https://www.ans.org/news/2026-12-23/article-8696/status-check-where-are-the-rpp-reactors-today/",
+        "label": "ANS status check on the pilot reactors"
+      },
+      {
+        "url": "https://www.powermag.com/antares-secures-bwxt-fuel-agreement-advances-doe-review-for-electricity-producing-mark-1/",
+        "label": "POWER on Mark-1"
+      }
+    ]
+  },
+  {
+    "slug": "atomic-alchemy-groves",
+    "name": "Groves",
+    "company": "atomic-alchemy",
+    "developer": "Oklo and its Atomic Alchemy unit",
+    "place": "Caldwell County, Texas",
+    "track": "test",
+    "status": "critical",
+    "size": "Up to 100 watts; no electricity",
+    "technology": "Isotope test reactor",
+    "generation": "Experimental / unclassified",
+    "statusLine": "Critical in August 2026",
+    "summary": "A tiny test reactor in Texas, a step toward making medical isotopes.",
+    "latest": "Groves reached criticality, about a month after DOE’s July 4 goal.",
+    "latestDate": "2026-08-06",
+    "next": "Oklo is moving to a second unit, Groves-2.",
+    "nextOwner": "Oklo / Atomic Alchemy and DOE",
+    "blocker": "Approvals for a commercial isotope plant.",
+    "programs": [
+      "Reactor Pilot Program"
+    ],
+    "source": "https://oklo.com/newsroom/oklos-groves-reactor-achieves-first-criticality-in-under-a-year",
+    "sourceLabel": "Oklo Groves criticality announcement",
+    "more": []
+  },
+  {
+    "slug": "deep-fission-dbr",
+    "name": "Parsons borehole reactor",
+    "company": "deep-fission",
+    "developer": "Deep Fission",
+    "place": "Parsons, Kansas",
+    "track": "test",
+    "status": "not-critical",
+    "size": "Up to 15 MW per reactor",
+    "technology": "Pressurized-water reactor in a deep borehole",
+    "generation": "Experimental / unclassified",
+    "statusLine": "Testing without fuel",
+    "summary": "A reactor meant to run a mile underground, with the water above it supplying the pressure.",
+    "latest": "A local radio report said nuclear material is not expected on site until 2027 or 2028.",
+    "latestDate": "2026-12-08",
+    "next": "Clear the remaining DOE approvals and bring fuel to the site.",
+    "nextOwner": "Deep Fission and DOE",
+    "blocker": "DOE approval, fuel and proof that the drilling method works.",
+    "programs": [
+      "Reactor Pilot Program"
+    ],
+    "source": "https://www.energy.gov/sites/default/files/2026-04/NE_10CFR851_VariancePackage_Final_05JAN2026.pdf",
+    "sourceLabel": "DOE contractor variance package",
+    "more": [
+      {
+        "url": "https://www.kcur.org/2026-07-23/the-one-mile-underground-kansas-reactor-didnt-meet-a-july-4-goal-but-is-still-on-track",
+        "label": "KCUR on the missed July date"
+      },
+      {
+        "url": "https://www.autonocion.com/us/underground-nuclear-reactor-kansas-storefront-fuel-2028/",
+        "label": "Autonocion, relaying KMUW"
+      }
+    ]
+  },
+  {
+    "slug": "last-energy-pwr-5",
+    "name": "PWR-5",
+    "company": "last-energy",
+    "developer": "Last Energy",
+    "place": "Texas A&M RELLIS Campus, Texas",
+    "track": "test",
+    "status": "not-critical",
+    "size": "5 MW pilot",
+    "technology": "Small pressurized-water reactor",
+    "generation": "Gen III+",
+    "statusLine": "Safety case approved; not started",
+    "summary": "A small pressurized-water reactor on Texas A&M’s RELLIS campus.",
+    "latest": "DOE approved the final safety analysis.",
+    "latestDate": "2026-10-07",
+    "next": "Pass DOE’s readiness review and get startup authorization.",
+    "nextOwner": "Last Energy and DOE",
+    "blocker": "The readiness review.",
+    "programs": [
+      "Reactor Pilot Program"
+    ],
+    "source": "https://www.lastenergy.com/news-press/last-energy-receives-doe-approval-of-pilot-reactor-documented-safety-analysis",
+    "sourceLabel": "Last Energy safety-analysis announcement",
+    "more": []
+  },
+  {
+    "slug": "oklo-aurora-pilot",
+    "name": "Aurora",
+    "company": "oklo",
+    "developer": "Oklo",
+    "place": "Idaho National Laboratory",
+    "track": "power",
+    "status": "building",
+    "size": "75 MW",
+    "technology": "Sodium-cooled fast reactor",
+    "generation": "Gen IV",
+    "statusLine": "Being built under DOE authorization",
+    "summary": "Oklo’s first power plant, at Idaho National Laboratory. It is going ahead under DOE rather than an NRC license.",
+    "latest": "Oklo reported that excavation for the reactor area is complete and the first safety-related steel is going in.",
+    "latestDate": "2026-11-06",
+    "next": "Final DOE safety analysis, readiness review and startup authorization.",
+    "nextOwner": "Oklo and DOE",
+    "blocker": "DOE approvals, fuel, and a separate NRC license for commercial sales.",
+    "programs": [
+      "Reactor Pilot Program"
+    ],
+    "source": "https://oklo.com/newsroom/news-details/2025/Oklo-Breaks-Ground-on-First-Aurora-Powerhouse/default.aspx",
+    "sourceLabel": "Oklo groundbreaking release",
+    "more": [
+      {
+        "url": "https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with/pre-application-activities/oklo-aurora-powerhouse",
+        "label": "NRC current pre-application status"
+      },
+      {
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/oklo-oklo-q3-2026-earnings-call-transcript/",
+        "label": "Oklo Q3 2026 earnings call"
+      }
+    ]
+  },
+  {
+    "slug": "oklo-pluto-pilot",
+    "name": "Pluto",
+    "company": "oklo",
+    "developer": "Oklo",
+    "place": "Savannah River Site, South Carolina",
+    "track": "test",
+    "status": "not-critical",
+    "size": "Not published",
+    "technology": "Fast test reactor",
+    "generation": "Gen IV",
+    "statusLine": "Planned",
+    "summary": "A plutonium-fueled test reactor planned beside Oklo’s fuel plant in South Carolina.",
+    "latest": "DOE listed Pluto and its site in a pilot-program record.",
+    "latestDate": "2026-01",
+    "next": "DOE safety approval.",
+    "nextOwner": "Oklo and DOE Idaho Operations",
+    "blocker": "No target date has been published.",
+    "programs": [
+      "Reactor Pilot Program"
+    ],
+    "source": "https://www.energy.gov/sites/default/files/2026-04/NE_10CFR851_VariancePackage_Final_05JAN2026.pdf",
+    "sourceLabel": "DOE contractor variance package",
+    "more": []
+  },
+  {
+    "slug": "natura-acu-pilot",
+    "name": "MSR-1",
+    "company": "natura-resources",
+    "developer": "Natura Resources and Abilene Christian University",
+    "place": "Abilene, Texas",
+    "track": "test",
+    "status": "not-critical",
+    "size": "1 MW of heat; no electricity",
+    "technology": "Molten-salt research reactor",
+    "generation": "Gen IV",
+    "statusLine": "In DOE safety review",
+    "summary": "A university research reactor that dissolves its fuel in molten salt.",
+    "latest": "DOE approved the safety design agreement.",
+    "latestDate": "2026-07",
+    "next": "Preliminary and final safety analyses.",
+    "nextOwner": "Natura and DOE",
+    "blocker": "Two more DOE safety approvals, and fuel salt.",
+    "programs": [
+      "Reactor Pilot Program"
+    ],
+    "source": "https://www.energy.gov/sites/default/files/2026-04/NE_10CFR851_VariancePackage_Final_05JAN2026.pdf",
+    "sourceLabel": "DOE contractor variance package",
+    "more": [
+      {
+        "url": "https://fortune.com/2026/07/04/texas-oilman-transformed-organic-farming-leading-advanced-nuclear/",
+        "label": "Fortune on the new date"
+      }
+    ]
+  },
+  {
+    "slug": "terrestrial-tetra-1",
+    "name": "TETRA",
+    "company": "terrestrial-energy",
+    "developer": "Terrestrial Energy",
+    "place": "Texas A&M RELLIS Campus, Texas",
+    "track": "test",
+    "status": "not-critical",
+    "size": "Not published",
+    "technology": "Molten-salt test reactor",
+    "generation": "Gen IV",
+    "statusLine": "Agreement signed with DOE",
+    "summary": "A pilot of Terrestrial Energy’s molten-salt reactor on Texas A&M’s RELLIS campus.",
+    "latest": "Terrestrial signed its DOE pilot agreement.",
+    "latestDate": "2026-01",
+    "next": "DOE safety approval.",
+    "nextOwner": "Terrestrial Energy and DOE",
+    "blocker": "Safety approvals and fuel salt. The company has published no date of its own.",
+    "programs": [
+      "Reactor Pilot Program"
+    ],
+    "source": "https://www.energy.gov/sites/default/files/2026-04/NE_10CFR851_VariancePackage_Final_05JAN2026.pdf",
+    "sourceLabel": "DOE contractor variance package",
+    "more": [
+      {
+        "url": "https://ir.terrestrialenergy.com/news-releases/news-release-details/terrestrial-energy-executes-doe-agreement-project-tetra-under",
+        "label": "Terrestrial Energy agreement release"
+      }
+    ]
+  },
+  {
+    "slug": "deployable-unity",
+    "name": "Unity",
+    "company": "deployable-energy",
+    "developer": "Deployable Energy",
+    "place": "Idaho National Laboratory",
+    "track": "test",
+    "status": "critical",
+    "size": "About 1 MW commercial unit; the test made no power",
+    "technology": "Microreactor",
+    "generation": "Experimental / unclassified",
+    "statusLine": "Critical in June 2026",
+    "summary": "A zero-power test at Idaho National Laboratory, and the third reactor to meet DOE’s July 4 goal.",
+    "latest": "Unity reached criticality late on June 30, 2026.",
+    "latestDate": "2026-06-30",
+    "next": "A full-power run in DOME, after Radiant.",
+    "nextOwner": "Deployable Energy and DOE",
+    "blocker": "No date has been set for its turn in DOME.",
+    "programs": [
+      "Nuclear Energy Launch Pad"
+    ],
+    "source": "https://www.energy.gov/articles/us-department-energy-meets-president-trumps-goal-delivers-third-advanced-reactor",
+    "sourceLabel": "DOE third-criticality announcement",
+    "more": [
+      {
+        "url": "https://www.ans.org/news/article-8455/deployable-energy-next-in-line-for-testing-in-nrics-dome/",
+        "label": "ANS on the DOME queue"
+      }
+    ]
+  },
+  {
+    "slug": "tamu-rellis-site",
+    "name": "RELLIS campus",
+    "company": "texas-am-system",
+    "developer": "Texas A&M University System",
+    "place": "Bryan, Texas",
+    "track": "site",
+    "status": "said",
+    "size": "Site for 10 to 1,000 MW",
+    "technology": "No design chosen",
+    "generation": "Experimental / unclassified",
+    "statusLine": "Talking to the NRC",
+    "summary": "Texas A&M wants one approved site that several reactor companies could use.",
+    "latest": "The NRC lists early talks on a site permit.",
+    "latestDate": "2026-02",
+    "next": "File the site permit application.",
+    "nextOwner": "Texas A&M University System and NRC",
+    "blocker": "No application date has been published.",
+    "programs": [
+      "NRC pre-application"
+    ],
+    "source": "https://www.nrc.gov/reactors/new-reactors/advanced/who-were-working-with/pre-application-activities/texas-am-system",
+    "sourceLabel": "NRC pre-application record",
+    "more": []
+  },
+  {
+    "slug": "clinch-river-bwrx-300",
+    "name": "Clinch River 1",
+    "company": "tva",
+    "developer": "Tennessee Valley Authority",
+    "place": "Oak Ridge, Tennessee",
+    "track": "power",
+    "status": "permitted",
+    "size": "300 MW",
+    "technology": "BWRX-300 boiling-water reactor",
+    "generation": "Gen III+",
+    "statusLine": "Permitted, not started",
+    "summary": "Would be the first BWRX-300 in the United States, on a site TVA has prepared for years.",
+    "latest": "The NRC issued construction permit CPAR-2.",
+    "latestDate": "2026-09-28",
+    "next": "Start reactor construction, then win a separate operating license.",
+    "nextOwner": "TVA and NRC",
+    "blocker": "A documented start of reactor construction, financing and the operating license.",
+    "programs": [
+      "Gen III+ SMR Pathway",
+      "NRC construction-permit review"
+    ],
+    "source": "https://www.govinfo.gov/content/pkg/FR-2026-10-05/html/2026-20345.htm",
+    "sourceLabel": "NRC permit issuance in the Federal Register",
+    "more": []
+  },
+  {
+    "slug": "palisades-pioneer-smr-300",
+    "name": "Pioneer 1 & 2",
+    "company": "holtec",
+    "developer": "Holtec",
+    "place": "Covert, Michigan",
+    "track": "power",
+    "status": "review",
+    "size": "680 MW, two reactors",
+    "technology": "SMR-300 pressurized-water reactor",
+    "generation": "Gen III+",
+    "statusLine": "Under NRC review",
+    "summary": "Two new reactors beside the Palisades plant that Holtec is trying to restart.",
+    "latest": "The NRC published receipt of the second part of the permit application. It is still checking whether to accept it.",
+    "latestDate": "2026-12-01",
+    "next": "An NRC decision on early site work. The reviews behind it are due by March 31, 2027.",
+    "nextOwner": "NRC and Holtec",
+    "blocker": "The permit, financing and a buyer for the power.",
+    "programs": [
+      "Gen III+ SMR Pathway",
+      "NRC construction-permit review"
+    ],
+    "source": "https://www.nrc.gov/reactors/new-reactors/advanced/who-were-working-with/applicant-projects/pioneer",
+    "sourceLabel": "NRC Pioneer application record",
+    "more": [
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-01/pdf/2026-24350.pdf",
+        "label": "Federal Register notice of part two"
+      }
+    ]
+  },
+  {
+    "slug": "evinci-dome",
+    "name": "eVinci",
+    "company": "westinghouse",
+    "developer": "Westinghouse",
+    "place": "Idaho National Laboratory",
+    "track": "test",
+    "status": "not-critical",
+    "size": "5 MW commercial unit",
+    "technology": "Heat-pipe microreactor",
+    "generation": "Experimental / unclassified",
+    "statusLine": "Lost its 2027 test slot",
+    "summary": "Westinghouse’s microreactor, first chosen to run in DOME in 2027.",
+    "latest": "The laboratory said Westinghouse had given up its 2027 slot, which went to Deployable Energy. A zero-power version ran in Nevada in September 2026.",
+    "latestDate": "2026-10-02",
+    "next": "Compete for a later slot in DOME.",
+    "nextOwner": "Westinghouse",
+    "blocker": "No new test date has been published.",
+    "programs": [
+      "DOME"
+    ],
+    "source": "https://www.energy.gov/ne/articles/energy-department-announces-first-microreactor-experiments-dome-test-bed",
+    "sourceLabel": "DOE DOME selection",
+    "more": [
+      {
+        "url": "https://www.ans.org/news/article-8455/deployable-energy-next-in-line-for-testing-in-nrics-dome/",
+        "label": "ANS on the DOME queue"
+      }
+    ]
+  },
+  {
+    "slug": "uiuc-kronos",
+    "name": "KRONOS at Illinois",
+    "company": "nano-nuclear",
+    "developer": "NANO Nuclear and the University of Illinois",
+    "place": "Champaign County, Illinois",
+    "track": "test",
+    "status": "not-critical",
+    "size": "Research reactor, up to 45 MW of heat",
+    "technology": "Gas-cooled research reactor",
+    "generation": "Experimental / unclassified",
+    "statusLine": "Under NRC review",
+    "summary": "A campus research reactor based on NANO Nuclear’s KRONOS design.",
+    "latest": "The NRC finished its draft safety evaluation about two months early.",
+    "latestDate": "2026-12-18",
+    "next": "The final safety evaluation, now due in May 2027, then a permit decision.",
+    "nextOwner": "NRC",
+    "blocker": "The construction permit.",
+    "programs": [
+      "NRC research-reactor licensing"
+    ],
+    "source": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/university-of-illinois-urbana-champaign-kronos-micro-modular-reactor-kronos-mmr",
+    "sourceLabel": "NRC KRONOS application record",
+    "more": []
+  },
+  {
+    "slug": "belews-creek-esp",
+    "name": "Belews Creek",
+    "company": "duke-energy",
+    "developer": "Duke Energy",
+    "place": "Stokes County, North Carolina",
+    "track": "site",
+    "status": "review",
+    "size": "No reactor chosen",
+    "technology": "No design chosen",
+    "generation": "Experimental / unclassified",
+    "statusLine": "Site permit under NRC review",
+    "summary": "Duke Energy wants pre-approval for a new reactor at a coal plant site in North Carolina.",
+    "latest": "The NRC accepted the site permit application for full review.",
+    "latestDate": "2026-02",
+    "next": "Final NRC safety and environmental reviews, due in February and March 2027.",
+    "nextOwner": "NRC",
+    "blocker": "The site permit, then a choice of reactor.",
+    "programs": [
+      "NRC early site permit"
+    ],
+    "source": "https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with/advanced-reactor-application-projects/dukeenergy",
+    "sourceLabel": "NRC Belews Creek application record",
+    "more": []
+  },
+  {
+    "slug": "constellation-new-york-smr-site",
+    "name": "New York site",
+    "company": "constellation",
+    "developer": "Constellation",
+    "place": "New York, site not public",
+    "track": "site",
+    "status": "said",
+    "size": "No reactor chosen",
+    "technology": "No design chosen",
+    "generation": "Gen III+",
+    "statusLine": "Federal study money awarded",
+    "summary": "A DOE-supported search for a place to put a new reactor in New York.",
+    "latest": "DOE chose Constellation for a $17.26 million cost-shared award.",
+    "latestDate": "2026-05",
+    "next": "Name a site and apply for a site permit.",
+    "nextOwner": "Constellation",
+    "blocker": "No site has been named.",
+    "programs": [
+      "Gen III+ SMR Pathway"
+    ],
+    "source": "https://www.energy.gov/articles/energy-department-awards-94-million-american-companies-help-expedite-deployments-small",
+    "sourceLabel": "DOE Gen III+ SMR award selection",
+    "more": []
+  },
+  {
+    "slug": "nppd-nebraska-smr-site",
+    "name": "Nebraska site",
+    "company": "nppd",
+    "developer": "Nebraska Public Power District",
+    "place": "Nebraska, site not chosen",
+    "track": "site",
+    "status": "said",
+    "size": "No reactor chosen",
+    "technology": "No design chosen",
+    "generation": "Gen III+",
+    "statusLine": "Four candidate towns",
+    "summary": "The state’s public power district wants approval for a new reactor site.",
+    "latest": "DOE chose the district for a $27.86 million cost-shared award.",
+    "latestDate": "2026-05",
+    "next": "Choose a site and apply for a site permit.",
+    "nextOwner": "Nebraska Public Power District",
+    "blocker": "No final site has been named.",
+    "programs": [
+      "Gen III+ SMR Pathway"
+    ],
+    "source": "https://www.energy.gov/articles/energy-department-awards-94-million-american-companies-help-expedite-deployments-small",
+    "sourceLabel": "DOE Gen III+ SMR award selection",
+    "more": []
+  },
+  {
+    "slug": "crane-restart",
+    "name": "Crane restart",
+    "company": "constellation",
+    "developer": "Constellation",
+    "place": "Near Harrisburg, Pennsylvania",
+    "track": "power",
+    "status": "restarting",
+    "size": "835 MW",
+    "technology": "Existing pressurized-water reactor",
+    "generation": "Gen II",
+    "statusLine": "Being restored; NRC approvals pending",
+    "summary": "Three Mile Island Unit 1 closed in 2019. It is being restored to sell power to Microsoft.",
+    "latest": "The NRC and DOE finished the environmental review with a finding of no significant impact.",
+    "latestDate": "2026-09-28",
+    "next": "NRC approval of one exemption and three license amendments.",
+    "nextOwner": "NRC and Constellation",
+    "blocker": "NRC approvals, repairs and restart inspections.",
+    "programs": [
+      "DOE Energy Dominance Financing",
+      "NRC restart review"
+    ],
+    "source": "https://www.nrc.gov/info-finder/reactors/ccec",
+    "sourceLabel": "NRC Crane restart record",
+    "more": [
+      {
+        "url": "https://www.world-nuclear-news.org/articles/nrc-completes-environmental-review-of-crane-restart",
+        "label": "World Nuclear News on the environmental review"
+      }
+    ]
+  },
+  {
+    "slug": "mcre-lotus",
+    "name": "Molten Chloride Reactor Experiment",
+    "company": "terrapower",
+    "developer": "Southern Company / TerraPower / Idaho National Laboratory",
+    "place": "Idaho National Laboratory",
+    "track": "test",
+    "status": "not-critical",
+    "size": "No electricity",
+    "technology": "Fast molten-salt experiment",
+    "generation": "Gen IV",
+    "statusLine": "Making fuel",
+    "summary": "A six-month experiment to show how a salt-fueled fast reactor behaves.",
+    "latest": "The laboratory made the first of about 75 batches of fuel salt.",
+    "latestDate": "2025-12",
+    "next": "Finish the fuel and install the experiment.",
+    "nextOwner": "Idaho National Laboratory, Southern Company and TerraPower",
+    "blocker": "Fuel production.",
+    "programs": [
+      "MCRE",
+      "LOTUS"
+    ],
+    "source": "https://www.energy.gov/ne/articles/idaho-national-lab-creates-first-batch-fuel-worlds-first-fast-spectrum-molten-salt",
+    "sourceLabel": "DOE MCRE fuel milestone",
+    "more": []
+  },
+  {
+    "slug": "vogtle-3-4",
+    "name": "Vogtle 3 & 4",
+    "company": "georgia-power",
+    "developer": "Georgia Power and Southern Nuclear",
+    "place": "Waynesboro, Georgia",
+    "track": "power",
+    "status": "running",
+    "size": "2,234 MW, two reactors",
+    "technology": "AP1000 pressurized-water reactor",
+    "generation": "Gen III+",
+    "statusLine": "Running",
+    "summary": "The first two AP1000 reactors in the United States. They entered service about seven years after the first plan said.",
+    "latest": "Unit 4 entered commercial operation.",
+    "latestDate": "2024-04-29",
+    "next": "Nothing. Both units are selling power.",
+    "nextOwner": "",
+    "blocker": "",
+    "programs": [
+      "Commercial AP1000 deployment"
+    ],
+    "source": "https://www.georgiapower.com/news-hub/press-releases/vogtle-unit-4-enters-commercial-operation.html",
+    "sourceLabel": "Georgia Power commercial-operation record",
+    "more": []
+  },
+  {
+    "slug": "palisades-restart",
+    "name": "Palisades restart",
+    "company": "holtec",
+    "developer": "Holtec",
+    "place": "Covert, Michigan",
+    "track": "power",
+    "status": "restarting",
+    "size": "800 MW",
+    "technology": "Existing pressurized-water reactor",
+    "generation": "",
+    "statusLine": "Fuel loaded, shut down, no firm date",
+    "summary": "The plant closed in 2022 and is now loaded with fuel again. Two rural power cooperatives have signed for the output.",
+    "latest": "All 204 fuel assemblies are in the reactor, and the plant remains shut down.",
+    "latestDate": "2026-11-30",
+    "next": "Finish repairs and testing, then restart.",
+    "nextOwner": "Holtec",
+    "blocker": "Repairs. Holtec has given no firm restart date.",
+    "programs": [],
+    "source": "https://spectrumlocalnews.com/mi/michigan/news/2026/11/30/nuclear-power-plant-palisades-restart",
+    "sourceLabel": "Spectrum News report",
+    "more": [
+      {
+        "url": "https://www.enr.com/articles/64245-michigans-palisades-nuclear-plant-restart-date-is-still-unclear",
+        "label": "ENR on the unclear date"
+      },
+      {
+        "url": "https://www.energy.gov/edf/palisades",
+        "label": "DOE loan record"
+      }
+    ]
+  },
+  {
+    "slug": "duane-arnold-restart",
+    "name": "Duane Arnold restart",
+    "company": "nextera",
+    "developer": "NextEra Energy",
+    "place": "Palo, Iowa",
+    "track": "power",
+    "status": "restarting",
+    "size": "615 MW",
+    "technology": "Existing boiling-water reactor",
+    "generation": "",
+    "statusLine": "Being restored; NRC approvals pending",
+    "summary": "Iowa’s only nuclear plant. Google has signed for its power for 25 years.",
+    "latest": "The NRC finished the environmental review with a finding of no significant impact.",
+    "latestDate": "2026-12-09",
+    "next": "NRC approval of the remaining licensing requests.",
+    "nextOwner": "NRC and NextEra",
+    "blocker": "NRC approvals and plant repairs.",
+    "programs": [],
+    "source": "https://www.nrc.gov/info-finder/reactors/duan",
+    "sourceLabel": "NRC Duane Arnold record",
+    "more": [
+      {
+        "url": "https://newsroom.nexteraenergy.com/NextEra-Energy-and-Google-Announce-New-Collaboration-to-Accelerate-Nuclear-Energy-Deployment-in-the-U-S?l=12",
+        "label": "NextEra and Google announcement"
+      }
+    ]
+  },
+  {
+    "slug": "fermi-america-matador",
+    "name": "Fermi America 1–4",
+    "company": "fermi-america",
+    "developer": "Fermi America",
+    "place": "Near Amarillo, Texas",
+    "track": "power",
+    "status": "review",
+    "size": "About 4,400 MW, four reactors",
+    "technology": "AP1000 pressurized-water reactor",
+    "generation": "",
+    "statusLine": "License application partly filed",
+    "summary": "Four large reactors for a data-center campus beside the Pantex plant.",
+    "latest": "The NRC lists two of the three application parts as docketed.",
+    "latestDate": "2026-12-28",
+    "next": "File the last part, which the NRC expects by October 31, 2027.",
+    "nextOwner": "Fermi America and NRC",
+    "blocker": "A complete application, a license, financing and customers.",
+    "programs": [],
+    "source": "https://www.nrc.gov/facilities-safety/new-reactors/large-light-water-reactors/combined-license-applications-for-new-reactors/fermi-america-president-donald-j-trump-advanced-energy-and-intelligence-campus-units-1-4",
+    "sourceLabel": "NRC application record",
+    "more": [
+      {
+        "url": "https://www.powermag.com/nrc-accepts-cola-for-fermi-americas-behemoth-four-unit-ap1000-nuclear-plant-in-texas/",
+        "label": "POWER on the application"
+      }
+    ]
+  },
+  {
+    "slug": "blue-energy-victoria",
+    "name": "Victoria 1",
+    "company": "blue-energy",
+    "developer": "Blue Energy",
+    "place": "Port of Victoria, Texas",
+    "track": "power",
+    "status": "review",
+    "size": "About 300 MW",
+    "technology": "BWRX-300 boiling-water reactor",
+    "generation": "",
+    "statusLine": "Under NRC review",
+    "summary": "A single BWRX-300 on the Texas Gulf Coast, filed in stages.",
+    "latest": "The NRC published notice of the permit application and the request to start early site work.",
+    "latestDate": "2026-12-22",
+    "next": "An NRC decision on early site work.",
+    "nextOwner": "NRC and Blue Energy",
+    "blocker": "The rest of the application, and a permit.",
+    "programs": [],
+    "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-25980.pdf",
+    "sourceLabel": "Federal Register notice",
+    "more": []
+  },
+  {
+    "slug": "cascade-xe-100",
+    "name": "Cascade",
+    "company": "x-energy",
+    "developer": "Energy Northwest, X-energy and Amazon",
+    "place": "Near Richland, Washington",
+    "track": "power",
+    "status": "signed",
+    "size": "320 MW first, up to 960 MW",
+    "technology": "Xe-100 gas-cooled reactor",
+    "generation": "",
+    "statusLine": "Funded, no application yet",
+    "summary": "Amazon’s first new-reactor project, planned for land beside Washington’s Columbia plant.",
+    "latest": "The NRC allowed the developers to file the permit application in two parts.",
+    "latestDate": "2026-12-15",
+    "next": "File the construction permit application.",
+    "nextOwner": "Energy Northwest",
+    "blocker": "An application, a permit and a decision to build.",
+    "programs": [],
+    "source": "https://www.federalregister.gov/documents/2026/12/21/2026-25885/energy-northwest-new-nuclear-llc-cascade-advanced-energy-generating-station-exemption",
+    "sourceLabel": "Federal Register exemption notice",
+    "more": [
+      {
+        "url": "https://www.utilitydive.com/news/washington-nuclear-facility-smrs-cascade-amazon-modular/802967/",
+        "label": "Utility Dive on the project"
+      }
+    ]
+  },
+  {
+    "slug": "beaver-valley-xe-100",
+    "name": "Beaver Valley Xe-100s",
+    "company": "x-energy",
+    "developer": "Vistra, X-energy and Amazon",
+    "place": "Shippingport, Pennsylvania",
+    "track": "power",
+    "status": "signed",
+    "size": "960 MW, twelve reactors",
+    "technology": "Xe-100 gas-cooled reactor",
+    "generation": "",
+    "statusLine": "Feasibility study under way",
+    "summary": "Twelve small reactors proposed beside Vistra’s existing plant, with Amazon paying for early work.",
+    "latest": "Vistra, X-energy and Amazon announced the agreements.",
+    "latestDate": "2026-12-21",
+    "next": "Finish the feasibility study.",
+    "nextOwner": "Vistra and X-energy",
+    "blocker": "A finding that the project is feasible, then a power contract, a permit and a decision to build.",
+    "programs": [],
+    "source": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm",
+    "sourceLabel": "Vistra release",
+    "more": []
+  },
+  {
+    "slug": "vc-summer-2-3",
+    "name": "V.C. Summer 2 & 3",
+    "company": "brookfield",
+    "developer": "Santee Cooper and Brookfield",
+    "place": "Jenkinsville, South Carolina",
+    "track": "power",
+    "status": "said",
+    "size": "About 2,200 MW, two reactors",
+    "technology": "AP1000 pressurized-water reactor",
+    "generation": "",
+    "statusLine": "Abandoned in 2017; may be finished",
+    "summary": "Two half-built reactors that were abandoned in 2017 after about $9 billion was spent. Brookfield may finish them.",
+    "latest": "Brookfield agreed to say by March 31, 2028 whether it will commit.",
+    "latestDate": "2026-06-26",
+    "next": "Brookfield’s decision.",
+    "nextOwner": "Brookfield",
+    "blocker": "The decision, a new schedule and financing.",
+    "programs": [],
+    "source": "https://www.postandcourier.com/business/nuclear-power-plant-brookfield/article_4e4975d6-70cb-43e4-acd5-e8332b1d387e.html",
+    "sourceLabel": "Post and Courier report",
+    "more": []
+  },
+  {
+    "slug": "kairos-hermes",
+    "name": "Hermes",
+    "company": "kairos-power",
+    "developer": "Kairos Power",
+    "place": "Oak Ridge, Tennessee",
+    "track": "test",
+    "status": "not-critical",
+    "size": "35 MW of heat; no electricity",
+    "technology": "Fluoride-salt-cooled test reactor",
+    "generation": "",
+    "statusLine": "Being built with an NRC permit",
+    "summary": "A test reactor that Kairos will learn from before it builds Hermes 2.",
+    "latest": "The NRC moved the deadline to finish construction from the end of 2026 to April 30, 2029.",
+    "latestDate": "2026-05-13",
+    "next": "Finish the build and win an operating license.",
+    "nextOwner": "Kairos Power and NRC",
+    "blocker": "Construction and an operating license.",
+    "programs": [],
+    "source": "https://www.govinfo.gov/content/pkg/FR-2026-05-18/html/2026-09880.htm",
+    "sourceLabel": "Federal Register notice",
+    "more": []
+  },
+  {
+    "slug": "cfpp-nuscale",
+    "name": "Carbon Free Power Project",
+    "company": "nuscale",
+    "developer": "UAMPS and NuScale",
+    "place": "Idaho National Laboratory",
+    "track": "power",
+    "status": "cancelled",
+    "size": "462 MW, six reactors",
+    "technology": "NuScale pressurized-water reactor",
+    "generation": "",
+    "statusLine": "Cancelled in 2023",
+    "summary": "A plan for six small reactors to serve utilities in and around Utah. NuScale and the utilities agreed to end it.",
+    "latest": "NuScale and the utilities ended the project.",
+    "latestDate": "2023-11-08",
+    "next": "Nothing. The project is over.",
+    "nextOwner": "",
+    "blocker": "",
+    "programs": [],
+    "source": "https://www.cooperative.com/programs-services/bts/documents/advisories/advisory-nuscale-and-uamps-end-smr-project-cfpp-dec-2023.pdf",
+    "sourceLabel": "NRECA advisory",
+    "more": []
+  }
+]
