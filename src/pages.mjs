@@ -162,6 +162,11 @@ const testDates = m.dateRows.filter((row) => row.project.track === "test" && !ro
 const overDates = m.dateRows.filter((row) => row.actual || row.ended).sort((a, b) => (b.slip ?? 0) - (a.slip ?? 0));
 
 /* ---- home ---- */
+const split = () => {
+  const sum = (ids) => m.capacity.filter((claim) => ids.includes(claim.rung)).reduce((t, claim) => t + claim.mwe, 0);
+  const parts = [["work", sum(["building", "restarting"]), "being built or restarted"], ["asked", sum(["permitted", "review", "signed"]), "permitted, applied for or signed"], ["words", sum(["said"]), "only said"]];
+  return `<div class="split" role="img" aria-label="${parts.map(([, value, label]) => `${gw(value)} ${label}`).join(", ")}">${parts.map(([id, value]) => `<i class="p-${id}" style="flex:${value}"></i>`).join("")}</div><ul class="key">${parts.map(([id, value, label]) => `<li><i class="p-${id}"></i><b>${gw(value)}</b> ${label}</li>`).join("")}</ul>`;
+};
 export function home() {
   const root = "";
   const tests = m.projects.filter((item) => item.track === "test" && item.status === "critical");
@@ -180,7 +185,8 @@ ${blank.length ? `<!-- ${blank.length} claims carry no disclosed size -->` : ""}
   });
   const body = `<section class="lead">
 <h1>The U.S. has been promised ${gw(m.totals.promised)} of new nuclear power. <mark>${gw(m.totals.underWay)}</mark> is being built or restarted.</h1>
-<p>Every block below is a real claim, drawn to one scale and sorted by proof. Dark blocks are finished or have a crew at work. Pale ones wait on a regulator or a first shovel. Dashed ones are only words. Tap any block for its source.</p>
+<p>Every block below is a real claim, drawn to one scale and sorted by proof. Tap any block for its source.</p>
+${split()}
 </section>
 <div class="field">
 ${sections.join("\n")}
