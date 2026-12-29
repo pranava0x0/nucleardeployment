@@ -40,6 +40,8 @@ footer{margin-top:5rem;padding-block:1.5rem 3rem;color:var(--soft);font-size:.93
 .tile:hover>span,.tile:focus-visible>span{box-shadow:inset 0 0 0 3px var(--ink)}.tile:focus-visible{outline:0;z-index:2}
 .r-running span{background:var(--c1);color:#fff}.r-building span{background:var(--c2);color:#fff}.r-restarting span{background:var(--c3);color:#fff}.r-permitted span{background:var(--c4)}.r-review span{background:var(--c5)}
 .r-signed span{background:var(--card);border:2px solid var(--line)}.r-said span{border:1.5px dashed var(--dash)}
+.tiny>span{border-width:0!important;background:var(--line)!important}
+.aside{margin-top:.75rem;max-width:26rem;color:var(--soft);font-size:.9375rem}
 .names{margin-top:.6rem;display:flex;flex-wrap:wrap;gap:0 1.1rem;font-size:.9375rem}.names button{min-height:2.75rem;display:inline-flex;align-items:center;gap:.4rem}.names b{font-weight:560;text-decoration:underline;text-decoration-color:var(--dash);text-underline-offset:.18em}.names button:hover b{text-decoration-color:currentColor}.names span{color:var(--soft);font-variant-numeric:tabular-nums}
 
 .names i{font-style:normal;display:none}@media(min-width:45rem){.names i{display:inline}}
@@ -69,7 +71,7 @@ summary{cursor:pointer;min-height:2.75rem;display:flex;align-items:center;gap:.5
 .key{display:flex;flex-wrap:wrap;gap:.35rem 1.5rem;margin-top:.9rem}.key li{display:flex;align-items:center;gap:.45rem}.key .none{border:2px dashed var(--dash)}.goal>.soft{margin-top:.9rem;font-size:.9375rem;max-width:46rem}
 
 /* dates */
-.axis{position:relative;height:1.5rem;margin-top:1.25rem;color:var(--soft);font-size:.875rem;font-variant-numeric:tabular-nums}.axis span{position:absolute;transform:translateX(-50%)}.axis span:first-child{transform:none}
+.axis{position:relative;height:1.5rem;margin-top:1.25rem;color:var(--soft);font-size:.875rem;font-variant-numeric:tabular-nums}.axis span{position:absolute;transform:translateX(-50%)}.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
 .date{padding-block:.9rem;border-top:1px solid var(--rule)}.who{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1rem}.who a{font-weight:650}.who span,.slip span{color:var(--soft);font-size:.9375rem}
 .track{position:relative;height:2.25rem;margin-block:.15rem;background:linear-gradient(var(--rule),var(--rule)) center/100% 1px no-repeat}
 .track u{position:absolute;top:.15rem;bottom:.15rem;border-left:1.5px dashed var(--dash)}
@@ -130,7 +132,7 @@ i.first{background:var(--bg);border:2.5px solid var(--ink)}i.mid{width:.55rem!im
 }
 @media(min-width:66rem){
 .rung{display:grid;grid-template-columns:15rem 1fr;gap:0 2rem;align-items:start;border-top:1px solid var(--rule)}
-.rung .body{display:flex;gap:2rem;align-items:center}.g-said .body{display:block}.body .draw{flex:none}.names{margin:0}.g-said .names{margin-top:.5rem}.rung:not(.g-said) .names{max-width:30rem}
+.rung .body{display:flex;gap:2rem;align-items:center}.g-said .body{display:block}.aside{margin:0}.body .draw{flex:none}.names{margin:0}.g-said .names{margin-top:.5rem}.rung:not(.g-said) .names{max-width:30rem}
 .g-signed .names{max-width:26rem}.lab{padding-block:0}.lab p:last-child{max-width:15rem}
 }
 @media(prefers-reduced-motion:no-preference){.card:popover-open{animation:up .18s ease-out}@keyframes up{from{transform:translateY(12px);opacity:0}}}

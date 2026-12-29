@@ -40,7 +40,7 @@ Of 18 target dates that can be compared, 15 moved later and 1 moved earlier.
 - [Kaleidos](https://pranava0x0.github.io/nucleardeployment/projects/kaleidos-dome/)
 - [Ward 250](https://pranava0x0.github.io/nucleardeployment/projects/valar-ward-250/)
 - [Aalo-X](https://pranava0x0.github.io/nucleardeployment/projects/aalo-x-critical-assembly/)
-- [Mark-0 and Mark-1](https://pranava0x0.github.io/nucleardeployment/projects/antares-mark-0/)
+- [Mark-0](https://pranava0x0.github.io/nucleardeployment/projects/antares-mark-0/)
 - [Groves](https://pranava0x0.github.io/nucleardeployment/projects/atomic-alchemy-groves/)
 - [Parsons borehole reactor](https://pranava0x0.github.io/nucleardeployment/projects/deep-fission-dbr/)
 - [PWR-5](https://pranava0x0.github.io/nucleardeployment/projects/last-energy-pwr-5/)
