@@ -10,7 +10,7 @@
     "design": {
       "name": "Natrium",
       "unitMWe": 345,
-      "note": "Up to 500 MWe for 5+ hours with the molten-salt storage boost.",
+      "note": "Up to 500 MW for more than five hours with its molten-salt storage.",
       "basis": "NRC construction permit issued for Kemmerer Unit 1 and construction underway in Wyoming.",
       "source": "https://www.terrapower.com/TerraPower-Commences-Construction-on-Americas-First-Utility-Scale-Advanced-Nuclear-Power-Plant"
     }
@@ -26,7 +26,7 @@
     "design": {
       "name": "KP-FHR",
       "unitMWe": 75,
-      "note": "Current commercial reactor rating: 75 MWe, deployed in pairs. The separate Hermes 2 plant is company-rated at 50 MWe.",
+      "note": "The commercial reactor is planned at 75 MW and built in pairs. Kairos rates Hermes 2 at 50 MW.",
       "basis": "Hermes 2 holds the first NRC construction permit for a power-producing Gen IV reactor and is under construction.",
       "source": "https://www.kairospower.com/iterative-development"
     }
@@ -42,7 +42,7 @@
     "design": {
       "name": "Xe-100",
       "unitMWe": 80,
-      "note": "A standard plant bundles four modules for 320 MWe.",
+      "note": "A standard plant has four, for 320 MW.",
       "basis": "NRC issued the Long Mott construction permit for four Xe-100 reactors on November 9, 2026.",
       "source": "https://content.govdelivery.com/accounts/USNRC/bulletins/4323d99"
     },
@@ -92,7 +92,7 @@
     "design": {
       "name": "Ward250 research heritage",
       "unitMWe": null,
-      "note": "DOE describes Ward 250 as 250 kW thermal. A commercial electrical unit rating is not established; no thermal-to-electric conversion is assumed.",
+      "note": "DOE describes Ward 250 as 250 kW of heat. No electrical rating for a commercial unit was found.",
       "basis": "Ward 250 completed a DOE-authorized zero-power fueled criticality demonstration in Utah, the first such reactor built outside a national laboratory.",
       "source": "https://www.energy.gov/articles/department-energy-celebrates-second-advanced-reactor-achieving-criticality"
     }
@@ -108,7 +108,7 @@
     "design": {
       "name": "Aalo-X",
       "unitMWe": 10,
-      "note": "30 MWt. The commercial Aalo Pod bundles units into a 50 MWe plant.",
+      "note": "30 MW of heat. The commercial Aalo Pod groups units into a 50 MW plant.",
       "basis": "Aalo-X completed a zero-power fueled criticality demonstration at Idaho National Laboratory, the fourth DOE-authorized milestone before the July 4, 2026 goal.",
       "source": "https://www.energy.gov/articles/department-energy-celebrates-fourth-criticality-ahead-july-4th-goal"
     }
@@ -182,7 +182,7 @@
     "design": {
       "name": "Aurora",
       "unitMWe": 75,
-      "note": "Design scaled from 15 MWe through 50 MWe to a current 75 MWe maximum.",
+      "note": "The design grew from 15 MW to 50 MW and now 75 MW at most.",
       "basis": "NRC is engaged in pre-application activities for the proposed 75 MWe Oklo Aurora Powerhouse.",
       "source": "https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with/pre-application-activities/oklo-aurora-powerhouse"
     },
@@ -208,7 +208,7 @@
     "design": {
       "name": "IMSR",
       "unitMWe": 195,
-      "note": "Per Core-unit. The commercial IMSR400 plant pairs two Core-units for 390 MWe net.",
+      "note": "The commercial IMSR400 plant pairs two units for 390 MW.",
       "basis": "Secured roughly 77 acres at the Texas A&M-RELLIS campus for a pilot IMSR, to generate the site data an NRC construction-permit application requires.",
       "source": "https://www.ans.org/news/2026-06-23/article-8139/terrestrial-energy-and-texas-am-reach-agreement-on-reactor-siting/"
     },
@@ -259,7 +259,7 @@
     "design": {
       "name": "SMR-300",
       "unitMWe": 340,
-      "note": "NRC describes each Pioneer SMR-300 unit as approximately 340 MWe; the product name is retained.",
+      "note": "The NRC puts each Pioneer unit at about 340 MW, despite the name.",
       "basis": "Phased construction-permit application for PIONEER 1&2 docketed at the NRC for the Palisades site.",
       "source": "https://www.federalregister.gov/documents/2026/02/27/2026-03943/smr-llc-pioneer-units-1-and-2-phased-construction-permit-application-limited-work-authorization"
     }
@@ -275,7 +275,7 @@
     "design": {
       "name": "eVinci",
       "unitMWe": 5,
-      "note": "13 MWt. Westinghouse also develops the 300 MWe AP300, which has no named U.S. site, customer, or order on record as of 2026-08-05, so it does not set this row's rating.",
+      "note": "13 MW of heat. Westinghouse is also developing the 300 MW AP300. No U.S. site, customer or order for it was found as of August 5, 2026.",
       "basis": "DOE selected the eVinci for the first fueled microreactor experiments at the DOME test bed, the company's only documented U.S. reactor program.",
       "source": "https://www.energy.gov/ne/articles/energy-department-announces-first-microreactor-experiments-dome-test-bed"
     }
@@ -344,7 +344,7 @@
     "design": {
       "name": "NuScale Power Module / VOYGR",
       "unitMWe": 77,
-      "note": "The earlier certified design was 50 MWe. A six-module VOYGR-6 plant is 462 MWe.",
+      "note": "The earlier certified design was 50 MW. A six-module plant is 462 MW.",
       "basis": "NRC approved the 77 MWe NuScale module through a standard design approval.",
       "source": "https://www.energy.gov/ne/articles/nrc-approves-nuscale-powers-uprated-small-modular-reactor-design"
     },
