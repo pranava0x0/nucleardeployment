@@ -18,11 +18,23 @@
  * reader in a year can see what a source said on the day it was cited.
  */
 
-import { sourceUrls } from "../src/model.mjs";
+import { readFileSync, readdirSync } from "node:fs";
 import {
   apiUrlFor, cachedHashes, htmlToText, looksLikeWall, readIndex, textFromFederalRegisterApi,
   titleOf, urlHash, writeCachedPage, writeIndex,
 } from "./lib/source-cache.mjs";
+
+// Every address in the records and the downloadable library, whatever its field is called.
+const data = new URL("../data/", import.meta.url);
+const found = new Set();
+const collect = (value) => {
+  if (typeof value === "string") { if (/^https:\/\/\S+$/.test(value)) found.add(value); }
+  else if (value && typeof value === "object") Object.values(value).forEach(collect);
+};
+for (const folder of ["", "library/"])
+  for (const name of readdirSync(new URL(folder, data)).filter((file) => file.endsWith(".json")))
+    collect(JSON.parse(readFileSync(new URL(folder + name, data), "utf8")));
+const sourceUrls = [...found].sort();
 
 const argv = process.argv.slice(2);
 const has = (flag) => argv.includes(flag);
