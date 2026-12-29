@@ -114,7 +114,7 @@ const claimCard = (claim, root) => {
 ${chip(claim.rung)}
 <h3>${esc(claim.name)}</h3>
 <p class="big">${mw(claim.mwe)}</p>
-<p>${esc(claim.text)}</p>
+<p>${esc(claim.text)}${claim.note ? ` <span class="soft">${esc(claim.note)}</span>` : ""}</p>
 ${claim.buyer ? `<p class="kv"><b>Buyer</b> ${esc(claim.buyer)}</p>` : ""}
 <p class="kv"><b>Source dated</b> ${day(claim.date)}</p>
 <p>${[cite(claim.source), ...claim.more.map((item) => `<span class="cite">${m.voice(item.url)}: ${out(item.url, item.label)}</span>`)].join("")}</p>
@@ -257,7 +257,7 @@ ${ladder(item)}
 <div class="pair"><section><h2>What is documented</h2><p>${esc(item.latest)}</p><p class="meta"><span>${day(item.latestDate)}</span> ${cite(item.source)}</p></section>
 ${item.status === "running" || item.status === "cancelled" ? "" : `<section class="todo"><h2>What has to happen next</h2><p>${esc(item.next)}</p>${item.nextOwner ? `<p class="kv"><b>Up to</b> ${esc(item.nextOwner)}</p>` : ""}${item.blocker ? `<p class="kv"><b>In the way</b> ${esc(item.blocker)}</p>` : ""}</section>`}</div>
 ${row ? `<section><h2>How the date has moved</h2><p>${esc(row.milestone)}: <b class="t-${tone(row)}">${lower(m.slipWords(row))}</b></p>${axis(rangeFor(row))}${track(row, rangeFor(row))}${history(row)}</section>` : ""}
-${claims.length ? `<section><h2>Who the power is for</h2><ul class="claims">${claims.map((claim) => `<li><b>${mw(claim.mwe)}</b><div><p>${esc(claim.text)}</p><p class="meta">${claim.buyer ? `<span>${esc(claim.buyer)}</span> ` : "<span>No buyer named</span> "}${cite(claim.source)}</p></div></li>`).join("")}</ul></section>` : ""}
+${claims.length ? `<section><h2>Who the power is for</h2><ul class="claims">${claims.map((claim) => `<li><b>${mw(claim.mwe)}</b><div><p>${esc(claim.text)}${claim.note ? ` <span class="soft">${esc(claim.note)}</span>` : ""}</p><p class="meta">${claim.buyer ? `<span>${esc(claim.buyer)}</span> ` : "<span>No buyer named</span> "}${cite(claim.source)}</p></div></li>`).join("")}</ul></section>` : ""}
 ${own.length ? `<section><h2>What happened, newest first</h2><ol class="events">${own.map((event) => eventItem(event, root, { who: false })).join("")}</ol></section>` : ""}
 <section><h2>Sources</h2><ul class="sources">${sources.map((entry) => `<li>${out(entry.url, entry.label)} <span class="soft">${m.voice(entry.url)}</span></li>`).join("")}</ul>
 <p class="go"><a href="${link(root, companyPath(c.slug))}">Everything from ${esc(c.name)}</a></p></section>
@@ -290,7 +290,7 @@ export function companyPage(item) {
 <p class="sum">${esc(item.summary)}</p>
 ${total ? `<div class="strip" role="img" aria-label="${by.map((entry) => `${entry.rung.name}: ${mw(entry.mwe)}`).join(", ")}">${by.map((entry) => `<i class="b-${entry.rung.id}" style="flex:${entry.mwe}"></i>`).join("")}</div><ul class="key">${by.map((entry) => `<li><i class="b-${entry.rung.id}"></i><b>${mw(entry.mwe)}</b> ${entry.rung.name.toLowerCase()}</li>`).join("")}</ul>` : ""}
 ${item.design ? `<dl class="facts"><div><dt>Reactor</dt><dd>${esc(item.design.name)}${item.design.unitMWe ? `, ${item.design.unitMWe} MW each` : ""}</dd></div>${item.design.note ? `<div><dt>Rating</dt><dd>${esc(item.design.note)}</dd></div>` : ""}</dl>` : ""}
-${claims.length ? `<section><h2>Power it has claimed</h2><ul class="claims">${claims.map((claim) => `<li><b>${mw(claim.mwe)}</b><div>${chip(claim.rung)}<p>${esc(claim.text)}</p><p class="meta"><span>${day(claim.date)}</span> ${cite(claim.source)}</p></div></li>`).join("")}</ul></section>` : ""}
+${claims.length ? `<section><h2>Power it has claimed</h2><ul class="claims">${claims.map((claim) => `<li><b>${mw(claim.mwe)}</b><div>${chip(claim.rung)}<p>${esc(claim.text)}${claim.note ? ` <span class="soft">${esc(claim.note)}</span>` : ""}</p><p class="meta"><span>${day(claim.date)}</span> ${cite(claim.source)}</p></div></li>`).join("")}</ul></section>` : ""}
 ${own.length ? `<section><h2>Projects</h2><ul class="mini">${own.map((entry) => `<li><a href="${link(root, projectPath(entry.slug))}"><b>${esc(entry.name)}</b><span>${esc(entry.statusLine)}</span></a></li>`).join("")}</ul></section>` : ""}
 ${rows.length ? `<section><h2>How its dates have moved</h2>${axis(range)}<ol class="dates">${rows.map((row) => dateRow(row, root, range, false)).join("")}</ol></section>` : ""}
 ${goals.length ? `<section><h2>What else it is aiming for</h2><ul class="plain">${goals.map((goal) => `<li><p>${esc(goal.target)}</p><p class="meta">${goal.said ? `<span>Said ${day(goal.said)}</span> ` : ""}${cite(goal.source)}</p></li>`).join("")}</ul></section>` : ""}

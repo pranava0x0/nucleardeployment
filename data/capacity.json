@@ -47,7 +47,7 @@
         "label": "NRC current pre-application docket"
       }
     ],
-    "note": "Built under DOE authorization, not an NRC permit"
+    "note": null
   },
   {
     "id": "crane",
@@ -173,11 +173,11 @@
     "company": "fermi-america",
     "project": "fermi-america-matador",
     "buyer": null,
-    "date": "2026-12-28",
+    "date": "2026-11-10",
     "text": "Four AP1000 reactors near Amarillo, Texas. Two of three parts of the license application are docketed. The NRC lists no decision date.",
     "source": "https://www.nrc.gov/facilities-safety/new-reactors/large-light-water-reactors/combined-license-applications-for-new-reactors/fermi-america-president-donald-j-trump-advanced-energy-and-intelligence-campus-units-1-4",
     "more": [],
-    "note": null
+    "note": "Sized at about 1,100 MW for each AP1000. The NRC page gives no figure."
   },
   {
     "id": "victoria",
@@ -192,7 +192,7 @@
     "text": "One BWRX-300 at the Port of Victoria, Texas. The NRC docketed the first part of the permit application in November 2026.",
     "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-25980.pdf",
     "more": [],
-    "note": null
+    "note": "Sized at the BWRX-300’s standard 300 MW."
   },
   {
     "id": "beaver-valley-new",
@@ -437,7 +437,7 @@
     "text": "Two reactors abandoned half-built in 2017. Brookfield has until March 31, 2028 to say whether it will commit to finishing them.",
     "source": "https://www.postandcourier.com/business/nuclear-power-plant-brookfield/article_4e4975d6-70cb-43e4-acd5-e8332b1d387e.html",
     "more": [],
-    "note": null
+    "note": "Sized at about 1,100 MW for each AP1000."
   },
   {
     "id": "tract",
