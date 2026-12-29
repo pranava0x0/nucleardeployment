@@ -116,7 +116,7 @@ ${chip(claim.rung)}
 <p class="big">${mw(claim.mwe)}</p>
 <p>${esc(claim.text)}</p>
 ${claim.buyer ? `<p class="kv"><b>Buyer</b> ${esc(claim.buyer)}</p>` : ""}
-<p class="kv"><b>As of</b> ${day(claim.date)}</p>
+<p class="kv"><b>Source dated</b> ${day(claim.date)}</p>
 <p>${[cite(claim.source), ...claim.more.map((item) => `<span class="cite">${m.voice(item.url)}: ${out(item.url, item.label)}</span>`)].join("")}</p>
 <p class="go">${p ? `<a href="${link(root, projectPath(p.slug))}">Everything on ${esc(p.name)}</a>` : ""}<a href="${link(root, companyPath(c.slug))}">Everything from ${esc(c.name)}</a></p>
 </div>`;
