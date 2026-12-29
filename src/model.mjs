@@ -78,7 +78,8 @@ export const dateRows = dates.map((row) => {
   const comparable = row.actual || row.targets.length > 1;
   // A second date inside the first window narrows the promise; it does not move it.
   const narrowed = !row.actual && last.from >= first.from && last.to <= first.to;
-  const slip = comparable && !row.ended ? (narrowed ? 0 : now - middle(first)) : null;
+  // When the new date is for an earlier step, only the gap between the two windows is certain.
+  const slip = comparable && !row.ended ? (narrowed ? 0 : row.atLeast ? last.from - first.to : now - middle(first)) : null;
   return { ...row, project: project(row.project), first, last, now, slip };
 });
 export function span(years) {

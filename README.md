@@ -23,8 +23,8 @@ A push to `main` runs the tests and publishes `out/` to GitHub Pages.
 | Path | What it holds |
 | --- | --- |
 | `data/*.json` | The records. Every number on the site comes from here. |
-| `data/library/` | Costs, financing, wider buyers, reactor families and unused reading. Downloadable, not shown on a page. |
-| `data/sources/`, `data/research/` | Saved text of cited pages, and the research packets behind the library |
+| `data/library/` | Costs, financing, wider buyers and reactor families. Downloadable, not shown on a page. |
+| `data/sources/`, `data/research/` | Saved text of many of the cited pages, and the research packets behind the library |
 | `src/model.mjs` | Loads the records and works out every total |
 | `src/pages.mjs`, `src/style.css` | The pages |
 | `build.mjs` | Writes the site, feed, sitemap, downloads and `llms.txt` to `out/` |

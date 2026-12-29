@@ -110,7 +110,7 @@ const claimCard = (claim, root) => {
   const p = claim.project && m.project(claim.project);
   const c = m.company(claim.company);
   return `<div popover id="c-${claim.id}" class="card" role="dialog" aria-labelledby="t-${claim.id}">
-<button class="x" popovertarget="c-${claim.id}" popovertargetaction="hide" aria-label="Close">×</button>
+<button class="x" popovertarget="c-${claim.id}" popovertargetaction="hide" aria-label="Close" autofocus>×</button>
 ${chip(claim.rung)}
 <h3 id="t-${claim.id}">${esc(claim.name)}</h3>
 <p class="big">${mw(claim.mwe)}</p>
@@ -230,7 +230,7 @@ export function projectsPage() {
   const states = [["", "Everything"], ["power", "Power plants"], ["test", "Test reactors"], ["site", "Sites"]];
   const body = `<section class="lead small"><h1>${m.projects.length} projects, strongest proof first</h1>
 <p>Each one shows the last thing that was documented and what has to happen next.</p></section>
-<form class="find" role="search"><label><span>Find a project, company or state</span><input type="search" name="q" autocomplete="off" placeholder="Texas, Oklo, restart"></label><fieldset><legend>Show</legend>${states.map(([value, label], index) => `<label class="pick"><input type="radio" name="track" value="${value}"${index ? "" : " checked"}><span>${label}</span></label>`).join("")}</fieldset><p class="hits" aria-live="polite"></p></form>
+<form class="find" role="search" hidden><label><span>Find a project, company or state</span><input type="search" name="q" autocomplete="off" placeholder="Texas, Oklo, restart"></label><fieldset><legend>Show</legend>${states.map(([value, label], index) => `<label class="pick"><input type="radio" name="track" value="${value}"${index ? "" : " checked"}><span>${label}</span></label>`).join("")}</fieldset><p class="hits" aria-live="polite"></p></form>
 ${groups.map((group) => `<section class="group"><h2>${esc(group.name)}</h2><ul class="rows">${group.items.map((item) => `<li data-track="${item.track}" data-text="${esc([item.name, item.developer, item.place, item.technology, item.statusLine, m.company(item.company).name].join(" ").toLowerCase())}"><a href="${link(root, projectPath(item.slug))}"><i class="k-${item.track === "site" ? "site" : item.status}"></i><div class="t"><b>${esc(item.name)}</b><span>${esc(item.place)}</span></div><div class="s"><b>${esc(item.statusLine)}</b><span>${esc(item.size)}</span></div><div class="nx"><b>Next</b><span>${esc(item.next)}</span></div></a></li>`).join("")}</ul></section>`).join("\n")}
 <section class="group" id="companies"><h2>Companies</h2><ul class="cols">${[...m.companies].sort((a, b) => a.name.localeCompare(b.name)).map((item) => `<li><a href="${link(root, companyPath(item.slug))}">${esc(item.name)}</a></li>`).join("")}</ul></section>
 <script src="${root}find.js" defer></script>`;
@@ -260,7 +260,7 @@ export function projectPage(item) {
 <p class="sum">${esc(item.summary)}</p>
 ${ladder(item)}
 <dl class="facts"><div><dt>Size</dt><dd>${esc(item.size)}</dd></div><div><dt>Technology</dt><dd>${esc(item.technology)}</dd></div>${item.programs.length ? `<div><dt>Federal program</dt><dd>${esc(item.programs.join(", "))}</dd></div>` : ""}</dl>
-<div class="pair"><section><h2>What is documented</h2><p>${esc(item.latest)}</p><p class="meta"><span>${day(item.latestDate)}</span> ${cite(item.source)}</p></section>
+<div class="pair"><section><h2>What is documented</h2><p>${esc(item.latest)}</p><p class="meta"><span>${day(item.latestDate)}</span> ${cite(item.latestSource)}</p></section>
 ${item.status === "running" || item.status === "cancelled" ? "" : `<section class="todo"><h2>What has to happen next</h2><p>${esc(item.next)}</p>${item.nextOwner ? `<p class="kv"><b>Up to</b> ${esc(item.nextOwner)}</p>` : ""}${item.blocker ? `<p class="kv"><b>In the way</b> ${esc(item.blocker)}</p>` : ""}</section>`}</div>
 ${row ? `<section><h2>How the date has moved</h2><p>${esc(row.milestone)}: <b class="t-${tone(row)}">${lower(m.slipWords(row))}</b></p>${axis(rangeFor(row))}${track(row, rangeFor(row))}${history(row)}</section>` : ""}
 ${claims.length ? `<section><h2>Who the power is for</h2><ul class="claims">${claims.map((claim) => `<li><b>${mw(claim.mwe)}</b><div><p>${esc(claim.text)}${claim.note ? ` <span class="soft">${esc(claim.note)}</span>` : ""}</p><p class="meta">${claim.buyer ? `<span>${esc(claim.buyer)}</span> ` : "<span>No buyer named</span> "}${cite(claim.source)}</p></div></li>`).join("")}</ul></section>` : ""}
@@ -279,9 +279,11 @@ const fundingGroups = [
 ];
 export function companyPage(item) {
   const root = "../../";
-  const claims = m.capacity.filter((claim) => claim.company === item.slug).sort((a, b) => m.rungs.findIndex((rung) => rung.id === a.rung) - m.rungs.findIndex((rung) => rung.id === b.rung) || b.mwe - a.mwe);
+  // A record counts as the company's if it names the company or one of its projects.
+  const ours = (entry) => entry.company === item.slug || (entry.project && m.project(entry.project).company === item.slug);
+  const claims = m.capacity.filter(ours).sort((a, b) => m.rungs.findIndex((rung) => rung.id === a.rung) - m.rungs.findIndex((rung) => rung.id === b.rung) || b.mwe - a.mwe);
   const own = m.projects.filter((entry) => entry.company === item.slug);
-  const news = m.events.filter((event) => event.company === item.slug);
+  const news = m.events.filter(ours);
   const funds = m.money.funding.filter((entry) => entry.company === item.slug);
   const cash = m.money.cash.filter((entry) => entry.company === item.slug).sort((a, b) => b.asOf.localeCompare(a.asOf))[0];
   const goals = m.money.targets.filter((entry) => entry.company === item.slug);
@@ -313,7 +315,7 @@ export function datesPage() {
   const block = (title, text, rows, range) => `<section class="group"><h2>${title}</h2><p>${text}</p>${axis(range)}<ol class="dates">${rows.map((row) => dateRow(row, root, range)).join("")}</ol></section>`;
   const body = `<section class="lead small"><h1>${m.moved.later} of ${m.moved.compared} dates have moved later. ${cap(count(m.moved.earlier))} moved earlier.</h1>
 <p>When a project slips, the old date tends to disappear. Here every date stays, with who gave it and when.</p>
-<ul class="legend"><li><i class="first"></i>First date given</li><li><i class="now late"></i>Latest date, moved later</li><li><i class="now early"></i>Latest date, moved earlier</li><li><i class="done"></i>Happened</li><li><i class="stop"></i>Ended</li><li><u></u>Today</li></ul></section>
+<ul class="legend"><li><i class="first"></i>First date given</li><li><i class="now late"></i>Latest date, moved later</li><li><i class="now early"></i>Latest date, moved earlier</li><li><i class="done"></i>Happened</li><li><i class="stop"></i>Ended</li><li><u></u>Newest record, ${day(m.newest)}</li></ul></section>
 ${block("Power plants still to come", "Soonest first, by the latest date given.", powerDates, ahead)}
 ${block("Test reactors still to come", "These prove a design. They are not power plants.", testDates, ahead)}
 ${block("Finished or ended", "What became of dates that have already run out.", overDates, whole)}
@@ -354,7 +356,6 @@ export const library = [
   ["library/financing", "How reactors get paid for, insured and sited"],
   ["library/buyers", "A wider buyer list, including states and other countries"],
   ["library/reactor-families", "Reactor families and what has run in each"],
-  ["library/reading", "Links and notes read along the way that no record uses yet"],
 ];
 export const csvFiles = ["capacity", "projects", "dates", "deals", "events"];
 export function methodPage() {

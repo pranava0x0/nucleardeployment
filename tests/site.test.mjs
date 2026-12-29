@@ -18,6 +18,7 @@ test("every record has a direct https source", () => {
   for (const [name, rows] of Object.entries({ capacity: m.capacity, projects: m.projects, companies: m.companies, deals: m.deals, events: m.events, funding: m.money.funding, cash: m.money.cash, targets: m.money.targets }))
     for (const row of rows) assert.match(row.source ?? "", /^https:\/\/[^\s]+$/, `${name}: ${row.id ?? row.slug ?? row.text ?? row.amount}`);
   for (const row of m.dates) for (const target of row.targets) assert.match(target.source, /^https:\/\//, row.project);
+  for (const row of m.projects) assert.ok([row.source, ...row.more.map((item) => item.url)].includes(row.latestSource), `${row.slug} needs a latestSource that is on its source list`);
 });
 
 test("ids are unique and every reference resolves", () => {
@@ -89,6 +90,23 @@ test("every internal link and anchor lands", () => {
   }
 });
 
-test("addresses from the earlier site still land", () => {
-  for (const path of ["tracker.html", "deployments/natrium-kemmerer/index.html", "companies/index.html", "updates/index.html", "methodology/index.html", "bd/index.html", "federal-action/index.html"]) assert.match(read(path), /http-equiv="refresh"/, path);
+// Written out, not worked out from the records, so renaming a project cannot quietly break an old link.
+const earlier = {
+  "": "bd capital companies deployments federal-action financing fission map methodology updates tracker.html",
+  "deployments/": "aalo-x-critical-assembly antares-mark-0 atomic-alchemy-groves belews-creek-esp clinch-river-bwrx-300 constellation-new-york-smr-site crane-restart deep-fission-dbr deployable-unity evinci-dome hermes-2 kaleidos-dome last-energy-pwr-5 long-mott-xe-100 mcre-lotus natrium-kemmerer natura-acu-pilot nppd-nebraska-smr-site oklo-aurora-pilot oklo-pluto-pilot palisades-pioneer-smr-300 project-pele radiant-kaleidos-ripper-pilot tamu-rellis-site terrestrial-tetra-1 uiuc-kronos valar-ward-250 vogtle-3-4",
+  "companies/": "aalo-atomics antares-nuclear atomic-alchemy bwxt constellation deep-fission deployable-energy duke-energy georgia-power gev-hitachi holtec kairos-power last-energy nano-nuclear natura-resources nppd nuscale oklo radiant-industries terrapower terrestrial-energy texas-am-system tva valar-atomics westinghouse x-energy",
+};
+test("every address from the earlier site still lands", () => {
+  for (const [folder, names] of Object.entries(earlier)) for (const name of names.split(" ")) {
+    const path = folder + name + (name.endsWith(".html") ? "" : "/index.html");
+    assert.ok(existsSync(join(out, path)), path);
+    if (folder !== "companies/") assert.match(read(path), /http-equiv="refresh"/, path);
+  }
+});
+
+test("every button that opens a card has a card to open", () => {
+  for (const page of pages) {
+    const html = readFileSync(page, "utf8");
+    for (const [, id] of html.matchAll(/popovertarget="([^"]+)"/g)) assert.ok(html.includes(`id="${id}"`), `${page.slice(out.length)} -> ${id}`);
+  }
 });

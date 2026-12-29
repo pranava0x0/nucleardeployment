@@ -8,12 +8,18 @@ The site answers one question: how much of the promised new U.S. nuclear power i
 - Open the source before you cite it, and link the page itself. Prefer a regulator or official filing, then the government, then the company, then the press. A new publisher goes in `data/reporters.json`, or it is labeled as press.
 - Say what the source supports and no more. A company's statement proves what it promised, not that it happened.
 - A field with no source stays empty. Unknown is not zero.
+- When `latest` changes on a project, point `latestSource` at the page that says it.
+- Save the source text with `npm run cache -- --url <address>`. A 403, 429 or timeout means the page is blocked, not gone. A 404 or 410 means it is gone. Never save a login or warning page as evidence.
+- Keep cash, equity, grants, loan ceilings, closed loans and conditional commitments apart, with their conditions. Add a new cash figure beside the old one.
+- A revised EIA report is a new record, not an overwrite.
 
 ## Rungs
 
 - A megawatt sits on one rung in `data/capacity.json`, the strongest its evidence supports: `running`, `building`, `restarting`, `permitted`, `review`, `signed`, `said`.
 - `signed` needs a signed, funded agreement for a named plant. A framework, option, letter of intent or goal is `said`, whatever the headline calls it.
 - `building` needs an NRC construction permit or a DOE authorization, and documented work on site.
+- Groundbreaking alone does not prove nuclear construction.
+- Count steady output, not a storage peak. Natrium is 345 MW, not 500.
 - Going critical is not making power. Test reactors count as zero.
 - A construction permit, an operating license, a DOE authorization, an environmental review and a site permit are five different things. Name the right one.
 - Count overlapping claims once. When a project inside a larger goal gets its own record, take it off the goal.

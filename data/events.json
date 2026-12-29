@@ -55,7 +55,7 @@
   },
   {
     "date": "2026-12-15",
-    "kind": "Permission",
+    "kind": "Review",
     "text": "The NRC let Energy Northwest file the Cascade permit application in two parts.",
     "note": null,
     "company": "x-energy",
@@ -150,6 +150,15 @@
     "note": null,
     "company": "x-energy",
     "project": null,
+    "source": "https://investors.x-energy.com/news-releases/news-release-details/x-energy-reports-third-quarter-2026-results"
+  },
+  {
+    "date": "2026-11-12",
+    "kind": "Agreement",
+    "text": "X-energy reported a joint development agreement with American Electric Power to study twelve Xe-100 reactors in Sullivan County, Indiana.",
+    "note": "Amazon is paying for part of the early work.",
+    "company": "x-energy",
+    "project": "sullivan-county-xe-100",
     "source": "https://investors.x-energy.com/news-releases/news-release-details/x-energy-reports-third-quarter-2026-results"
   },
   {
@@ -397,7 +406,7 @@
   },
   {
     "date": "2026-05",
-    "kind": "Permission",
+    "kind": "Review",
     "text": "NRC formally accepted the KRONOS construction-permit application for full review, an estimated 12-month clock.",
     "note": null,
     "company": "nano-nuclear",
@@ -405,7 +414,7 @@
     "source": "https://www.globenewswire.com/news-release/2026/05/20/3298411/0/en/NANO-Nuclear-s-KRONOS-MMR-and-the-University-of-Illinois-Urbana-Champaign-Advance-to-Next-Regulatory-Milestone-as-U-S-NRC-Formally-Accepts-Construction-Permit-Application-for-Revie.html"
   },
   {
-    "date": "2026-04",
+    "date": "2026-04-23",
     "kind": "Construction",
     "text": "TerraPower announced the start of nuclear construction at Kemmerer.",
     "note": null,
@@ -414,10 +423,10 @@
     "source": "https://www.terrapower.com/TerraPower-Commences-Construction-on-Americas-First-Utility-Scale-Advanced-Nuclear-Power-Plant"
   },
   {
-    "date": "2026-04",
+    "date": "2026-04-17",
     "kind": "Construction",
-    "text": "Groundbreaking at Hermes 2, the first power-producing Gen IV reactor to hold an NRC construction permit.",
-    "note": null,
+    "text": "Kairos broke ground on Hermes 2 in Oak Ridge, Tennessee.",
+    "note": "Kairos calls it the first power-producing Gen IV reactor with an NRC construction permit. The permits the NRC issued cover two smaller test reactors.",
     "company": "kairos-power",
     "project": "hermes-2",
     "source": "https://www.kairospower.com/updates/kairos-power-breaks-ground-on-hermes-2-demonstration-plant"
@@ -460,7 +469,7 @@
   },
   {
     "date": "2026-03",
-    "kind": "Permission",
+    "kind": "Review",
     "text": "The University of Illinois, with NANO Nuclear, submitted a construction-permit application to the NRC for a KRONOS reactor on its campus.",
     "note": "A non-power research reactor. Not counted as power.",
     "company": "nano-nuclear",
@@ -532,7 +541,7 @@
   },
   {
     "date": "2025-09",
-    "kind": "Permission",
+    "kind": "Review",
     "text": "DOE approved the conceptual design for the Aurora Fuel Fabrication Facility at INL, which will feed the first Aurora core.",
     "note": null,
     "company": "oklo",
@@ -541,7 +550,7 @@
   },
   {
     "date": "2025-09",
-    "kind": "Permission",
+    "kind": "Review",
     "text": "NRC approved the IMSR principal design criteria, including its inherent power-control mechanism.",
     "note": null,
     "company": "terrestrial-energy",
