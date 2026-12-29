@@ -91,6 +91,7 @@ export function span(years) {
 }
 export const slipWords = (row) =>
   row.ended ? row.ended.text
+  : !row.actual && row.last.to < nowYear - 0.05 ? "Date passed, no start reported"
   : row.slip === null ? "Only one date so far"
   : Math.abs(row.slip) < 1 / 12 ? "Has not moved"
   : `${row.atLeast ? "At least " : ""}${span(row.slip)} ${row.slip > 0 ? "later" : "earlier"}`;
@@ -126,6 +127,7 @@ export const newest = [...events.map((event) => event.date), ...capacity.map((cl
   .filter((date) => date?.length === 10)
   .sort()
   .at(-1);
+export const nowYear = (() => { const [y, mo, d] = newest.split("-").map(Number); return y + (mo - 1) / 12 + d / 365; })();
 const urls = new Set();
 (function walk(value) {
   if (Array.isArray(value)) value.forEach(walk);

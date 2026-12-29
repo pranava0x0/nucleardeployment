@@ -61,7 +61,7 @@ export function shell({ path, title, description, body, root }) {
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="mark" href="${link(root, "")}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="10" height="10"/><path d="M14 2h8v8h-8zM2 14h8v8H2zM14 14h8v8h-8z"/></svg>${siteName}</a>
-  <nav aria-label="Main">${nav.map(([slug, label]) => `<a href="${link(root, slug)}"${here === slug || (slug === "projects" && here === "companies") ? ' aria-current="page"' : ""}>${label}</a>`).join("")}</nav>
+  <nav aria-label="Main">${nav.map(([slug, label]) => `<a href="${link(root, slug)}"${here === slug || (slug === "projects" && here === "companies") ? ` aria-current="${path === slug ? "page" : "true"}"` : ""}>${label}</a>`).join("")}</nav>
 </header>
 <main id="main">
 ${body}
@@ -109,14 +109,14 @@ function drawing(id) {
 const claimCard = (claim, root) => {
   const p = claim.project && m.project(claim.project);
   const c = m.company(claim.company);
-  return `<div popover id="c-${claim.id}" class="card">
+  return `<div popover id="c-${claim.id}" class="card" role="dialog" aria-labelledby="t-${claim.id}">
 <button class="x" popovertarget="c-${claim.id}" popovertargetaction="hide" aria-label="Close">×</button>
 ${chip(claim.rung)}
-<h3>${esc(claim.name)}</h3>
+<h3 id="t-${claim.id}">${esc(claim.name)}</h3>
 <p class="big">${mw(claim.mwe)}</p>
 <p>${esc(claim.text)}${claim.note ? ` <span class="soft">${esc(claim.note)}</span>` : ""}</p>
 ${claim.buyer ? `<p class="kv"><b>Buyer</b> ${esc(claim.buyer)}</p>` : ""}
-<p class="kv"><b>Source dated</b> ${day(claim.date)}</p>
+${claim.date ? `<p class="kv"><b>Source dated</b> ${day(claim.date)}</p>` : ""}
 <p>${[cite(claim.source), ...claim.more.map((item) => `<span class="cite">${m.voice(item.url)}: ${out(item.url, item.label)}</span>`)].join("")}</p>
 <p class="go">${p ? `<a href="${link(root, projectPath(p.slug))}">Everything on ${esc(p.name)}</a>` : ""}<a href="${link(root, companyPath(c.slug))}">Everything from ${esc(c.name)}</a></p>
 </div>`;
@@ -133,13 +133,13 @@ const eventItem = (event, root, { who = true } = {}) => {
   const p = event.project && m.project(event.project);
   const c = m.company(event.company);
   const target = p ? link(root, projectPath(p.slug)) : link(root, companyPath(c.slug));
-  return `<li><time>${day(event.date)}</time><div><p>${esc(event.text)}${event.note ? ` <span class="soft">${esc(event.note)}</span>` : ""}</p><p class="meta">${who ? `<a href="${target}">${esc(p?.name ?? c.name)}</a>` : `<span>${event.kind}</span>`} ${cite(event.source)}</p></div></li>`;
+  return `<li>${event.date ? `<time datetime="${event.date}">${day(event.date)}</time>` : "<span></span>"}<div><p>${esc(event.text)}${event.note ? ` <span class="soft">${esc(event.note)}</span>` : ""}</p><p class="meta">${who ? `<a href="${target}">${esc(p?.name ?? c.name)}</a>` : `<span>${event.kind}</span>`} ${cite(event.source)}</p></div></li>`;
 };
 
 /* ---- the date tracks ---- */
 const ahead = [2024, 2035], whole = [2016, 2035];
 const place = ([y0, y1]) => (year) => +(((Math.min(Math.max(year, y0), y1) - y0) / (y1 - y0)) * 100).toFixed(2);
-const nowYear = (() => { const [y, mo, d] = m.newest.split("-").map(Number); return y + (mo - 1) / 12 + d / 365; })();
+const nowYear = m.nowYear;
 const tone = (row) => (row.ended ? "gone" : row.slip === null ? "one" : row.slip >= 1 / 12 ? "late" : row.slip <= -1 / 12 ? "early" : "held");
 function track(row, range) {
   const at = place(range);
@@ -180,7 +180,7 @@ ${blank.length ? `<!-- ${blank.length} claims carry no disclosed size -->` : ""}
   });
   const body = `<section class="lead">
 <h1>The U.S. has been promised ${gw(m.totals.promised)} of new nuclear power. <mark>${gw(m.totals.underWay)}</mark> is being built or restarted.</h1>
-<p>Every block below is a real claim, drawn to one scale and sorted by proof. Solid blocks have a crew at work. Dashed ones are only words. Tap any block for its source.</p>
+<p>Every block below is a real claim, drawn to one scale and sorted by proof. Dark blocks are finished or have a crew at work. Pale ones wait on a regulator or a first shovel. Dashed ones are only words. Tap any block for its source.</p>
 </section>
 <div class="field">
 ${sections.join("\n")}
@@ -207,7 +207,7 @@ ${axis(ahead)}<ol class="dates">${powerDates.slice(0, 5).map((row) => dateRow(ro
 <ol class="events">${m.events.slice(0, 7).map((event) => eventItem(event, root)).join("")}</ol>
 </section>
 ${m.capacity.map((claim) => claimCard(claim, root)).join("\n")}`;
-  return { path: "", title: siteName, description: `${gw(m.totals.promised)} of new U.S. nuclear power has been promised. ${gw(m.totals.underWay)} is being built or restarted. Every claim is drawn to scale, with its source.`, body };
+  return { path: "", title: siteName, description: `${gw(m.totals.promised)} of new U.S. nuclear power has been promised. ${gw(m.totals.underWay)} is being built or restarted. Every claim with a stated size is drawn to scale, with its source.`, body };
 }
 
 /* ---- projects ---- */
@@ -262,7 +262,7 @@ ${own.length ? `<section><h2>What happened, newest first</h2><ol class="events">
 <section><h2>Sources</h2><ul class="sources">${sources.map((entry) => `<li>${out(entry.url, entry.label)} <span class="soft">${m.voice(entry.url)}</span></li>`).join("")}</ul>
 <p class="go"><a href="${link(root, companyPath(c.slug))}">Everything from ${esc(c.name)}</a></p></section>
 </article>`;
-  return { path: projectPath(item.slug), title: item.name, description: `${item.name}, ${item.place}: ${item.statusLine.toLowerCase()}. ${item.summary}`, body, root };
+  return { path: projectPath(item.slug), title: item.name, description: `${item.name}, ${item.place}: ${/^[A-Z]{2}/.test(item.statusLine) ? item.statusLine : item.statusLine[0].toLowerCase() + item.statusLine.slice(1)}. ${item.summary}`, body, root };
 }
 
 const fundingGroups = [
@@ -294,7 +294,7 @@ ${claims.length ? `<section><h2>Power it has claimed</h2><ul class="claims">${cl
 ${own.length ? `<section><h2>Projects</h2><ul class="mini">${own.map((entry) => `<li><a href="${link(root, projectPath(entry.slug))}"><b>${esc(entry.name)}</b><span>${esc(entry.statusLine)}</span></a></li>`).join("")}</ul></section>` : ""}
 ${rows.length ? `<section><h2>How its dates have moved</h2>${axis(range)}<ol class="dates">${rows.map((row) => dateRow(row, root, range, false)).join("")}</ol></section>` : ""}
 ${goals.length ? `<section><h2>What else it is aiming for</h2><ul class="plain">${goals.map((goal) => `<li><p>${esc(goal.target)}</p><p class="meta">${goal.said ? `<span>Said ${day(goal.said)}</span> ` : ""}${cite(goal.source)}</p></li>`).join("")}</ul></section>` : ""}
-${funds.length || cash ? `<section><h2>Money</h2>${cash ? `<p class="kv"><b>On hand</b> ${esc(cash.amount)}, as of ${day(cash.asOf)}. ${out(cash.source)}</p>` : ""}${fundingGroups.map(([name, kinds]) => { const rows = funds.filter((entry) => kinds.includes(entry.kind)); return rows.length ? `<h3>${name}</h3><ul class="plain">${rows.map((entry) => `<li><p>${esc(entry.amount)}, ${esc(entry.from_)}</p><p class="meta"><span>${day(entry.date)}</span> ${cite(entry.source)}</p></li>`).join("")}</ul>` : ""; }).join("")}</section>` : ""}
+${funds.length || cash ? `<section><h2>Money</h2>${cash ? `<p class="kv"><b>On hand</b> ${esc(cash.amount)}, as of ${day(cash.asOf)}. ${out(cash.source)}</p>` : ""}${fundingGroups.map(([name, kinds]) => { const rows = funds.filter((entry) => kinds.includes(entry.kind)); return rows.length ? `<h3>${name}</h3><ul class="plain">${rows.map((entry) => `<li><p>${esc(entry.amount)}, ${esc(entry.from_)}</p><p class="meta">${entry.date ? `<span>${day(entry.date)}</span> ` : ""}${cite(entry.source)}</p></li>`).join("")}</ul>` : ""; }).join("")}</section>` : ""}
 ${news.length ? `<section><h2>What happened, newest first</h2><ol class="events">${news.map((event) => eventItem(event, root, { who: false })).join("")}</ol></section>` : ""}
 <section><h2>Source for this profile</h2><p>${cite(item.source)}</p></section>
 </article>`;

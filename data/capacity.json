@@ -124,7 +124,7 @@
     "more": [
       {
         "url": "https://www.nrc.gov/reactors/new-reactors/advanced/who-were-working-with/applicant-projects/long-mott",
-        "label": "NRC: 800 MWth / 320 MWe design capacity; electricity and steam"
+        "label": "NRC: designed for 800 MW of heat and 320 MW of electricity"
       }
     ],
     "note": null
@@ -449,7 +449,7 @@
     "project": null,
     "buyer": "Tract",
     "date": "2026-12-16",
-    "text": "A study of up to two 960 MW plants on data-center land in the western United States. No sites are named.",
+    "text": "An early development agreement for up to two 960 MW plants on data-center land in the western United States. No sites are named.",
     "source": "https://www.morningstar.com/news/globe-newswire/9896987/tract-x-energy-advancing-xe-100-smr-deployments-in-the-western-united-states",
     "more": [],
     "note": null
@@ -464,7 +464,7 @@
     "project": null,
     "buyer": "Google",
     "date": "2025-05-07",
-    "text": "Google is funding early work on three sites of at least 600 MW each. No reactor or site is named, and buying the power is an option.",
+    "text": "An agreement to develop three sites of at least 600 MW each. No reactor or site is named, and buying the power is an option.",
     "source": "https://techcrunch.com/2025/05/09/google-inks-deal-to-develop-1-8-gw-of-advanced-nuclear-power/",
     "more": [],
     "note": null
@@ -479,7 +479,7 @@
     "project": null,
     "buyer": null,
     "date": "2026-07",
-    "text": "Four SMR-300 reactors proposed for New Jersey. No permit application, financing or buyer is disclosed.",
+    "text": "Four SMR-300 reactors proposed for New Jersey. No permit schedule, financing or buyer is disclosed.",
     "source": "https://www.powermag.com/holtec-targets-2036-for-1-36-gw-smr-300-project-at-oyster-creek/",
     "more": [],
     "note": null
@@ -531,14 +531,14 @@
   },
   {
     "id": "haskell",
-    "name": "Haskell County",
+    "name": "Last Energy in Texas",
     "mwe": 600,
     "rung": "said",
     "kind": "new",
     "company": "last-energy",
     "project": null,
     "buyer": null,
-    "date": null,
+    "date": "2025-02-28",
     "text": "Thirty 20 MW reactors planned for Texas data centers. No buyer is named.",
     "source": "https://www.utilitydive.com/news/last-energy-microreactors-texas-ercot-data-centers/741268/",
     "more": [],
@@ -629,7 +629,7 @@
     "project": null,
     "buyer": null,
     "date": "2026-03",
-    "text": "U.S.–Japan investment framework mentions BWRX-300 opportunities in Tennessee and Alabama; no additional MWe credited because overlap with Clinch River is unresolved.",
+    "text": "A U.S.–Japan investment plan mentions BWRX-300 reactors in Tennessee and Alabama. No size is counted, because it may overlap with Clinch River.",
     "source": "https://www.ans.org/news/2026-03-25/article-7878/new-us-bwrx300-projects-get-japanese-investment/",
     "more": [],
     "note": null

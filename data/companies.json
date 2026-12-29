@@ -59,7 +59,7 @@
     "design": {
       "name": "Project Pele / BANR",
       "unitMWe": 1.5,
-      "note": "The Pele demonstration unit is rated 1.5 MWe against a 1–5 MWe program target. BANR is 75 MWt.",
+      "note": "The Pele prototype is rated 1.5 MW. The program’s target is 1 to 5 MW. BANR is 75 MW of heat.",
       "basis": "Prime contractor building the Project Pele transportable microreactor for the Department of Defense at INL.",
       "source": "https://www.energy.gov/ne/articles/department-defense-breaks-ground-project-pele-microreactor"
     },
@@ -76,7 +76,7 @@
     "design": {
       "name": "Kaleidos",
       "unitMWe": 1,
-      "note": "About 3 MWt.",
+      "note": "About 3 MW of heat.",
       "basis": "Signed delivery agreement with the Defense Innovation Unit and the Department of the Air Force.",
       "source": "https://www.ans.org/news/2025-08-14/article-7277/radiant-signs-contract-on-microreactors-for-the-military/"
     }
@@ -85,7 +85,7 @@
     "slug": "valar-atomics",
     "name": "Valar Atomics",
     "role": "Reactor developer",
-    "summary": "Developer of the Ward 250 zero-power critical experiment in Utah.",
+    "summary": "Developer of the Ward 250 test reactor in Utah.",
     "technology": "Zero-power critical experiment",
     "source": "https://www.energy.gov/articles/department-energy-celebrates-second-advanced-reactor-achieving-criticality",
     "sourceLabel": "DOE criticality announcement",
@@ -124,7 +124,7 @@
     "design": {
       "name": "R1",
       "unitMWe": 0.3,
-      "note": "200–300 kWe.",
+      "note": "200 to 300 kW.",
       "basis": "Mark-0 completed the first zero-power fueled criticality demonstration in the DOE Reactor Pilot Program at Idaho National Laboratory.",
       "source": "https://www.energy.gov/articles/department-energy-celebrates-first-advanced-reactor-criticality"
     }
@@ -149,7 +149,7 @@
     "design": {
       "name": "Gravity Reactor",
       "unitMWe": 15,
-      "note": "NRC pre-application material describes 45 MWt producing up to 15 MWe; 2025 press describes 15 MWt / 5 MWe.",
+      "note": "NRC papers describe 45 MW of heat making up to 15 MW. 2025 press reports describe 15 MW of heat making 5 MW.",
       "basis": "DOE Reactor Pilot Program selection with a sited pilot project at Parsons, Kansas.",
       "source": "https://www.world-nuclear-news.org/articles/deep-fission-begins-drilling-first-data-acquisition-well"
     },
@@ -166,7 +166,7 @@
     "design": {
       "name": "PWR-20",
       "unitMWe": 20,
-      "note": "PWR-5 is the 5 MWe pilot version of the same design.",
+      "note": "PWR-5 is the 5 MW pilot version of the same design.",
       "basis": "Texas A&M and Last Energy announced a PWR-5 pilot at the Texas A&M-RELLIS campus.",
       "source": "https://rellis.tamus.edu/2025/10/15/last-energy-texas-am-collaborate-to-launch-microreactor-pilot-at-texas-am-rellis/"
     }
@@ -234,7 +234,7 @@
     "slug": "texas-am-system",
     "name": "Texas A&M University System",
     "role": "Advanced-reactor site sponsor",
-    "summary": "Sponsor of the multi-reactor RELLIS campus site now in NRC pre-application engagement.",
+    "summary": "Wants one approved site at RELLIS that several reactor companies could use.",
     "technology": "Multi-design advanced-reactor site",
     "source": "https://www.nrc.gov/reactors/new-reactors/advanced/who-were-working-with/pre-application-activities/texas-am-system",
     "sourceLabel": "NRC RELLIS pre-application record"
@@ -291,7 +291,7 @@
     "design": {
       "name": "KRONOS MMR",
       "unitMWe": 15,
-      "note": "Rated up to 45 MWt.",
+      "note": "Up to 45 MW of heat.",
       "basis": "NRC accepted the KRONOS construction-permit application for the University of Illinois site.",
       "source": "https://npre.illinois.edu/news/stories/imdp-cpa"
     },
@@ -340,12 +340,12 @@
     "summary": "Holds the only NRC-approved U.S. SMR design; ENTRA1 Energy is its exclusive commercial partner for plant development.",
     "technology": "Integral pressurized-water SMR",
     "source": "https://www.energy.gov/ne/articles/nrc-approves-nuscale-powers-uprated-small-modular-reactor-design",
-    "sourceLabel": "DOE record of the 77 MWe design approval",
+    "sourceLabel": "DOE record of the 77 MW design approval",
     "design": {
       "name": "NuScale Power Module / VOYGR",
       "unitMWe": 77,
       "note": "The earlier certified design was 50 MW. A six-module plant is 462 MW.",
-      "basis": "NRC approved the 77 MWe NuScale module through a standard design approval.",
+      "basis": "NRC approved the 77 MW NuScale module through a standard design approval.",
       "source": "https://www.energy.gov/ne/articles/nrc-approves-nuscale-powers-uprated-small-modular-reactor-design"
     },
     "ticker": "NYSE: SMR"

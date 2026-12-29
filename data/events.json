@@ -20,7 +20,7 @@
   {
     "date": "2026-12-18",
     "kind": "Review",
-    "text": "The NRC finished its draft safety evaluation of the KRONOS research reactor, ahead of schedule.",
+    "text": "The NRC finished its draft safety evaluation of the KRONOS research reactor.",
     "note": null,
     "company": "nano-nuclear",
     "project": "uiuc-kronos",
@@ -155,7 +155,7 @@
   {
     "date": "2026-11-10",
     "kind": "Agreement",
-    "text": "Selected as advanced nuclear technology supplier for Ameresco at Aberdeen Proving Ground; no plant capacity or operating authorization established.",
+    "text": "Ameresco picked Terrestrial as reactor supplier for Aberdeen Proving Ground. No plant size was given.",
     "note": null,
     "company": "terrestrial-energy",
     "project": null,
@@ -182,7 +182,7 @@
   {
     "date": "2026-10-29",
     "kind": "Agreement",
-    "text": "NuScale signed a Doosan agreement for fabrication of upper reactor coolant system components; no U.S. power-plant construction is established.",
+    "text": "NuScale signed Doosan to make upper reactor coolant system parts.",
     "note": null,
     "company": "nuscale",
     "project": null,
@@ -317,7 +317,7 @@
   {
     "date": "2026-07",
     "kind": "Testing",
-    "text": "An unfuelled prototype reactor canister arrived at the Parsons, Kansas site for installation testing.",
+    "text": "An unfueled prototype reactor canister arrived at the Parsons, Kansas site for installation testing.",
     "note": null,
     "company": "deep-fission",
     "project": "deep-fission-dbr",
@@ -344,7 +344,7 @@
   {
     "date": "2026-06-18",
     "kind": "Criticality",
-    "text": "Ward 250 reached fuelled criticality in Emery County, Utah, DOE’s first outside-laboratory pilot-reactor milestone.",
+    "text": "Ward 250 reached fueled criticality in Emery County, Utah, DOE’s first outside-laboratory pilot-reactor milestone.",
     "note": "It ran at 100 kW of heat and made no electricity.",
     "company": "valar-atomics",
     "project": "valar-ward-250",
@@ -362,7 +362,7 @@
   {
     "date": "2026-06",
     "kind": "Permission",
-    "text": "DOE issued a categorical exclusion determination for Groves-1, authorizing it to take possession of nuclear fuel and operate the reactor in Caldwell County, Texas.",
+    "text": "DOE cleared Groves-1 to take nuclear fuel and run in Caldwell County, Texas.",
     "note": "It allows 100 watts at most.",
     "company": "oklo",
     "project": "atomic-alchemy-groves",
@@ -479,7 +479,7 @@
   {
     "date": "2026-02",
     "kind": "Permission",
-    "text": "NRC issued TRISO-X a 40-year special nuclear material license for commercial HALEU fuel manufacture.",
+    "text": "NRC issued TRISO-X a 40-year license to make enriched reactor fuel.",
     "note": null,
     "company": "x-energy",
     "project": null,
@@ -488,7 +488,7 @@
   {
     "date": "2026-02",
     "kind": "Abroad",
-    "text": "RoPower took a final investment decision for a 462 MWe six-module plant at Doicești, Romania.",
+    "text": "RoPower took a final investment decision for a 462 MW six-module plant at Doicești, Romania.",
     "note": "Romanian project. Not counted in the U.S. totals.",
     "company": "nuscale",
     "project": null,
@@ -497,7 +497,7 @@
   {
     "date": "2026-02",
     "kind": "Agreement",
-    "text": "DOE conditionally selected Westinghouse for the first fuelled microreactor experiments at the DOME test bed.",
+    "text": "DOE conditionally selected Westinghouse for the first fueled microreactor experiments at the DOME test bed.",
     "note": null,
     "company": "westinghouse",
     "project": "evinci-dome",
@@ -506,7 +506,7 @@
   {
     "date": "2026-01",
     "kind": "Agreement",
-    "text": "Executed a DOE Other Transaction Authority agreement for Project TETRA, a pilot using Integral Molten Salt Reactor technology.",
+    "text": "Terrestrial signed its DOE agreement for the TETRA pilot, a molten-salt reactor.",
     "note": null,
     "company": "terrestrial-energy",
     "project": "terrestrial-tetra-1",
@@ -560,7 +560,7 @@
   {
     "date": "2025-05",
     "kind": "Permission",
-    "text": "NRC issued a standard design approval for NuScale’s uprated 77 MWe design; this is not a site operating license.",
+    "text": "NRC issued a standard design approval for NuScale’s uprated 77 MW design; this is not a site operating license.",
     "note": null,
     "company": "nuscale",
     "project": null,
@@ -569,7 +569,7 @@
   {
     "date": "2024-11-21",
     "kind": "Permission",
-    "text": "NRC issued permits for two 35 MWth Hermes 2 test reactors. Commercial electrical MWe are not inferred from thermal ratings.",
+    "text": "The NRC issued permits for two Hermes 2 test reactors of 35 MW of heat each.",
     "note": null,
     "company": "kairos-power",
     "project": "hermes-2",
