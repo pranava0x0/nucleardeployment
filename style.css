@@ -1,7 +1,7 @@
 @font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 /* One hue. The more proof, the more ink. Orange is only ever a date that slipped. */
 :root{--bg:#f1f4f9;--ink:#0b1530;--soft:#4c5873;--rule:#c9d2e3;--card:#fff;
---c1:#0a1f66;--c2:#1746e0;--c3:#3b6cf4;--c4:#a9c1ff;--c5:#d6e2ff;--line:#1746e0;--dash:#8492b3;
+--c1:#0a1f66;--c2:#1746e0;--c3:#3b6cf4;--c4:#a9c1ff;--c5:#d6e2ff;--line:#1746e0;--dash:#7484a8;
 --late:#b93a06;--early:#0a7355;color-scheme:light}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:1rem}
@@ -37,7 +37,7 @@ footer{margin-top:5rem;padding-block:1.5rem 3rem;color:var(--soft);font-size:.93
 .tile b,.tile em,.tile small{display:none;font-style:normal}.tile em{font-variant-numeric:tabular-nums}.tile b{font-weight:680}
 .tile small{font-size:.9375rem;font-stretch:88%;line-height:1.35;margin-top:.6rem;max-width:26rem}
 .tile[data-p="1"] b,.tile[data-p="2"] b,.tile[data-p="3"] b,.tile[data-p="2"] em,.tile[data-p="3"] em,.tile[data-p="3"] small{display:block}
-.tile:hover>span,.tile:focus-visible>span{box-shadow:inset 0 0 0 3px var(--ink)}.tile:focus-visible{outline:0;z-index:2}
+.tile:hover>span,.tile:focus-visible>span{box-shadow:inset 0 0 0 3px var(--ink),inset 0 0 0 5px #fff}.tile:focus-visible{outline:0;z-index:2}
 .r-running span{background:var(--c1);color:#fff}.r-building span{background:var(--c2);color:#fff}.r-restarting span{background:var(--c3);color:#fff}.r-permitted span{background:var(--c4)}.r-review span{background:var(--c5)}
 .r-signed span{background:var(--card);border:2px solid var(--line)}.r-said span{border:1.5px dashed var(--dash)}
 .tiny>span{border-width:0!important;background:var(--line)!important}

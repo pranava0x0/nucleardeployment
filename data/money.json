@@ -368,7 +368,7 @@
   "targets": [
     {
       "company": "kairos-power",
-      "target": "First six commercial 75 MWe reactors (450 MWe) delivered by 2035 under the Google agreement",
+      "target": "First six commercial 75 MW reactors (450 MW) delivered by 2035 under the Google agreement",
       "said": null,
       "source": "https://www.kairospower.com/iterative-development"
     },
@@ -392,7 +392,7 @@
     },
     {
       "company": "westinghouse",
-      "target": "Full-scale commercial eVinci deployment could begin as early as 2029, contingent on NRC licensing and HALEU supply",
+      "target": "Full-scale commercial eVinci deployment could begin as early as 2029, if the NRC licenses it and enriched fuel is available",
       "said": null,
       "source": "https://www.powermag.com/westinghouse-secures-first-customer-for-evinci-nuclear-microreactor/"
     },
@@ -410,7 +410,7 @@
     },
     {
       "company": "aalo-atomics",
-      "target": "Aalo-X built by the end of 2026 and a reactor paired with a data centre by July 2027",
+      "target": "Aalo-X built by the end of 2026 and a reactor paired with a data center by July 2027",
       "said": null,
       "source": "https://www.aalo.com/aalo-x"
     },

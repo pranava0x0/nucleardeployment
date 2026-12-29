@@ -55,7 +55,7 @@
     "more": [
       {
         "url": "https://www.kairospower.com/updates/kairos-power-breaks-ground-on-hermes-2-demonstration-plant",
-        "label": "Kairos April 2026 groundbreaking and proposed 50 MWe plant"
+        "label": "Kairos April 2026 groundbreaking and proposed 50 MW plant"
       }
     ]
   },
@@ -610,7 +610,7 @@
     "generation": "Experimental / unclassified",
     "statusLine": "Under NRC review",
     "summary": "A campus research reactor based on NANO Nuclear’s KRONOS design.",
-    "latest": "The NRC finished its draft safety evaluation about two months early.",
+    "latest": "The NRC finished its draft safety evaluation.",
     "latestDate": "2026-12-18",
     "next": "The final safety evaluation, now due in May 2027, then a permit decision.",
     "nextOwner": "NRC",

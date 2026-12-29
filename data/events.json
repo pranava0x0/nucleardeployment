@@ -20,7 +20,7 @@
   {
     "date": "2026-12-18",
     "kind": "Review",
-    "text": "The NRC finished its draft safety evaluation of the KRONOS research reactor, ahead of schedule.",
+    "text": "The NRC finished its draft safety evaluation of the KRONOS research reactor.",
     "note": null,
     "company": "nano-nuclear",
     "project": "uiuc-kronos",
@@ -102,7 +102,7 @@
     "date": "2026-11-30",
     "kind": "Agreement",
     "text": "NANO reported it secured KRONOS fuel-qualification testing at NRG PALLAS' High Flux Reactor, targeted for the second half of 2027.",
-    "note": "Company-reported test arrangement and future target; no completed irradiation or commercial generation.",
+    "note": "A test arrangement the company reported. Nothing has been irradiated yet.",
     "company": "nano-nuclear",
     "project": null,
     "source": "https://www.globenewswire.com/news-release/2026/11/30/3412452/0/en/nano-nuclear-reports-fy-2026-financial-results-and-provides-business-update.html"
@@ -120,7 +120,7 @@
     "date": "2026-11-23",
     "kind": "Review",
     "text": "NRC published an environmental assessment and finding of no significant impact for Radiant's Oak Ridge fuel-packing application; the materials license remains a separate decision.",
-    "note": "Fuel-facility environmental review; no reactor operating authorization or added electrical capacity.",
+    "note": "This covers a fuel plant, not a reactor.",
     "company": "radiant-industries",
     "project": null,
     "source": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23754.htm"
@@ -155,7 +155,7 @@
   {
     "date": "2026-11-10",
     "kind": "Agreement",
-    "text": "Selected as advanced nuclear technology supplier for Ameresco at Aberdeen Proving Ground; no plant capacity or operating authorization established.",
+    "text": "Ameresco picked Terrestrial as reactor supplier for Aberdeen Proving Ground. No plant size was given.",
     "note": null,
     "company": "terrestrial-energy",
     "project": null,
@@ -182,7 +182,7 @@
   {
     "date": "2026-10-29",
     "kind": "Agreement",
-    "text": "NuScale signed a Doosan agreement for fabrication of upper reactor coolant system components; no U.S. power-plant construction is established.",
+    "text": "NuScale signed Doosan to make upper reactor coolant system parts.",
     "note": null,
     "company": "nuscale",
     "project": null,
@@ -237,7 +237,7 @@
     "date": "2026-09-03",
     "kind": "Criticality",
     "text": "eVinci test achieved high-temperature zero-power criticality at NCERC in Nevada.",
-    "note": "Critical experiment; no commercial startup or electricity delivery. Contributes 0 MWe.",
+    "note": "An experiment. It made no electricity.",
     "company": "westinghouse",
     "project": "evinci-dome",
     "source": "https://www.energy.gov/ne/articles/westinghouse-evinci-microreactor-achieves-criticality-milestone"
@@ -282,7 +282,7 @@
     "date": "2026-08-06",
     "kind": "Criticality",
     "text": "Groves reached first criticality on a private greenfield site in Texas, less than a year after groundbreaking.",
-    "note": "A zero-power critical assembly. DOE's environmental determination puts its maximum power at 100 watts, and Oklo states it does not generate electricity for the grid. Contributes 0 MWe.",
+    "note": "It runs at 100 watts at most and makes no electricity.",
     "company": "oklo",
     "project": "atomic-alchemy-groves",
     "source": "https://oklo.com/newsroom/news-details/2026/Oklos-Groves-Reactor-Achieves-First-Criticality-in-Under-a-Year/default.aspx"
@@ -291,7 +291,7 @@
     "date": "2026-07",
     "kind": "Criticality",
     "text": "Aalo’s zero-power unit reached criticality, the fourth DOE-authorized reactor to do so before July 4.",
-    "note": "Zero-power test reactor. Contributes 0 MWe.",
+    "note": "It made no electricity.",
     "company": "aalo-atomics",
     "project": "aalo-x-critical-assembly",
     "source": "https://www.energy.gov/articles/department-energy-celebrates-fourth-criticality-ahead-july-4th-goal"
@@ -317,7 +317,7 @@
   {
     "date": "2026-07",
     "kind": "Testing",
-    "text": "An unfuelled prototype reactor canister arrived at the Parsons, Kansas site for installation testing.",
+    "text": "An unfueled prototype reactor canister arrived at the Parsons, Kansas site for installation testing.",
     "note": null,
     "company": "deep-fission",
     "project": "deep-fission-dbr",
@@ -336,7 +336,7 @@
     "date": "2026-06-30",
     "kind": "Criticality",
     "text": "Unity reached criticality at Idaho National Laboratory, about 150 days after work began.",
-    "note": "Demonstration reactor. Contributes 0 MWe.",
+    "note": "Demonstration reactor. Not counted as power.",
     "company": "deployable-energy",
     "project": "deployable-unity",
     "source": "https://www.energy.gov/articles/us-department-energy-meets-president-trumps-goal-delivers-third-advanced-reactor"
@@ -344,8 +344,8 @@
   {
     "date": "2026-06-18",
     "kind": "Criticality",
-    "text": "Ward 250 reached fuelled criticality in Emery County, Utah, DOE’s first outside-laboratory pilot-reactor milestone.",
-    "note": "Ran at 100 kWt, a zero-power demonstration. Contributes 0 MWe.",
+    "text": "Ward 250 reached fueled criticality in Emery County, Utah, DOE’s first outside-laboratory pilot-reactor milestone.",
+    "note": "It ran at 100 kW of heat and made no electricity.",
     "company": "valar-atomics",
     "project": "valar-ward-250",
     "source": "https://www.energy.gov/articles/department-energy-celebrates-second-advanced-reactor-achieving-criticality"
@@ -354,7 +354,7 @@
     "date": "2026-06-04",
     "kind": "Criticality",
     "text": "Mark-0 reached criticality at Idaho National Laboratory, the first reactor in DOE’s pilot program to do so.",
-    "note": "Zero-power demonstrator. Contributes 0 MWe.",
+    "note": "It made no electricity.",
     "company": "antares-nuclear",
     "project": "antares-mark-0",
     "source": "https://www.army.mil/article/293057/antares_nuclears_successful_zero_power_criticality_test_marks_major_step_for_military_applications_of_advanced_microreactors"
@@ -362,8 +362,8 @@
   {
     "date": "2026-06",
     "kind": "Permission",
-    "text": "DOE issued a categorical exclusion determination for Groves-1, authorizing it to take possession of nuclear fuel and operate the reactor in Caldwell County, Texas.",
-    "note": "Describes a zero-power critical assembly with a maximum power level of 100 watts. Contributes 0 MWe.",
+    "text": "DOE cleared Groves-1 to take nuclear fuel and run in Caldwell County, Texas.",
+    "note": "It allows 100 watts at most.",
     "company": "oklo",
     "project": "atomic-alchemy-groves",
     "source": "https://www.energy.gov/nepa/articles/cx-271014-groves-1-project"
@@ -372,7 +372,7 @@
     "date": "2026-06",
     "kind": "Abroad",
     "text": "Holtec and EDF submitted a joint proposal for up to four SMR-300 units at Cottam, England.",
-    "note": "UK proposal. Contributes 0 MWe to the U.S. race.",
+    "note": "UK proposal. Not counted in the U.S. totals.",
     "company": "holtec",
     "project": null,
     "source": "https://www.ans.org/news/2026-06-29/article-8155/holtec-and-edf-submit-proposal-to-deploy-smr300-at-cottam-nottinghamshire/"
@@ -453,7 +453,7 @@
     "date": "2026-03",
     "kind": "Abroad",
     "text": "Shaft excavation completed for the first BWRX-300 at Darlington, Ontario.",
-    "note": "Canadian unit. Contributes 0 MWe to the U.S. race.",
+    "note": "Canadian unit. Not counted in the U.S. totals.",
     "company": "gev-hitachi",
     "project": null,
     "source": "https://www.nucnet.org/news/opg-completes-excavation-works-at-darlington-bwrx-300-smr-project-3-1-2026"
@@ -462,7 +462,7 @@
     "date": "2026-03",
     "kind": "Permission",
     "text": "The University of Illinois, with NANO Nuclear, submitted a construction-permit application to the NRC for a KRONOS reactor on its campus.",
-    "note": "A non-power research reactor. Contributes 0 MWe.",
+    "note": "A non-power research reactor. Not counted as power.",
     "company": "nano-nuclear",
     "project": "uiuc-kronos",
     "source": "https://npre.illinois.edu/news/stories/imdp-cpa"
@@ -479,7 +479,7 @@
   {
     "date": "2026-02",
     "kind": "Permission",
-    "text": "NRC issued TRISO-X a 40-year special nuclear material license for commercial HALEU fuel manufacture.",
+    "text": "NRC issued TRISO-X a 40-year license to make enriched reactor fuel.",
     "note": null,
     "company": "x-energy",
     "project": null,
@@ -488,8 +488,8 @@
   {
     "date": "2026-02",
     "kind": "Abroad",
-    "text": "RoPower took a final investment decision for a 462 MWe six-module plant at Doicești, Romania.",
-    "note": "Romanian project. Contributes 0 MWe to the U.S. race.",
+    "text": "RoPower took a final investment decision for a 462 MW six-module plant at Doicești, Romania.",
+    "note": "Romanian project. Not counted in the U.S. totals.",
     "company": "nuscale",
     "project": null,
     "source": "https://www.world-nuclear-news.org/articles/final-investment-decision-taken-for-romanias-smrs"
@@ -497,7 +497,7 @@
   {
     "date": "2026-02",
     "kind": "Agreement",
-    "text": "DOE conditionally selected Westinghouse for the first fuelled microreactor experiments at the DOME test bed.",
+    "text": "DOE conditionally selected Westinghouse for the first fueled microreactor experiments at the DOME test bed.",
     "note": null,
     "company": "westinghouse",
     "project": "evinci-dome",
@@ -506,7 +506,7 @@
   {
     "date": "2026-01",
     "kind": "Agreement",
-    "text": "Executed a DOE Other Transaction Authority agreement for Project TETRA, a pilot using Integral Molten Salt Reactor technology.",
+    "text": "Terrestrial signed its DOE agreement for the TETRA pilot, a molten-salt reactor.",
     "note": null,
     "company": "terrestrial-energy",
     "project": "terrestrial-tetra-1",
@@ -516,7 +516,7 @@
     "date": "2025-12",
     "kind": "Testing",
     "text": "Fast-spectrum plutonium criticality experiment with Los Alamos National Laboratory.",
-    "note": "Research collaboration, not a licensed power reactor. Contributes 0 MWe.",
+    "note": "Research collaboration, not a licensed power reactor. Not counted as power.",
     "company": "oklo",
     "project": null,
     "source": "https://oklo.com/newsroom/news-details/2025/Oklo-and-Los-Alamos-National-Lab-Conduct-Fast-Spectrum-Plutonium-Criticality-Experiment/default.aspx"
@@ -560,7 +560,7 @@
   {
     "date": "2025-05",
     "kind": "Permission",
-    "text": "NRC issued a standard design approval for NuScale’s uprated 77 MWe design; this is not a site operating license.",
+    "text": "NRC issued a standard design approval for NuScale’s uprated 77 MW design; this is not a site operating license.",
     "note": null,
     "company": "nuscale",
     "project": null,
@@ -569,7 +569,7 @@
   {
     "date": "2024-11-21",
     "kind": "Permission",
-    "text": "NRC issued permits for two 35 MWth Hermes 2 test reactors. Commercial electrical MWe are not inferred from thermal ratings.",
+    "text": "The NRC issued permits for two Hermes 2 test reactors of 35 MW of heat each.",
     "note": null,
     "company": "kairos-power",
     "project": "hermes-2",
@@ -606,7 +606,7 @@
     "date": null,
     "kind": "Abroad",
     "text": "The Saskatchewan Research Council is the first commercial eVinci customer, planning a pilot by 2029.",
-    "note": "Canadian customer. Contributes 0 MWe to the U.S. race.",
+    "note": "Canadian customer. Not counted in the U.S. totals.",
     "company": "westinghouse",
     "project": null,
     "source": "https://www.powermag.com/westinghouse-secures-first-customer-for-evinci-nuclear-microreactor/"
@@ -615,7 +615,7 @@
     "date": null,
     "kind": "Abroad",
     "text": "Signed power purchase agreements for 34 units, 680 MW, with four industrial partners in Poland and the UK.",
-    "note": "Non-U.S. capacity. Contributes 0 MWe to the U.S. race.",
+    "note": "Non-U.S. capacity. Not counted in the U.S. totals.",
     "company": "last-energy",
     "project": null,
     "source": "https://www.powermag.com/last-energy-secures-ppas-for-34-smr-nuclear-power-plants-in-poland-and-the-uk/"

@@ -41,8 +41,8 @@
         "target": "Within seven years",
         "by": "Department of Energy, reported by X-energy",
         "source": "https://x-energy.com/news/x-energy-signs-department-of-energys-advanced-reactor-demonstration-program-ardp-cooperative-agreement/",
-        "from": 2027.8,
-        "to": 2027.8
+        "from": 2028.17,
+        "to": 2028.17
       },
       {
         "said": "2026-11-24",
@@ -506,7 +506,7 @@
     ],
     "actual": null,
     "ended": null,
-    "note": "No startup had been reported by December 28, 2026."
+    "note": "The date has passed and no startup was found."
   },
   {
     "project": "deep-fission-dbr",
