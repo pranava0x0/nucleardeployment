@@ -12,7 +12,10 @@ createServer((request, response) => {
   const path = decodeURIComponent(new URL(request.url, "http://x").pathname);
   if (!path.startsWith(base)) return response.writeHead(302, { location: base }).end();
   let file = join(root, normalize(path.slice(base.length)));
-  if (existsSync(file) && statSync(file).isDirectory()) file = join(file, "index.html");
+  if (file.startsWith(root) && existsSync(file) && statSync(file).isDirectory()) {
+    if (!path.endsWith("/")) return response.writeHead(301, { location: `${encodeURI(path)}/` }).end();
+    file = join(file, "index.html");
+  }
   const found = file.startsWith(root) && existsSync(file);
   if (!found) file = join(root, "404.html");
   response.writeHead(found ? 200 : 404, { "content-type": `${types[extname(file)] ?? "application/octet-stream"}; charset=utf-8` });
