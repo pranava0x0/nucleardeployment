@@ -140,7 +140,7 @@
         "target": "Before the end of 2026",
         "by": "Holtec, reported by ANS",
         "source": "https://www.ans.org/news/2026-07-08/article-8187/palisades-restart-projects-holtec-ipo-lawsuit-dismissal-but-no-restart-date/",
-        "from": 2026.5,
+        "from": 2027,
         "to": 2027
       }
     ],
@@ -190,7 +190,7 @@
         "target": "By March 2029",
         "by": "NextEra",
         "source": "https://newsroom.nexteraenergy.com/NextEra-Energy-and-Google-Announce-New-Collaboration-to-Accelerate-Nuclear-Energy-Deployment-in-the-U-S?l=12",
-        "from": 2029,
+        "from": 2029.25,
         "to": 2029.25
       }
     ],
@@ -323,7 +323,7 @@
         "target": "By June 2023",
         "by": "Georgia Power, reported by IEEFA",
         "source": "https://ieefa.org/wp-content/uploads/2022/01/Southern-Companys-Troubled-Vogtle-Nuclear-Project_January-2022.pdf",
-        "from": 2023.17,
+        "from": 2023.5,
         "to": 2023.5
       }
     ],
@@ -631,7 +631,7 @@
         "target": "By 2030",
         "by": "University of Illinois",
         "source": "https://npre.illinois.edu/news/stories/imdp-cpa",
-        "from": 2029.5,
+        "from": 2030,
         "to": 2030
       }
     ],

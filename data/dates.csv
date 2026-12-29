@@ -11,11 +11,11 @@ palisades-pioneer-smr-300,Commercial operation,2025-02-26,2030,"Holtec, reported
 palisades-pioneer-smr-300,Commercial operation,2026-07-30,Early 2030s,"Holtec, reported by POWER",https://www.powermag.com/holtec-targets-2036-for-1-36-gw-smr-300-project-at-oyster-creek/,2030,2034
 palisades-restart,Restart,2023-09,Late 2025,"Holtec, reported by Utility Dive",https://www.utilitydive.com/news/palisades-nuclear-holtec-wolverine-hoosier-power-purchase-ppa/693480/,2025.75,2026
 palisades-restart,Restart,2026-01,End of February 2026,"Holtec, reported by ANS",https://www.ans.org/news/2026-07-08/article-8187/palisades-restart-projects-holtec-ipo-lawsuit-dismissal-but-no-restart-date/,2026.16,2026.16
-palisades-restart,Restart,2026-07,Before the end of 2026,"Holtec, reported by ANS",https://www.ans.org/news/2026-07-08/article-8187/palisades-restart-projects-holtec-ipo-lawsuit-dismissal-but-no-restart-date/,2026.5,2027
+palisades-restart,Restart,2026-07,Before the end of 2026,"Holtec, reported by ANS",https://www.ans.org/news/2026-07-08/article-8187/palisades-restart-projects-holtec-ipo-lawsuit-dismissal-but-no-restart-date/,2027,2027
 crane-restart,Restart,2024-09-20,2028,Constellation,https://www.constellationenergy.com/news/2024/Constellation-to-Launch-Crane-Clean-Energy-Center-Restoring-Jobs-and-Carbon-Free-Power-to-The-Grid.html,2028,2029
 crane-restart,Restart,2026-11-12,Second half of 2027,"Constellation, reported by ANS",https://www.ans.org/news/article-8576/constellation-q3-updates-new-peak-uprates-restart-midterm-elections/,2027.5,2028
 duane-arnold-restart,Restart,2025-01-23,Late 2028,"NextEra, in a letter to the NRC",https://www.nrc.gov/docs/ML2502/ML25023A265.pdf,2028.75,2029
-duane-arnold-restart,Restart,2025-10-27,By March 2029,NextEra,https://newsroom.nexteraenergy.com/NextEra-Energy-and-Google-Announce-New-Collaboration-to-Accelerate-Nuclear-Energy-Deployment-in-the-U-S?l=12,2029,2029.25
+duane-arnold-restart,Restart,2025-10-27,By March 2029,NextEra,https://newsroom.nexteraenergy.com/NextEra-Energy-and-Google-Announce-New-Collaboration-to-Accelerate-Nuclear-Energy-Deployment-in-the-U-S?l=12,2029.25,2029.25
 hermes-2,First operation,2023-06-29,2028,"Kairos Power, reported by Teknovation",https://www.teknovation.biz/kairos-power-developing-a-second-hermes-facility-in-oak-ridge/,2028,2029
 hermes-2,First operation,2025-08-18,2030,Kairos Power,https://www.kairospower.com/updates/google-kairos-power-tva-collaborate-to-meet-americas-growing-energy-needs,2030,2031
 kairos-hermes,First operation,2021-12-22,2026,Kairos Power,https://www.kairospower.com/updates/engineering-test-unit-hermes-licensing-progress,2026,2027
@@ -26,7 +26,7 @@ oklo-aurora-pilot,First operation,2026-11,2028 to 2029,"Oklo quarterly report, r
 fermi-america-matador,First reactor running,2025-09-09,2032,"Fermi America, reported by POWER",https://www.powermag.com/nrc-accepts-cola-for-fermi-americas-behemoth-four-unit-ap1000-nuclear-plant-in-texas/,2032,2033
 vogtle-3-4,Both units in service,2008,April 2017,"Georgia Power, reported by IEEFA",https://ieefa.org/wp-content/uploads/2022/01/Southern-Companys-Troubled-Vogtle-Nuclear-Project_January-2022.pdf,2017.25,2017.25
 vogtle-3-4,Both units in service,2021-02,November 2022,"Georgia Power, reported by IEEFA",https://ieefa.org/wp-content/uploads/2022/01/Southern-Companys-Troubled-Vogtle-Nuclear-Project_January-2022.pdf,2022.88,2022.88
-vogtle-3-4,Both units in service,2021-10,By June 2023,"Georgia Power, reported by IEEFA",https://ieefa.org/wp-content/uploads/2022/01/Southern-Companys-Troubled-Vogtle-Nuclear-Project_January-2022.pdf,2023.17,2023.5
+vogtle-3-4,Both units in service,2021-10,By June 2023,"Georgia Power, reported by IEEFA",https://ieefa.org/wp-content/uploads/2022/01/Southern-Companys-Troubled-Vogtle-Nuclear-Project_January-2022.pdf,2023.5,2023.5
 vc-summer-2-3,Both units in service,2008,January 2019,"SCANA, quoted in an SEC complaint",https://www.sec.gov/files/litigation/complaints/2020/comp24751.pdf,2019,2019
 vc-summer-2-3,Both units in service,2015-10-27,August 2020,"SCANA, quoted in an SEC complaint",https://www.sec.gov/files/litigation/complaints/2020/comp24751.pdf,2020.66,2020.66
 cfpp-nuscale,Full plant running,2021-07,2030,"UAMPS and NuScale, reported by NRECA",https://www.cooperative.com/programs-services/bts/documents/advisories/advisory-nuscale-and-uamps-end-smr-project-cfpp-dec-2023.pdf,2030,2031
@@ -48,4 +48,4 @@ project-pele,Running in Idaho,2026-04,2028,"Department of Energy, reported by PO
 evinci-dome,Test in DOME,2023,2026,"Department of Energy, reported by POWER",https://www.powermag.com/westinghouse-secures-first-customer-for-evinci-nuclear-microreactor/,2026,2027
 evinci-dome,Test in DOME,2025-07,2027,"Idaho National Laboratory, reported by ANS",https://www.ans.org/news/article-8455/deployable-energy-next-in-line-for-testing-in-nrics-dome/,2027,2028
 mcre-lotus,Six-month run,2025-12-03,2028,Department of Energy,https://www.energy.gov/ne/articles/idaho-national-lab-creates-first-batch-fuel-worlds-first-fast-spectrum-molten-salt,2028,2029
-uiuc-kronos,Reactor running,2026-03,By 2030,University of Illinois,https://npre.illinois.edu/news/stories/imdp-cpa,2029.5,2030
+uiuc-kronos,Reactor running,2026-03,By 2030,University of Illinois,https://npre.illinois.edu/news/stories/imdp-cpa,2030,2030
