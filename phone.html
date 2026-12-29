@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf-8><title>Phone contact sheet</title><style>body{margin:0;background:#444;display:flex;gap:12px;padding:12px}iframe{border:0;width:375px;background:#fff;flex:none}</style><script>
+const q=new URLSearchParams(location.search),p=q.get('p')||'index.html',h=+(q.get('h')||1700),n=+(q.get('n')||4),s=+(q.get('s')||0),w=q.get('w')||375;
+for(let i=0;i<n;i++){const f=document.createElement('iframe');f.style.height=h+'px';f.style.width=w+'px';f.src=p;f.onload=()=>{const d=f.contentDocument;if(q.get('open'))d.querySelectorAll('details').forEach(x=>x.open=true);if(q.get('card'))d.getElementById(q.get('card')).showPopover();setTimeout(()=>{f.contentWindow.scrollTo(0,(s+i)*h);if(!i){document.title='h='+d.documentElement.scrollHeight+' over='+(d.documentElement.scrollWidth-d.documentElement.clientWidth)}},300)};document.body?document.body.append(f):addEventListener('DOMContentLoaded',()=>document.body.append(f))}
+</script><body>
