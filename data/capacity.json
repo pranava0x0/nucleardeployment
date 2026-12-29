@@ -210,6 +210,21 @@
     "note": null
   },
   {
+    "id": "sullivan-county",
+    "name": "Sullivan County Xe-100s",
+    "mwe": 960,
+    "rung": "signed",
+    "kind": "new",
+    "company": "x-energy",
+    "project": "sullivan-county-xe-100",
+    "buyer": "Amazon",
+    "date": "2026-11-12",
+    "text": "American Electric Power and X-energy are studying twelve Xe-100 reactors on a former industrial site in Indiana. Amazon is paying for part of the early work.",
+    "source": "https://investors.x-energy.com/news-releases/news-release-details/x-energy-reports-third-quarter-2026-results",
+    "more": [],
+    "note": null
+  },
+  {
     "id": "google-uprates",
     "name": "Constellation uprates",
     "mwe": 890,
@@ -220,7 +235,7 @@
     "buyer": "Google",
     "date": "2026-10-06",
     "text": "Google signed a 20-year agreement that pays for extra output from reactors Constellation already runs.",
-    "source": "https://www.ans.org/news/2026-10-06/article-8467/",
+    "source": "https://www.constellationenergy.com/news/2026/10/google-and-constellation-announce-landmark-agreement-to-bring-890-mw-of-new-nuclear-capacity-to-pjm-grid.html",
     "more": [],
     "note": null
   },
@@ -270,7 +285,7 @@
     "buyer": "Amazon",
     "date": "2026-09-30",
     "text": "Extra output from the Calvert Cliffs plant in Maryland, part of a 690 MW sale to Amazon.",
-    "source": "https://www.ans.org/news/article-8452/amazon-constellation-partner-for-calvert-cliffs-uprate/",
+    "source": "https://www.constellationenergy.com/news/2026/09/constellation-and-amazon-announce-20-year-power-purchase-agreement-at-calvert-cliffs.html",
     "more": [],
     "note": null
   },
@@ -382,14 +397,14 @@
   {
     "id": "amazon-xenergy",
     "name": "Rest of Amazon’s 5 GW",
-    "mwe": 3720,
+    "mwe": 2760,
     "rung": "said",
     "kind": "new",
     "company": "x-energy",
     "project": null,
     "buyer": "Amazon",
     "date": "2024-10",
-    "text": "Amazon and X-energy aim for 5 GW by 2039. The Cascade and Beaver Valley projects are counted separately and taken off this figure.",
+    "text": "Amazon and X-energy aim for 5 GW by 2039. The Cascade, Beaver Valley and Sullivan County projects are counted separately and taken off this figure.",
     "source": "https://www.ans.org/news/article-6480/amazon-investing-in-smrs-to-deploy-5gw-by-2039/",
     "more": [],
     "note": null

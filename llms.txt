@@ -9,8 +9,8 @@ Each megawatt sits on one rung, the strongest its evidence supports.
 - Being restarted: 2,250 MW. Closed plants being repaired to run again. None is back on the grid yet.
 - Permitted, not started: 620 MW. The NRC has said yes to construction. Nobody has documented reactor work yet.
 - Asking permission: 5,380 MW. At least part of an application is in front of the NRC.
-- Signed: 2,989 MW. A signed, funded agreement for a named plant, with no application filed.
-- Only said: 42,040 MW. Memorandums, letters of intent, options and goals. None is a firm order for a plant.
+- Signed: 3,949 MW. A signed, funded agreement for a named plant, with no application filed.
+- Only said: 41,080 MW. Memorandums, letters of intent, options and goals. None is a firm order for a plant.
 
 Of 18 target dates that can be compared, 15 moved later and 1 moved earlier.
 
@@ -66,6 +66,7 @@ Of 18 target dates that can be compared, 15 moved later and 1 moved earlier.
 - [Victoria 1](https://pranava0x0.github.io/nucleardeployment/projects/blue-energy-victoria/)
 - [Cascade](https://pranava0x0.github.io/nucleardeployment/projects/cascade-xe-100/)
 - [Beaver Valley Xe-100s](https://pranava0x0.github.io/nucleardeployment/projects/beaver-valley-xe-100/)
+- [Sullivan County Xe-100s](https://pranava0x0.github.io/nucleardeployment/projects/sullivan-county-xe-100/)
 - [V.C. Summer 2 & 3](https://pranava0x0.github.io/nucleardeployment/projects/vc-summer-2-3/)
 - [Hermes](https://pranava0x0.github.io/nucleardeployment/projects/kairos-hermes/)
 - [Carbon Free Power Project](https://pranava0x0.github.io/nucleardeployment/projects/cfpp-nuscale/)
